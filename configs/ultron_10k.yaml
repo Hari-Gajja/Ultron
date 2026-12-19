@@ -1,0 +1,43 @@
+# ULTRON-CDFN Nano v0.1 configuration
+# Default vocabulary (64 tokens including 4 special tokens) gives exactly 10,015
+# trainable parameters with the dimensions below.  When a dataset's native
+# character vocabulary requires a different vocabulary size, the trainer
+# automatically searches integer hidden dimensions to remain within 0.5 % of
+# the 10,000-parameter target (see benchmarks/parameter_match.py).
+model_name: ULTRON-CDFN Nano
+version: "0.1.0"
+architecture: Cognitive Dual-Path Feedback Network
+vocab_size: 64
+context_length: 64
+embedding_dimension: 24
+attention_heads: 2
+head_dimension: 12
+transformer_blocks: 1
+primary_ffn_hidden: 58
+secondary_ffn_hidden: 24
+refinement_hidden: 12
+correction_hidden: 8
+dropout: 0.0
+activation: gelu
+normalization: layernorm
+positional_encoding: sinusoidal
+weight_tying: true
+linear_bias: true
+output_projection_bias: false
+target_parameters: 10000
+parameter_tolerance: 0.005
+# CDFN ablation switches.  Disabled modules are not instantiated, so no
+# inactive parameters are counted.
+use_primary: true
+use_secondary: true          # independent feature-learning pathway Q
+use_refinement: true         # refinement network R
+use_correction: true         # residual correction network C
+gate_mode: adaptive          # adaptive | fixed | off
+gate_fixed: 0.5
+# Initialization: embeddings are N(0, embedding_init_std^2) so the token
+# signal is comparable to the unit-scale sinusoidal positional encoding;
+# hidden linear layers use Xavier-normal and residual output projections
+# (attention o_proj, CDFN fc2 layers) are scaled by 1/sqrt(2).
+embedding_init_std: 0.2
+linear_init: xavier_normal
+residual_projection_scale: 0.7071067811865476

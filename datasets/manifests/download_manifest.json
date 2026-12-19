@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-19T16:08:50+0530",
+  "schema": "ultron-download-manifest-v1",
+  "entries": {
+    "shakespeare": {
+      "name": "shakespeare",
+      "display_name": "Tiny Shakespeare",
+      "kind": "public_text",
+      "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+      "local_path": "/home/dell/Desktop/ultron/datasets/raw/tiny_shakespeare.txt",
+      "license": "Public domain Shakespeare text; source repository karpathy/char-rnn",
+      "revision": "370cbcd448eb7daf32f21a6be560b70e0b33c4e3",
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "purpose": "Character-level language modeling, next-character prediction, perplexity and architecture validation.",
+      "status": "downloaded",
+      "bytes": 1115394,
+      "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "validation": "valid"
+    },
+    "names": {
+      "name": "names",
+      "display_name": "Names",
+      "kind": "public_text",
+      "source_url": "https://raw.githubusercontent.com/karpathy/makemore/master/names.txt",
+      "local_path": "/home/dell/Desktop/ultron/datasets/raw/names.txt",
+      "license": "Public repository karpathy/makemore (see repository for license)",
+      "revision": "8f79bd0126eaef5eb82d346c9f85ae20ea1c476a",
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "purpose": "Basic character pattern learning, early validation, fast CPU experiments.",
+      "status": "downloaded",
+      "bytes": 228145,
+      "sha256": "0a30b5557f192f32ab962680889aac5f6fda0f4cecf40a6d0b5694f58ea8cc4d",
+      "validation": "valid"
+    },
+    "tinystories": {
+      "name": "tinystories",
+      "display_name": "TinyStories",
+      "kind": "huggingface_stream",
+      "dataset_id": "roneneldan/TinyStories",
+      "source_url": "https://huggingface.co/datasets/roneneldan/TinyStories",
+      "split_targets": {
+        "train": 10000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "license": "cdla-sharing-1.0",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "status": "reused",
+      "paths": {
+        "train": "datasets/raw/tinystories_train.jsonl",
+        "validation": "datasets/raw/tinystories_validation.jsonl",
+        "test": "datasets/raw/tinystories_test.jsonl"
+      },
+      "counts": {
+        "train": 10000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "bytes": {
+        "train": 8951669,
+        "validation": 815167,
+        "test": 823806
+      },
+      "sha256": {
+        "train": "f9dda20064caf9079de5a214df8532eafc17d239df85f71de8fe4bf227bc84ce",
+        "validation": "2af901769ab543c0c11f0ba45ecc0e0cc8c403dcedec3e3c7e360fc7229e9c81",
+        "test": "238c646aed23c6fa5d4469436c279d23f4128f45faa976fcb959b937e5d982fc"
+      }
+    }
+  }
+}

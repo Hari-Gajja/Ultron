@@ -1,0 +1,1032 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_A_logic_nanogpt_seed42",
+  "checkpoint": "checkpoints/primary_quick_A_logic_nanogpt_seed42_best.pt",
+  "model_name": "nanogpt",
+  "dataset": "logic",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 17,
+    "block_size": 64,
+    "n_layer": 3,
+    "n_head": 3,
+    "n_embd": 15,
+    "dropout": 0.0,
+    "bias": true,
+    "target_parameters": 10000
+  },
+  "trainable_parameters": 9930,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 0.3665594184398651,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "logic",
+        "split": "validation",
+        "loss": 0.36660320043563843,
+        "perplexity": 1.4428252930660692,
+        "bits_per_token": 0.5288966192425183,
+        "next_token_accuracy": 0.74125,
+        "tokens_evaluated": 1600,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.0887,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "logic_validation",
+        "samples_evaluated": 1000,
+        "total_available": 1000,
+        "exact_match_accuracy": 0.49,
+        "macro_task_accuracy": 0.49,
+        "per_task": {
+          "logic": {
+            "samples": 1000,
+            "correct": 490,
+            "accuracy": 0.49
+          }
+        },
+        "eos_hit_rate": 1.0,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 2.0,
+        "max_new_tokens": 2,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "1 NAND ((0 NOR 0) NOR 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((0 NAND 1) OR (NOT 0)) XOR 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(((1 NAND 1) NOR 1) OR 0) OR 1=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 NAND (1 XOR 1)) XOR (0 NAND 1)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NOR 1) NOR ((1 OR 0) NAND 0)=",
+            "target": "0",
+            "prediction": "0",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 XOR 0) NAND 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(NOT 0) OR 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 AND 1) NOR 0=",
+            "target": "1",
+            "prediction": "0",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 NOR (1 XOR 0)) XOR (1 NOR 1)=",
+            "target": "0",
+            "prediction": "0",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (1 AND (1 XOR 1))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NOR (0 NAND (NOT 1))) AND 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NOR 1) XOR (0 XOR 0)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 AND (1 AND 1)) XOR 0=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(NOT 0) XOR (1 AND 1)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 OR ((1 XOR (0 NOR 1)) AND 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 XOR 1) NOR 0) NAND (1 XOR 0)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 OR 0) XOR (1 NAND (0 NAND 1))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 OR (0 XOR (NOT 1))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 NAND (1 OR 1)=",
+            "target": "1",
+            "prediction": "0",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 NAND (1 OR (0 OR 1))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 NOR ((1 NOR 0) NOR 1)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (NOT 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(NOT (0 XOR (0 NAND 0))) XOR 0=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(NOT (0 NAND (0 AND 1))) NAND 0=",
+            "target": "1",
+            "prediction": "0",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          }
+        ]
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "logic",
+        "split": "test",
+        "loss": 0.36668178272247315,
+        "perplexity": 1.442938678032068,
+        "bits_per_token": 0.5290099895180365,
+        "next_token_accuracy": 0.7475,
+        "tokens_evaluated": 2000,
+        "batches_evaluated": 32,
+        "eval_seconds": 0.1516,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "logic_test",
+        "samples_evaluated": 1000,
+        "total_available": 1000,
+        "exact_match_accuracy": 0.495,
+        "macro_task_accuracy": 0.495,
+        "per_task": {
+          "logic": {
+            "samples": 1000,
+            "correct": 495,
+            "accuracy": 0.495
+          }
+        },
+        "eos_hit_rate": 1.0,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 2.0,
+        "max_new_tokens": 2,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "(1 AND 1) OR (NOT 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 NAND (0 OR (1 NOR 1))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT ((1 NAND 1) NOR 0)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 OR ((0 OR 1) OR 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 AND (NOT ((1 XOR 1) XOR 1))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 OR 1) AND 0) NAND (1 AND 1)=",
+            "target": "1",
+            "prediction": "0",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 XOR 0) NOR ((0 AND 1) XOR 0)=",
+            "target": "0",
+            "prediction": "0",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT ((1 NAND 0) OR (1 AND 1))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 AND ((NOT 0) NOR (1 NAND 1))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 AND 1) NAND (1 NAND (1 XOR 0))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 XOR 0) OR (0 NOR 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 OR 1) OR ((0 NOR 1) OR 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT 1) OR 0) XOR 0=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 NOR 1) NAND (NOT 0)) NOR 0=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT ((1 OR (1 AND 0)) AND 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 XOR 0) NOR (0 NAND (1 NOR 1))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 AND (1 XOR 0)=",
+            "target": "1",
+            "prediction": "0",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 OR (1 OR 0)) NAND 0) NAND 1=",
+            "target": "0",
+            "prediction": "0",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(NOT (1 XOR 1)) OR (0 NOR 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 OR (1 XOR 0)) OR 0) AND 1=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NAND 0) OR (0 XOR 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT ((0 NAND 0) NOR 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((0 NOR 0) AND 1) XOR 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NOR (0 NOR 0)) XOR 0=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 OR 0) AND (NOT (NOT 1))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          }
+        ]
+      }
+    },
+    "ood": {
+      "perplexity": {
+        "dataset": "logic",
+        "split": "ood",
+        "loss": 0.36737621784210206,
+        "perplexity": 1.4439410533275865,
+        "bits_per_token": 0.5300118476213441,
+        "next_token_accuracy": 0.752,
+        "tokens_evaluated": 2000,
+        "batches_evaluated": 32,
+        "eval_seconds": 0.1126,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "logic_ood",
+        "samples_evaluated": 1000,
+        "total_available": 1000,
+        "exact_match_accuracy": 0.504,
+        "macro_task_accuracy": 0.504,
+        "per_task": {
+          "logic": {
+            "samples": 1000,
+            "correct": 504,
+            "accuracy": 0.504
+          }
+        },
+        "eos_hit_rate": 1.0,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 2.0,
+        "max_new_tokens": 2,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "((NOT 1) XOR ((0 AND 1) AND 0)) XOR (0 NOR 0)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (1 XOR (1 XOR ((1 NAND 0) NOR (0 XOR (0 NOR 0)))))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT 0) OR (1 AND (0 NOR 0))) NAND ((0 AND 1) XOR (1 XOR 0))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 OR (1 NAND 1)) AND ((NOT 1) XOR 0)=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 AND ((((0 NAND 0) NOR 1) NAND 1) NOR (0 OR 1))) NAND 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (NOT ((1 AND 0) AND (0 OR (0 NAND 0))))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 NAND 0) AND 0) NAND ((0 AND 1) XOR (1 NOR 0))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 NAND (((0 AND 1) OR 0) NAND 1)) NOR 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 OR (NOT (1 OR (0 XOR (1 XOR (1 OR 0)))))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT 1) AND ((1 XOR 1) NAND 1)) AND 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "0 AND ((NOT ((0 NOR 1) NOR (NOT 0))) XOR (1 OR (NOT 0)))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT (0 OR 0)) XOR (1 XOR 1)) NAND 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((1 OR 1) NOR (0 AND (NOT 1))) NOR ((0 AND 1) AND 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (NOT (((0 NAND 1) NAND 0) AND 0))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT 0) NAND 1) AND ((0 OR 0) NOR (NOT (1 NAND (1 OR 1))))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "1 AND ((1 AND (0 AND 0)) NOR (1 AND 0))=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (0 NAND ((1 AND ((1 XOR 1) NOR 1)) AND (1 NAND 1)))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (1 AND (((NOT (0 NAND 1)) XOR (1 OR 1)) NAND 0))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((NOT 0) AND (NOT (1 AND 1))) XOR 1=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 XOR 0) AND (((0 AND 0) AND 0) XOR 1)=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(0 NAND (NOT ((0 AND 1) XOR (NOT 0)))) XOR 1=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "(1 AND 1) AND (0 NOR (1 OR (NOT 1)))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "((((1 XOR 0) OR 0) NOR 1) OR (NOT ((1 XOR 1) XOR 1))) NOR 0=",
+            "target": "1",
+            "prediction": "1",
+            "correct": true,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT (((1 XOR 1) NOR 0) OR (1 AND (NOT 0)))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          },
+          {
+            "input": "NOT ((1 AND (0 NOR 0)) NAND (0 XOR (0 NOR (0 NOR 0))))=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "logic"
+          }
+        ]
+      }
+    }
+  },
+  "generalization": {
+    "test_loss": 0.36668178272247315,
+    "ood_loss": 0.36737621784210206,
+    "loss_gap_ood_minus_test": 0.0006944351196289111,
+    "loss_ratio_ood_over_test": 1.0018938358880907,
+    "test_exact_match": 0.495,
+    "ood_exact_match": 0.504,
+    "accuracy_drop_ood_minus_test": 0.009000000000000008,
+    "accuracy_ratio_ood_over_test": 1.0181818181818183
+  },
+  "gate_analysis": {
+    "status": "not_applicable",
+    "reason": "gate analysis applies to ULTRON-CDFN models"
+  },
+  "gradient_analysis": {
+    "loss": 0.36575645208358765,
+    "supervised_tokens": 64,
+    "total_grad_norm_l2": 0.24695853286932043,
+    "trainable_parameters": 9930,
+    "parameter_tensors": 40,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings": {
+        "parameters": 255,
+        "grad_norm": 0.2429513422136194,
+        "grad_mean_abs": 0.005318465887331495,
+        "grad_max_abs": 0.1073303297162056,
+        "relative_grad_share": 0.9837738319500728,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Positional embeddings": {
+        "parameters": 960,
+        "grad_norm": 0.010680397551979191,
+        "grad_mean_abs": 0.0001258574038123091,
+        "grad_max_abs": 0.0026045937556773424,
+        "relative_grad_share": 0.04324773648388487,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 210,
+        "grad_norm": 0.026290047476323766,
+        "grad_mean_abs": 0.0005839109380238889,
+        "grad_max_abs": 0.01512397825717926,
+        "relative_grad_share": 0.10645531122520598,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention / recurrent input projections": {
+        "parameters": 2880,
+        "grad_norm": 0.01789950533883034,
+        "grad_mean_abs": 8.228486029919522e-05,
+        "grad_max_abs": 0.007352419663220644,
+        "relative_grad_share": 0.072479801085885,
+        "zero_grad_parameter_tensors": 0
+      },
+      "FFN": {
+        "parameters": 5625,
+        "grad_norm": 0.02894015366264532,
+        "grad_mean_abs": 0.0001787708462940322,
+        "grad_max_abs": 0.007918346673250198,
+        "relative_grad_share": 0.11718628761841234,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "gpt.transformer.wte.weight",
+        "shape": [
+          17,
+          15
+        ],
+        "parameters": 255,
+        "grad_norm": 0.2429513422136194,
+        "grad_mean_abs": 0.005318465887331495
+      },
+      {
+        "name": "gpt.transformer.ln_f.weight",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.023596659062187136,
+        "grad_mean_abs": 0.005103706816832225
+      },
+      {
+        "name": "gpt.transformer.h.2.mlp.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.013161445265175554,
+        "grad_mean_abs": 0.0026963484783967336
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.weight",
+        "shape": [
+          15,
+          60
+        ],
+        "parameters": 900,
+        "grad_norm": 0.013095359559498589,
+        "grad_mean_abs": 0.00028995619879828557
+      },
+      {
+        "name": "gpt.transformer.h.2.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.011897049447040191,
+        "grad_mean_abs": 0.002427628388007482
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.01167580252383353,
+        "grad_mean_abs": 0.002377619097630183
+      },
+      {
+        "name": "gpt.transformer.ln_f.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.011561135354695166,
+        "grad_mean_abs": 0.0025520858665307364
+      },
+      {
+        "name": "gpt.transformer.h.2.mlp.c_proj.weight",
+        "shape": [
+          15,
+          60
+        ],
+        "parameters": 900,
+        "grad_norm": 0.01081273467013468,
+        "grad_mean_abs": 0.00020909693506028916
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_proj.weight",
+        "shape": [
+          15,
+          60
+        ],
+        "parameters": 900,
+        "grad_norm": 0.010722368961534825,
+        "grad_mean_abs": 0.0002262147433227963
+      },
+      {
+        "name": "gpt.transformer.wpe.weight",
+        "shape": [
+          64,
+          15
+        ],
+        "parameters": 960,
+        "grad_norm": 0.010680397551979191,
+        "grad_mean_abs": 0.0001258574038123091
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.00896920752178697,
+        "grad_mean_abs": 0.00185932790239652
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.00855944285213537,
+        "grad_mean_abs": 0.001786908134818077
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.007079548343206881,
+        "grad_mean_abs": 0.001461063822110494
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_proj.weight",
+        "shape": [
+          15,
+          15
+        ],
+        "parameters": 225,
+        "grad_norm": 0.004812144967609508,
+        "grad_mean_abs": 0.00022373217675420972
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_fc.weight",
+        "shape": [
+          60,
+          15
+        ],
+        "parameters": 900,
+        "grad_norm": 0.004612368313183225,
+        "grad_mean_abs": 9.047347638342115e-05
+      },
+      {
+        "name": "gpt.transformer.h.2.mlp.c_fc.weight",
+        "shape": [
+          60,
+          15
+        ],
+        "parameters": 900,
+        "grad_norm": 0.0039663020162916465,
+        "grad_mean_abs": 8.604330321153005e-05
+      },
+      {
+        "name": "gpt.transformer.h.2.attn.c_proj.weight",
+        "shape": [
+          15,
+          15
+        ],
+        "parameters": 225,
+        "grad_norm": 0.00343851953188183,
+        "grad_mean_abs": 0.00014552146196365357
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_fc.weight",
+        "shape": [
+          60,
+          15
+        ],
+        "parameters": 900,
+        "grad_norm": 0.0033746503808677387,
+        "grad_mean_abs": 8.281387388706207e-05
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.weight",
+        "shape": [
+          15,
+          15
+        ],
+        "parameters": 225,
+        "grad_norm": 0.0027123537895380996,
+        "grad_mean_abs": 9.119454357359145e-05
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_attn.weight",
+        "shape": [
+          45,
+          15
+        ],
+        "parameters": 675,
+        "grad_norm": 0.001754170556954622,
+        "grad_mean_abs": 2.837022421536622e-05
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "generated_examples": {
+    "dataset": "logic",
+    "examples": [
+      {
+        "prompt": "(1 AND 1) OR (NOT 0)=",
+        "target": "1",
+        "task": "logic",
+        "generated_text": "1",
+        "hit_eos": true,
+        "greedy": true
+      },
+      {
+        "prompt": "1 NAND (0 OR (1 NOR 1))=",
+        "target": "1",
+        "task": "logic",
+        "generated_text": "1",
+        "hit_eos": true,
+        "greedy": true
+      },
+      {
+        "prompt": "NOT ((1 NAND 1) NOR 0)=",
+        "target": "0",
+        "task": "logic",
+        "generated_text": "1",
+        "hit_eos": true,
+        "greedy": true
+      }
+    ]
+  },
+  "evaluation_seconds": 1.848
+}

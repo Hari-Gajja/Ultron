@@ -1,0 +1,24 @@
+{
+  "schema": "ultron-checkpoint-v1",
+  "saved_at": "2026-12-19T16:45:54+0530",
+  "step": 501,
+  "model_name": "nanogpt",
+  "model_config": {
+    "vocab_size": 17,
+    "block_size": 64,
+    "n_layer": 3,
+    "n_head": 3,
+    "n_embd": 15,
+    "dropout": 0.0,
+    "bias": true,
+    "target_parameters": 10000
+  },
+  "num_trainable_parameters": 9930,
+  "best_val_loss": 0.3663404750823975,
+  "extra": {
+    "dataset": "logic",
+    "seed": 42,
+    "profile": "quick",
+    "run_id": "primary_quick_B_logic_nanogpt_seed42"
+  }
+}

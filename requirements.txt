@@ -1,0 +1,13 @@
+# Core scientific Python stack (CPU PyTorch is sufficient; CUDA optional)
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+PyYAML>=6.0
+requests>=2.31
+datasets>=2.18
+psutil>=5.9
+tensorboard>=2.15
+pytest>=8.0

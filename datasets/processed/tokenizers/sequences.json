@@ -1,0 +1,256 @@
+{
+  "chars": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    "=",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "special_tokens": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>"
+  ],
+  "id_to_token": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    "=",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "token_to_id": {
+    "<PAD>": 0,
+    "<BOS>": 1,
+    "<EOS>": 2,
+    "<UNK>": 3,
+    "0": 4,
+    "1": 5,
+    "2": 6,
+    "3": 7,
+    "4": 8,
+    "5": 9,
+    "6": 10,
+    "7": 11,
+    "8": 12,
+    "9": 13,
+    ":": 14,
+    "=": 15,
+    "a": 16,
+    "b": 17,
+    "c": 18,
+    "d": 19,
+    "e": 20,
+    "f": 21,
+    "g": 22,
+    "h": 23,
+    "i": 24,
+    "j": 25,
+    "k": 26,
+    "l": 27,
+    "m": 28,
+    "n": 29,
+    "o": 30,
+    "p": 31,
+    "q": 32,
+    "r": 33,
+    "s": 34,
+    "t": 35,
+    "u": 36,
+    "v": 37,
+    "w": 38,
+    "x": 39,
+    "y": 40,
+    "z": 41
+  },
+  "metadata": {
+    "dataset": "sequences",
+    "built_from": "training split only",
+    "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+    "special_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<EOS>",
+      "<UNK>"
+    ],
+    "max_vocab_size_requested": 64,
+    "native_unique_chars": 38,
+    "retained_chars": 38,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "total_training_characters": 359919,
+    "top_character_frequencies": [
+      {
+        "char": "e",
+        "count": 21518
+      },
+      {
+        "char": ":",
+        "count": 19999
+      },
+      {
+        "char": "o",
+        "count": 17611
+      },
+      {
+        "char": "t",
+        "count": 17567
+      },
+      {
+        "char": "r",
+        "count": 17533
+      },
+      {
+        "char": "n",
+        "count": 17487
+      },
+      {
+        "char": "i",
+        "count": 17396
+      },
+      {
+        "char": "=",
+        "count": 16000
+      },
+      {
+        "char": "p",
+        "count": 13661
+      },
+      {
+        "char": "s",
+        "count": 13394
+      },
+      {
+        "char": "a",
+        "count": 13391
+      },
+      {
+        "char": "v",
+        "count": 9685
+      },
+      {
+        "char": "y",
+        "count": 9669
+      },
+      {
+        "char": "l",
+        "count": 9524
+      },
+      {
+        "char": "c",
+        "count": 9510
+      },
+      {
+        "char": "g",
+        "count": 9459
+      },
+      {
+        "char": "1",
+        "count": 6493
+      },
+      {
+        "char": "2",
+        "count": 6218
+      },
+      {
+        "char": "4",
+        "count": 6056
+      },
+      {
+        "char": "3",
+        "count": 6014
+      }
+    ],
+    "unmapped_characters": [],
+    "training_unknown_rate": 0.0,
+    "split_unknown_rates": {
+      "train": {
+        "characters": 359919,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 45414,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 45003,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "vocab_size": 42,
+    "expanded_beyond_target": false
+  }
+}

@@ -1,0 +1,4443 @@
+{
+  "schema": "ultron-statistical-analysis-v1",
+  "generated_at": "2026-12-19T16:50:21+0530",
+  "source": "results/comparison.json",
+  "reference_model": "ultron",
+  "baseline_model": "nanogpt",
+  "n_seeds_max": 5,
+  "metric_direction": {
+    "lower_is_better": [
+      "test_loss",
+      "test_perplexity",
+      "validation_loss",
+      "validation_perplexity",
+      "ood_loss",
+      "ood_perplexity"
+    ],
+    "higher_is_better": [
+      "test_next_token_accuracy",
+      "test_exact_match_accuracy",
+      "ood_exact_match_accuracy"
+    ]
+  },
+  "analyses": [
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.042817866536261
+      ],
+      "baseline_values": [
+        1.8638649027342862
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.17895296380197467
+      ],
+      "ultron_mean": 2.042817866536261,
+      "ultron_std": 0.0,
+      "ultron_median": 2.042817866536261,
+      "baseline_mean": 1.8638649027342862,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8638649027342862,
+      "mean_difference": 0.17895296380197467,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 9.601176755860955,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        7.712310871031906
+      ],
+      "baseline_values": [
+        6.448611928307959
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.2636989427239467
+      ],
+      "ultron_mean": 7.712310871031906,
+      "ultron_std": 0.0,
+      "ultron_median": 7.712310871031906,
+      "baseline_mean": 6.448611928307959,
+      "baseline_std": 0.0,
+      "baseline_median": 6.448611928307959,
+      "mean_difference": 1.2636989427239467,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 19.596448922233822,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.0637431920131792
+      ],
+      "baseline_values": [
+        1.838375683365581
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.22536750864759814
+      ],
+      "ultron_mean": 2.0637431920131792,
+      "ultron_std": 0.0,
+      "ultron_median": 2.0637431920131792,
+      "baseline_mean": 1.838375683365581,
+      "baseline_std": 0.0,
+      "baseline_median": 1.838375683365581,
+      "mean_difference": 0.22536750864759814,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 12.259056224841359,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        7.875393817345964
+      ],
+      "baseline_values": [
+        6.286318991101962
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.5890748262440022
+      ],
+      "ultron_mean": 7.875393817345964,
+      "ultron_std": 0.0,
+      "ultron_median": 7.875393817345964,
+      "baseline_mean": 6.286318991101962,
+      "baseline_std": 0.0,
+      "baseline_median": 6.286318991101962,
+      "mean_difference": 1.5890748262440022,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 25.278304020099444,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.2142008459200464
+      ],
+      "baseline_values": [
+        2.4254076644423725
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.7887931814776739
+      ],
+      "ultron_mean": 3.2142008459200464,
+      "ultron_std": 0.0,
+      "ultron_median": 3.2142008459200464,
+      "baseline_mean": 2.4254076644423725,
+      "baseline_std": 0.0,
+      "baseline_median": 2.4254076644423725,
+      "mean_difference": 0.7887931814776739,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 32.52208661833457,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        24.883398293921697
+      ],
+      "baseline_values": [
+        11.306837875621428
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        13.57656041830027
+      ],
+      "ultron_mean": 24.883398293921697,
+      "ultron_std": 0.0,
+      "ultron_median": 24.883398293921697,
+      "baseline_mean": 11.306837875621428,
+      "baseline_std": 0.0,
+      "baseline_median": 11.306837875621428,
+      "mean_difference": 13.57656041830027,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 120.07389305167779,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.3109728335103961
+      ],
+      "baseline_values": [
+        0.32766732432842616
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.01669449081803004
+      ],
+      "ultron_mean": 0.3109728335103961,
+      "ultron_std": 0.0,
+      "ultron_median": 0.3109728335103961,
+      "baseline_mean": 0.32766732432842616,
+      "baseline_std": 0.0,
+      "baseline_median": 0.32766732432842616,
+      "mean_difference": -0.01669449081803004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.0949513663733175,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0018
+      ],
+      "baseline_values": [
+        0.0046
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0028
+      ],
+      "ultron_mean": 0.0018,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0018,
+      "baseline_mean": 0.0046,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0046,
+      "mean_difference": -0.0028,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -60.8695652173913,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0
+      ],
+      "baseline_values": [
+        0.0
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.0
+      ],
+      "ultron_mean": 0.0,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0,
+      "baseline_mean": 0.0,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0,
+      "mean_difference": 0.0,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": null,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.042817866536261
+      ],
+      "baseline_values": [
+        1.861623586011161
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.1811942805250999
+      ],
+      "ultron_mean": 2.042817866536261,
+      "ultron_std": 0.0,
+      "ultron_median": 2.042817866536261,
+      "baseline_mean": 1.861623586011161,
+      "baseline_std": 0.0,
+      "baseline_median": 1.861623586011161,
+      "mean_difference": 0.1811942805250999,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 9.733131976122996,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        7.712310871031906
+      ],
+      "baseline_values": [
+        6.434174731760897
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.2781361392710089
+      ],
+      "ultron_mean": 7.712310871031906,
+      "ultron_std": 0.0,
+      "ultron_median": 7.712310871031906,
+      "baseline_mean": 6.434174731760897,
+      "baseline_std": 0.0,
+      "baseline_median": 6.434174731760897,
+      "mean_difference": 1.2781361392710089,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 19.864803064202924,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.0637431920131792
+      ],
+      "baseline_values": [
+        1.8397364916459793
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.22400670036719994
+      ],
+      "ultron_mean": 2.0637431920131792,
+      "ultron_std": 0.0,
+      "ultron_median": 2.0637431920131792,
+      "baseline_mean": 1.8397364916459793,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8397364916459793,
+      "mean_difference": 0.22400670036719994,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 12.17602093475817,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        7.875393817345964
+      ],
+      "baseline_values": [
+        6.294879289179535
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.5805145281664288
+      ],
+      "ultron_mean": 7.875393817345964,
+      "ultron_std": 0.0,
+      "ultron_median": 7.875393817345964,
+      "baseline_mean": 6.294879289179535,
+      "baseline_std": 0.0,
+      "baseline_median": 6.294879289179535,
+      "mean_difference": 1.5805145281664288,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 25.107940209166912,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.2142008459200464
+      ],
+      "baseline_values": [
+        2.411002521032612
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8031983248874344
+      ],
+      "ultron_mean": 3.2142008459200464,
+      "ultron_std": 0.0,
+      "ultron_median": 3.2142008459200464,
+      "baseline_mean": 2.411002521032612,
+      "baseline_std": 0.0,
+      "baseline_median": 2.411002521032612,
+      "mean_difference": 0.8031983248874344,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 33.31387329049458,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        24.883398293921697
+      ],
+      "baseline_values": [
+        11.14512877224475
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        13.738269521676948
+      ],
+      "ultron_mean": 24.883398293921697,
+      "ultron_std": 0.0,
+      "ultron_median": 24.883398293921697,
+      "baseline_mean": 11.14512877224475,
+      "baseline_std": 0.0,
+      "baseline_median": 11.14512877224475,
+      "mean_difference": 13.738269521676948,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 123.26703264200968,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.3109728335103961
+      ],
+      "baseline_values": [
+        0.3290332372135377
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.018060403703141603
+      ],
+      "ultron_mean": 0.3109728335103961,
+      "ultron_std": 0.0,
+      "ultron_median": 0.3109728335103961,
+      "baseline_mean": 0.3290332372135377,
+      "baseline_std": 0.0,
+      "baseline_median": 0.3290332372135377,
+      "mean_difference": -0.018060403703141603,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.488929889298894,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0018
+      ],
+      "baseline_values": [
+        0.0052
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0034
+      ],
+      "ultron_mean": 0.0018,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0018,
+      "baseline_mean": 0.0052,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0052,
+      "mean_difference": -0.0034,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -65.38461538461539,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0
+      ],
+      "baseline_values": [
+        0.0
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.0
+      ],
+      "ultron_mean": 0.0,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0,
+      "baseline_mean": 0.0,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0,
+      "mean_difference": 0.0,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": null,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.34708104395866396
+      ],
+      "baseline_values": [
+        0.36668178272247315
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.01960073876380919
+      ],
+      "ultron_mean": 0.34708104395866396,
+      "ultron_std": 0.0,
+      "ultron_median": 0.34708104395866396,
+      "baseline_mean": 0.36668178272247315,
+      "baseline_std": 0.0,
+      "baseline_median": 0.36668178272247315,
+      "mean_difference": -0.01960073876380919,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.345435657665112,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.4149313923651075
+      ],
+      "baseline_values": [
+        1.442938678032068
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.028007285666960646
+      ],
+      "ultron_mean": 1.4149313923651075,
+      "ultron_std": 0.0,
+      "ultron_median": 1.4149313923651075,
+      "baseline_mean": 1.442938678032068,
+      "baseline_std": 0.0,
+      "baseline_median": 1.442938678032068,
+      "mean_difference": -0.028007285666960646,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.9409893222321821,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.34937454223632813
+      ],
+      "baseline_values": [
+        0.36660320043563843
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0172286581993103
+      ],
+      "ultron_mean": 0.34937454223632813,
+      "ultron_std": 0.0,
+      "ultron_median": 0.34937454223632813,
+      "baseline_mean": 0.36660320043563843,
+      "baseline_std": 0.0,
+      "baseline_median": 0.36660320043563843,
+      "mean_difference": -0.0172286581993103,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -4.69953840523959,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.4181802592877326
+      ],
+      "baseline_values": [
+        1.4428252930660692
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0246450337783366
+      ],
+      "ultron_mean": 1.4181802592877326,
+      "ultron_std": 0.0,
+      "ultron_median": 1.4181802592877326,
+      "baseline_mean": 1.4428252930660692,
+      "baseline_std": 0.0,
+      "baseline_median": 1.4428252930660692,
+      "mean_difference": -0.0246450337783366,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.7081093530017613,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.013277853012085
+      ],
+      "baseline_values": [
+        0.36737621784210206
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        2.6459016351699827
+      ],
+      "ultron_mean": 3.013277853012085,
+      "ultron_std": 0.0,
+      "ultron_median": 3.013277853012085,
+      "baseline_mean": 0.36737621784210206,
+      "baseline_std": 0.0,
+      "baseline_median": 0.36737621784210206,
+      "mean_difference": 2.6459016351699827,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 720.2158187352205,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        20.354008146534323
+      ],
+      "baseline_values": [
+        1.4439410533275865
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        18.910067093206735
+      ],
+      "ultron_mean": 20.354008146534323,
+      "ultron_std": 0.0,
+      "ultron_median": 20.354008146534323,
+      "baseline_mean": 1.4439410533275865,
+      "baseline_std": 0.0,
+      "baseline_median": 1.4439410533275865,
+      "mean_difference": 18.910067093206735,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1309.6148938786778,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.7695
+      ],
+      "baseline_values": [
+        0.7475
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.02199999999999991
+      ],
+      "ultron_mean": 0.7695,
+      "ultron_std": 0.0,
+      "ultron_median": 0.7695,
+      "baseline_mean": 0.7475,
+      "baseline_std": 0.0,
+      "baseline_median": 0.7475,
+      "mean_difference": 0.02199999999999991,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.9431438127090175,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.539
+      ],
+      "baseline_values": [
+        0.495
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.04400000000000004
+      ],
+      "ultron_mean": 0.539,
+      "ultron_std": 0.0,
+      "ultron_median": 0.539,
+      "baseline_mean": 0.495,
+      "baseline_std": 0.0,
+      "baseline_median": 0.495,
+      "mean_difference": 0.04400000000000004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 8.888888888888896,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.119
+      ],
+      "baseline_values": [
+        0.504
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.385
+      ],
+      "ultron_mean": 0.119,
+      "ultron_std": 0.0,
+      "ultron_median": 0.119,
+      "baseline_mean": 0.504,
+      "baseline_std": 0.0,
+      "baseline_median": 0.504,
+      "mean_difference": -0.385,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -76.38888888888889,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.34708104395866396
+      ],
+      "baseline_values": [
+        0.3664636161327362
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.019382572174072243
+      ],
+      "ultron_mean": 0.34708104395866396,
+      "ultron_std": 0.0,
+      "ultron_median": 0.34708104395866396,
+      "baseline_mean": 0.3664636161327362,
+      "baseline_std": 0.0,
+      "baseline_median": 0.3664636161327362,
+      "mean_difference": -0.019382572174072243,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.28908500620474,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.4149313923651075
+      ],
+      "baseline_values": [
+        1.4426239113585166
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.027692518993409188
+      ],
+      "ultron_mean": 1.4149313923651075,
+      "ultron_std": 0.0,
+      "ultron_median": 1.4149313923651075,
+      "baseline_mean": 1.4426239113585166,
+      "baseline_std": 0.0,
+      "baseline_median": 1.4426239113585166,
+      "mean_difference": -0.027692518993409188,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.919593788469178,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.34937454223632813
+      ],
+      "baseline_values": [
+        0.3663716983795166
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.016997156143188474
+      ],
+      "ultron_mean": 0.34937454223632813,
+      "ultron_std": 0.0,
+      "ultron_median": 0.34937454223632813,
+      "baseline_mean": 0.3663716983795166,
+      "baseline_std": 0.0,
+      "baseline_median": 0.3663716983795166,
+      "mean_difference": -0.016997156143188474,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -4.639320181762916,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.4181802592877326
+      ],
+      "baseline_values": [
+        1.4424913147039302
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.024311055416197602
+      ],
+      "ultron_mean": 1.4181802592877326,
+      "ultron_std": 0.0,
+      "ultron_median": 1.4181802592877326,
+      "baseline_mean": 1.4424913147039302,
+      "baseline_std": 0.0,
+      "baseline_median": 1.4424913147039302,
+      "mean_difference": -0.024311055416197602,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.6853519441250446,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.013277853012085
+      ],
+      "baseline_values": [
+        0.36716085839271545
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        2.6461169946193697
+      ],
+      "ultron_mean": 3.013277853012085,
+      "ultron_std": 0.0,
+      "ultron_median": 3.013277853012085,
+      "baseline_mean": 0.36716085839271545,
+      "baseline_std": 0.0,
+      "baseline_median": 0.36716085839271545,
+      "mean_difference": 2.6461169946193697,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 720.696919111427,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        20.354008146534323
+      ],
+      "baseline_values": [
+        1.4436301204597624
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        18.91037802607456
+      ],
+      "ultron_mean": 20.354008146534323,
+      "ultron_std": 0.0,
+      "ultron_median": 20.354008146534323,
+      "baseline_mean": 1.4436301204597624,
+      "baseline_std": 0.0,
+      "baseline_median": 1.4436301204597624,
+      "mean_difference": 18.91037802607456,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1309.9185004571705,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.7695
+      ],
+      "baseline_values": [
+        0.7475
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.02199999999999991
+      ],
+      "ultron_mean": 0.7695,
+      "ultron_std": 0.0,
+      "ultron_median": 0.7695,
+      "baseline_mean": 0.7475,
+      "baseline_std": 0.0,
+      "baseline_median": 0.7475,
+      "mean_difference": 0.02199999999999991,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.9431438127090175,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.539
+      ],
+      "baseline_values": [
+        0.495
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.04400000000000004
+      ],
+      "ultron_mean": 0.539,
+      "ultron_std": 0.0,
+      "ultron_median": 0.539,
+      "baseline_mean": 0.495,
+      "baseline_std": 0.0,
+      "baseline_median": 0.495,
+      "mean_difference": 0.04400000000000004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 8.888888888888896,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.119
+      ],
+      "baseline_values": [
+        0.504
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.385
+      ],
+      "ultron_mean": 0.119,
+      "ultron_std": 0.0,
+      "ultron_median": 0.119,
+      "baseline_mean": 0.504,
+      "baseline_std": 0.0,
+      "baseline_median": 0.504,
+      "mean_difference": -0.385,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -76.38888888888889,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.176707444190979
+      ],
+      "baseline_values": [
+        2.2033939599990844
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.026686515808105327
+      ],
+      "ultron_mean": 2.176707444190979,
+      "ultron_std": 0.0,
+      "ultron_median": 2.176707444190979,
+      "baseline_mean": 2.2033939599990844,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2033939599990844,
+      "mean_difference": -0.026686515808105327,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.2111549860160467,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        8.817227200142291
+      ],
+      "baseline_values": [
+        9.055696072502611
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.2384688723603201
+      ],
+      "ultron_mean": 8.817227200142291,
+      "ultron_std": 0.0,
+      "ultron_median": 8.817227200142291,
+      "baseline_mean": 9.055696072502611,
+      "baseline_std": 0.0,
+      "baseline_median": 9.055696072502611,
+      "mean_difference": -0.2384688723603201,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.6333577281201466,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.178996858596802
+      ],
+      "baseline_values": [
+        2.2078040409088135
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.028807182312011737
+      ],
+      "ultron_mean": 2.178996858596802,
+      "ultron_std": 0.0,
+      "ultron_median": 2.178996858596802,
+      "baseline_mean": 2.2078040409088135,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2078040409088135,
+      "mean_difference": -0.028807182312011737,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.3047889114358917,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        8.837436612146032
+      ],
+      "baseline_values": [
+        9.095720615744165
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.2582840035981331
+      ],
+      "ultron_mean": 8.837436612146032,
+      "ultron_std": 0.0,
+      "ultron_median": 8.837436612146032,
+      "baseline_mean": 9.095720615744165,
+      "baseline_std": 0.0,
+      "baseline_median": 9.095720615744165,
+      "mean_difference": -0.2582840035981331,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.839621119750077,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.348486328125
+      ],
+      "baseline_values": [
+        0.337685546875
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.010800781250000002
+      ],
+      "ultron_mean": 0.348486328125,
+      "ultron_std": 0.0,
+      "ultron_median": 0.348486328125,
+      "baseline_mean": 0.337685546875,
+      "baseline_std": 0.0,
+      "baseline_median": 0.337685546875,
+      "mean_difference": 0.010800781250000002,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.198473061684838,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.176707444190979
+      ],
+      "baseline_values": [
+        2.2033939599990844
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.026686515808105327
+      ],
+      "ultron_mean": 2.176707444190979,
+      "ultron_std": 0.0,
+      "ultron_median": 2.176707444190979,
+      "baseline_mean": 2.2033939599990844,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2033939599990844,
+      "mean_difference": -0.026686515808105327,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.2111549860160467,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        8.817227200142291
+      ],
+      "baseline_values": [
+        9.055696072502611
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.2384688723603201
+      ],
+      "ultron_mean": 8.817227200142291,
+      "ultron_std": 0.0,
+      "ultron_median": 8.817227200142291,
+      "baseline_mean": 9.055696072502611,
+      "baseline_std": 0.0,
+      "baseline_median": 9.055696072502611,
+      "mean_difference": -0.2384688723603201,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.6333577281201466,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.178996858596802
+      ],
+      "baseline_values": [
+        2.2078040409088135
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.028807182312011737
+      ],
+      "ultron_mean": 2.178996858596802,
+      "ultron_std": 0.0,
+      "ultron_median": 2.178996858596802,
+      "baseline_mean": 2.2078040409088135,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2078040409088135,
+      "mean_difference": -0.028807182312011737,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.3047889114358917,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        8.837436612146032
+      ],
+      "baseline_values": [
+        9.095720615744165
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.2582840035981331
+      ],
+      "ultron_mean": 8.837436612146032,
+      "ultron_std": 0.0,
+      "ultron_median": 8.837436612146032,
+      "baseline_mean": 9.095720615744165,
+      "baseline_std": 0.0,
+      "baseline_median": 9.095720615744165,
+      "mean_difference": -0.2582840035981331,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.839621119750077,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.348486328125
+      ],
+      "baseline_values": [
+        0.337685546875
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.010800781250000002
+      ],
+      "ultron_mean": 0.348486328125,
+      "ultron_std": 0.0,
+      "ultron_median": 0.348486328125,
+      "baseline_mean": 0.337685546875,
+      "baseline_std": 0.0,
+      "baseline_median": 0.337685546875,
+      "mean_difference": 0.010800781250000002,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.198473061684838,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.935407301066647
+      ],
+      "baseline_values": [
+        1.863889654019244
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.07151764704740304
+      ],
+      "ultron_mean": 1.935407301066647,
+      "ultron_std": 0.0,
+      "ultron_median": 1.935407301066647,
+      "baseline_mean": 1.863889654019244,
+      "baseline_std": 0.0,
+      "baseline_median": 1.863889654019244,
+      "mean_difference": 0.07151764704740304,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.837010785117253,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        6.926864800314759
+      ],
+      "baseline_values": [
+        6.448771541714689
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.4780932586000697
+      ],
+      "ultron_mean": 6.926864800314759,
+      "ultron_std": 0.0,
+      "ultron_median": 6.926864800314759,
+      "baseline_mean": 6.448771541714689,
+      "baseline_std": 0.0,
+      "baseline_median": 6.448771541714689,
+      "mean_difference": 0.4780932586000697,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.413710588248682,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.9253788409846844
+      ],
+      "baseline_values": [
+        1.8509302241259282
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.07444861685875614
+      ],
+      "ultron_mean": 1.9253788409846844,
+      "ultron_std": 0.0,
+      "ultron_median": 1.9253788409846844,
+      "baseline_mean": 1.8509302241259282,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8509302241259282,
+      "mean_difference": 0.07444861685875614,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.02222708821524,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        6.857746169159205
+      ],
+      "baseline_values": [
+        6.365738332641449
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.4920078365177565
+      ],
+      "ultron_mean": 6.857746169159205,
+      "ultron_std": 0.0,
+      "ultron_median": 6.857746169159205,
+      "baseline_mean": 6.365738332641449,
+      "baseline_std": 0.0,
+      "baseline_median": 6.365738332641449,
+      "mean_difference": 0.4920078365177565,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.728998755649433,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.4309711067662034
+      ],
+      "baseline_values": [
+        2.2815195645374984
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.14945154222870505
+      ],
+      "ultron_mean": 2.4309711067662034,
+      "ultron_std": 0.0,
+      "ultron_median": 2.4309711067662034,
+      "baseline_mean": 2.2815195645374984,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2815195645374984,
+      "mean_difference": 0.14945154222870505,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 6.550526436489329,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        11.369918124967528
+      ],
+      "baseline_values": [
+        9.791547999644163
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.5783701253233655
+      ],
+      "ultron_mean": 11.369918124967528,
+      "ultron_std": 0.0,
+      "ultron_median": 11.369918124967528,
+      "baseline_mean": 9.791547999644163,
+      "baseline_std": 0.0,
+      "baseline_median": 9.791547999644163,
+      "mean_difference": 1.5783701253233655,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 16.119720042027325,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.3920477137176938
+      ],
+      "baseline_values": [
+        0.3763419483101392
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.01570576540755464
+      ],
+      "ultron_mean": 0.3920477137176938,
+      "ultron_std": 0.0,
+      "ultron_median": 0.3920477137176938,
+      "baseline_mean": 0.3763419483101392,
+      "baseline_std": 0.0,
+      "baseline_median": 0.3763419483101392,
+      "mean_difference": 0.01570576540755464,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.173269941891169,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.025
+      ],
+      "baseline_values": [
+        0.0265
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0014999999999999979
+      ],
+      "ultron_mean": 0.025,
+      "ultron_std": 0.0,
+      "ultron_median": 0.025,
+      "baseline_mean": 0.0265,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0265,
+      "mean_difference": -0.0014999999999999979,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.660377358490559,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.02
+      ],
+      "baseline_values": [
+        0.016
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.004
+      ],
+      "ultron_mean": 0.02,
+      "ultron_std": 0.0,
+      "ultron_median": 0.02,
+      "baseline_mean": 0.016,
+      "baseline_std": 0.0,
+      "baseline_median": 0.016,
+      "mean_difference": 0.004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 25.0,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.935407301066647
+      ],
+      "baseline_values": [
+        1.8596046553928383
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.07580264567380879
+      ],
+      "ultron_mean": 1.935407301066647,
+      "ultron_std": 0.0,
+      "ultron_median": 1.935407301066647,
+      "baseline_mean": 1.8596046553928383,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8596046553928383,
+      "mean_difference": 0.07580264567380879,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.076277474030931,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        6.926864800314759
+      ],
+      "baseline_values": [
+        6.421197683679119
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.5056671166356397
+      ],
+      "ultron_mean": 6.926864800314759,
+      "ultron_std": 0.0,
+      "ultron_median": 6.926864800314759,
+      "baseline_mean": 6.421197683679119,
+      "baseline_std": 0.0,
+      "baseline_median": 6.421197683679119,
+      "mean_difference": 0.5056671166356397,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.874965723620431,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.9253788409846844
+      ],
+      "baseline_values": [
+        1.8473057873414294
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.07807305364325501
+      ],
+      "ultron_mean": 1.9253788409846844,
+      "ultron_std": 0.0,
+      "ultron_median": 1.9253788409846844,
+      "baseline_mean": 1.8473057873414294,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8473057873414294,
+      "mean_difference": 0.07807305364325501,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.226319983310111,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        6.857746169159205
+      ],
+      "baseline_values": [
+        6.342707877893511
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.5150382912656948
+      ],
+      "ultron_mean": 6.857746169159205,
+      "ultron_std": 0.0,
+      "ultron_median": 6.857746169159205,
+      "baseline_mean": 6.342707877893511,
+      "baseline_std": 0.0,
+      "baseline_median": 6.342707877893511,
+      "mean_difference": 0.5150382912656948,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 8.120164150406138,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.4309711067662034
+      ],
+      "baseline_values": [
+        2.2804911366907117
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.15047997007549174
+      ],
+      "ultron_mean": 2.4309711067662034,
+      "ultron_std": 0.0,
+      "ultron_median": 2.4309711067662034,
+      "baseline_mean": 2.2804911366907117,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2804911366907117,
+      "mean_difference": 0.15047997007549174,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 6.5985772825172075,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        11.369918124967528
+      ],
+      "baseline_values": [
+        9.78148327532665
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.588434849640878
+      ],
+      "ultron_mean": 11.369918124967528,
+      "ultron_std": 0.0,
+      "ultron_median": 11.369918124967528,
+      "baseline_mean": 9.78148327532665,
+      "baseline_std": 0.0,
+      "baseline_median": 9.78148327532665,
+      "mean_difference": 1.588434849640878,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 16.239202224550475,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.3920477137176938
+      ],
+      "baseline_values": [
+        0.37773359840954274
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.014314115308151076
+      ],
+      "ultron_mean": 0.3920477137176938,
+      "ultron_std": 0.0,
+      "ultron_median": 0.3920477137176938,
+      "baseline_mean": 0.37773359840954274,
+      "baseline_std": 0.0,
+      "baseline_median": 0.37773359840954274,
+      "mean_difference": 0.014314115308151076,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.7894736842105217,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.025
+      ],
+      "baseline_values": [
+        0.0265
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0014999999999999979
+      ],
+      "ultron_mean": 0.025,
+      "ultron_std": 0.0,
+      "ultron_median": 0.025,
+      "baseline_mean": 0.0265,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0265,
+      "mean_difference": -0.0014999999999999979,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.660377358490559,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.02
+      ],
+      "baseline_values": [
+        0.016
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.004
+      ],
+      "ultron_mean": 0.02,
+      "ultron_std": 0.0,
+      "ultron_median": 0.02,
+      "baseline_mean": 0.016,
+      "baseline_std": 0.0,
+      "baseline_median": 0.016,
+      "mean_difference": 0.004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 25.0,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.3036095713076317
+      ],
+      "baseline_values": [
+        3.263794128052489
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.039815443255142746
+      ],
+      "ultron_mean": 3.3036095713076317,
+      "ultron_std": 0.0,
+      "ultron_median": 3.3036095713076317,
+      "baseline_mean": 3.263794128052489,
+      "baseline_std": 0.0,
+      "baseline_median": 3.263794128052489,
+      "mean_difference": 0.039815443255142746,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1.219912828230397,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        27.210680762240287
+      ],
+      "baseline_values": [
+        26.148560156352744
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.062120605887543
+      ],
+      "ultron_mean": 27.210680762240287,
+      "ultron_std": 0.0,
+      "ultron_median": 27.210680762240287,
+      "baseline_mean": 26.148560156352744,
+      "baseline_std": 0.0,
+      "baseline_median": 26.148560156352744,
+      "mean_difference": 1.062120605887543,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.061870326842844,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.3286443087856417
+      ],
+      "baseline_values": [
+        3.290134590445377
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.03850971834026451
+      ],
+      "ultron_mean": 3.3286443087856417,
+      "ultron_std": 0.0,
+      "ultron_median": 3.3286443087856417,
+      "baseline_mean": 3.290134590445377,
+      "baseline_std": 0.0,
+      "baseline_median": 3.290134590445377,
+      "mean_difference": 0.03850971834026451,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1.170460273938263,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        27.90049160116816
+      ],
+      "baseline_values": [
+        26.846476692007826
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.0540149091603332
+      ],
+      "ultron_mean": 27.90049160116816,
+      "ultron_std": 0.0,
+      "ultron_median": 27.90049160116816,
+      "baseline_mean": 26.846476692007826,
+      "baseline_std": 0.0,
+      "baseline_median": 26.846476692007826,
+      "mean_difference": 1.0540149091603332,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.926082819925911,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        4.0989833198677195
+      ],
+      "baseline_values": [
+        4.118613338680477
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.019630018812757832
+      ],
+      "ultron_mean": 4.0989833198677195,
+      "ultron_std": 0.0,
+      "ultron_median": 4.0989833198677195,
+      "baseline_mean": 4.118613338680477,
+      "baseline_std": 0.0,
+      "baseline_median": 4.118613338680477,
+      "mean_difference": -0.019630018812757832,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -0.4766171815256371,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        60.27897200024184
+      ],
+      "baseline_values": [
+        61.4739396009418
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -1.194967600699954
+      ],
+      "ultron_mean": 60.27897200024184,
+      "ultron_std": 0.0,
+      "ultron_median": 60.27897200024184,
+      "baseline_mean": 61.4739396009418,
+      "baseline_std": 0.0,
+      "baseline_median": 61.4739396009418,
+      "mean_difference": -1.194967600699954,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.9438604528310508,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.17365269461077845
+      ],
+      "baseline_values": [
+        0.17669923311272193
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0030465385019434743
+      ],
+      "ultron_mean": 0.17365269461077845,
+      "ultron_std": 0.0,
+      "ultron_median": 0.17365269461077845,
+      "baseline_mean": 0.17669923311272193,
+      "baseline_std": 0.0,
+      "baseline_median": 0.17669923311272193,
+      "mean_difference": -0.0030465385019434743,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.7241379310344787,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0095
+      ],
+      "baseline_values": [
+        0.0075
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.002
+      ],
+      "ultron_mean": 0.0095,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0095,
+      "baseline_mean": 0.0075,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0075,
+      "mean_difference": 0.002,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 26.666666666666668,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.002
+      ],
+      "baseline_values": [
+        0.003
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.001
+      ],
+      "ultron_mean": 0.002,
+      "ultron_std": 0.0,
+      "ultron_median": 0.002,
+      "baseline_mean": 0.003,
+      "baseline_std": 0.0,
+      "baseline_median": 0.003,
+      "mean_difference": -0.001,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -33.333333333333336,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.3036095713076317
+      ],
+      "baseline_values": [
+        3.2609465132492006
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.04266305805843107
+      ],
+      "ultron_mean": 3.3036095713076317,
+      "ultron_std": 0.0,
+      "ultron_median": 3.3036095713076317,
+      "baseline_mean": 3.2609465132492006,
+      "baseline_std": 0.0,
+      "baseline_median": 3.2609465132492006,
+      "mean_difference": 0.04266305805843107,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1.3083029079161952,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        27.210680762240287
+      ],
+      "baseline_values": [
+        26.074205046966835
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.136475715273452
+      ],
+      "ultron_mean": 27.210680762240287,
+      "ultron_std": 0.0,
+      "ultron_median": 27.210680762240287,
+      "baseline_mean": 26.074205046966835,
+      "baseline_std": 0.0,
+      "baseline_median": 26.074205046966835,
+      "mean_difference": 1.136475715273452,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.358620764185699,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.3286443087856417
+      ],
+      "baseline_values": [
+        3.28755043295516
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.04109387583048152
+      ],
+      "ultron_mean": 3.3286443087856417,
+      "ultron_std": 0.0,
+      "ultron_median": 3.3286443087856417,
+      "baseline_mean": 3.28755043295516,
+      "baseline_std": 0.0,
+      "baseline_median": 3.28755043295516,
+      "mean_difference": 0.04109387583048152,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1.2499846517500408,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        27.90049160116816
+      ],
+      "baseline_values": [
+        26.77719072965441
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.1233008715137487
+      ],
+      "ultron_mean": 27.90049160116816,
+      "ultron_std": 0.0,
+      "ultron_median": 27.90049160116816,
+      "baseline_mean": 26.77719072965441,
+      "baseline_std": 0.0,
+      "baseline_median": 26.77719072965441,
+      "mean_difference": 1.1233008715137487,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.194991486802044,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        4.0989833198677195
+      ],
+      "baseline_values": [
+        4.122925811553741
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.023942491686021583
+      ],
+      "ultron_mean": 4.0989833198677195,
+      "ultron_std": 0.0,
+      "ultron_median": 4.0989833198677195,
+      "baseline_mean": 4.122925811553741,
+      "baseline_std": 0.0,
+      "baseline_median": 4.122925811553741,
+      "mean_difference": -0.023942491686021583,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -0.5807160443907856,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        60.27897200024184
+      ],
+      "baseline_values": [
+        61.73961674888792
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -1.4606447486460752
+      ],
+      "ultron_mean": 60.27897200024184,
+      "ultron_std": 0.0,
+      "ultron_median": 60.27897200024184,
+      "baseline_mean": 61.73961674888792,
+      "baseline_std": 0.0,
+      "baseline_median": 61.73961674888792,
+      "mean_difference": -1.4606447486460752,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.3658144082541375,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.17365269461077845
+      ],
+      "baseline_values": [
+        0.1770143922680954
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0033616976573169477
+      ],
+      "ultron_mean": 0.17365269461077845,
+      "ultron_std": 0.0,
+      "ultron_median": 0.17365269461077845,
+      "baseline_mean": 0.1770143922680954,
+      "baseline_std": 0.0,
+      "baseline_median": 0.1770143922680954,
+      "mean_difference": -0.0033616976573169477,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.8991097922848679,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0095
+      ],
+      "baseline_values": [
+        0.0075
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.002
+      ],
+      "ultron_mean": 0.0095,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0095,
+      "baseline_mean": 0.0075,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0075,
+      "mean_difference": 0.002,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 26.666666666666668,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.002
+      ],
+      "baseline_values": [
+        0.003
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.001
+      ],
+      "ultron_mean": 0.002,
+      "ultron_std": 0.0,
+      "ultron_median": 0.002,
+      "baseline_mean": 0.003,
+      "baseline_std": 0.0,
+      "baseline_median": 0.003,
+      "mean_difference": -0.001,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -33.333333333333336,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "ood_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        2.720586590766907,
+        2.7100390863418578,
+        2.7184895515441894,
+        2.726832489967346,
+        2.7311082792282106
+      ],
+      "baseline_values": [
+        2.869688844680786,
+        2.915881538391113,
+        2.896916346549988,
+        2.869508385658264,
+        2.860617265701294
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.14910225391387932,
+        -0.20584245204925544,
+        -0.1784267950057985,
+        -0.142675895690918,
+        -0.12950898647308318
+      ],
+      "ultron_mean": 2.7214111995697023,
+      "ultron_std": 0.008092661947848035,
+      "ultron_median": 2.720586590766907,
+      "baseline_mean": 2.882522476196289,
+      "baseline_std": 0.023097172075358597,
+      "baseline_median": 2.869688844680786,
+      "mean_difference": -0.1611112766265869,
+      "std_difference": 0.030755039713590646,
+      "relative_mean_difference_pct": -5.58924615356983,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -11.713714884901428,
+      "paired_t_p_value": 0.00030378118567080174,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -0.1992987022022794,
+        -0.12292385105089439
+      ],
+      "cohens_dz": -5.238532550338143,
+      "mean_diff_ci95_bootstrap": [
+        -0.18772600936889655,
+        -0.13869440364837632
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        15.189229494021081,
+        15.02986296575663,
+        15.157410458552508,
+        15.28439678363938,
+        15.349889560140616
+      ],
+      "baseline_values": [
+        17.631531201508,
+        18.46508290963496,
+        18.11818892285877,
+        17.62834971969399,
+        17.472308665503558
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -2.4423017074869193,
+        -3.4352199438783284,
+        -2.9607784643062622,
+        -2.3439529360546096,
+        -2.122419105362942
+      ],
+      "ultron_mean": 15.202157852422042,
+      "ultron_std": 0.12292568787007283,
+      "ultron_median": 15.189229494021081,
+      "baseline_mean": 17.863092283839855,
+      "baseline_std": 0.41500103958195433,
+      "baseline_median": 17.631531201508,
+      "mean_difference": -2.6609344314178123,
+      "std_difference": 0.5309662869799672,
+      "relative_mean_difference_pct": -14.896269857067642,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -11.20604154768958,
+      "paired_t_p_value": 0.0003611027844403532,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -3.3202161542207653,
+        -2.001652708614859
+      ],
+      "cohens_dz": -5.01149413186417,
+      "mean_diff_ci95_bootstrap": [
+        -3.1220782463991714,
+        -2.2750091580644045
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        2.7066182613372805,
+        2.706923818588257,
+        2.714481067657471,
+        2.7142527961730956,
+        2.7185281562805175
+      ],
+      "baseline_values": [
+        2.865402727127075,
+        2.9090934944152833,
+        2.891849145889282,
+        2.8659910202026366,
+        2.856907835006714
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.15878446578979455,
+        -0.20216967582702638,
+        -0.17736807823181122,
+        -0.15173822402954107,
+        -0.1383796787261966
+      ],
+      "ultron_mean": 2.712160820007324,
+      "ultron_std": 0.005206943084149259,
+      "ultron_median": 2.7142527961730956,
+      "baseline_mean": 2.8778488445281982,
+      "baseline_std": 0.021830462092251996,
+      "baseline_median": 2.8659910202026366,
+      "mean_difference": -0.16568802452087397,
+      "std_difference": 0.024775675286746467,
+      "relative_mean_difference_pct": -5.757356743593574,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -14.953767418986011,
+      "paired_t_p_value": 0.0001164959386041554,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -0.19645108855561377,
+        -0.13492496048613417
+      ],
+      "cohens_dz": -6.68752809371486,
+      "mean_diff_ci95_bootstrap": [
+        -0.1871230659484863,
+        -0.14780405426025398
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        14.978536274574553,
+        14.983113774250757,
+        15.096773834622137,
+        15.093328064950072,
+        15.157995617681562
+      ],
+      "baseline_values": [
+        17.556122107690538,
+        18.340165566692264,
+        18.026612637631203,
+        17.56645329134415,
+        17.407616407338406
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -2.577585833115984,
+        -3.3570517924415064,
+        -2.9298388030090656,
+        -2.473125226394078,
+        -2.249620789656843
+      ],
+      "ultron_mean": 15.061949513215817,
+      "ultron_std": 0.07841403441378707,
+      "ultron_median": 15.093328064950072,
+      "baseline_mean": 17.779394002139313,
+      "baseline_std": 0.3901904876167146,
+      "baseline_median": 17.56645329134415,
+      "mean_difference": -2.7174444889234954,
+      "std_difference": 0.43368197063406905,
+      "relative_mean_difference_pct": -15.284235720275495,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -14.011167200312853,
+      "paired_t_p_value": 0.00015053854249454644,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -3.255931778529881,
+        -2.17895719931711
+      ],
+      "cohens_dz": -6.26598446080299,
+      "mean_diff_ci95_bootstrap": [
+        -3.0948238813455324,
+        -2.404615573043565
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        0.246240234375,
+        0.246240234375,
+        0.245986328125,
+        0.252177734375,
+        0.243427734375
+      ],
+      "baseline_values": [
+        0.23896484375,
+        0.202783203125,
+        0.20849609375,
+        0.239951171875,
+        0.223935546875
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.007275390625000017,
+        0.04345703125,
+        0.03749023437499999,
+        0.01222656250000001,
+        0.019492187500000008
+      ],
+      "ultron_mean": 0.246814453125,
+      "ultron_std": 0.003224123718916947,
+      "ultron_median": 0.246240234375,
+      "baseline_mean": 0.22282617187500003,
+      "baseline_std": 0.01704424245281688,
+      "baseline_median": 0.223935546875,
+      "mean_difference": 0.023988281250000004,
+      "std_difference": 0.015805130217419118,
+      "relative_mean_difference_pct": 10.765468458281838,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": 3.393798519879745,
+      "paired_t_p_value": 0.02743369592403761,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        0.004363620072108252,
+        0.04361294242789175
+      ],
+      "cohens_dz": 1.5177528384778562,
+      "mean_diff_ci95_bootstrap": [
+        0.011699218750000013,
+        0.0372109375
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        2.720586590766907,
+        2.7100390863418578,
+        2.7184895515441894,
+        2.726832489967346,
+        2.7311082792282106
+      ],
+      "baseline_values": [
+        2.864926886558533,
+        2.912123370170593,
+        2.8919659948348997,
+        2.864764342308044,
+        2.8549129438400267
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.144340295791626,
+        -0.20208428382873533,
+        -0.17347644329071032,
+        -0.13793185234069805,
+        -0.12380466461181605
+      ],
+      "ultron_mean": 2.7214111995697023,
+      "ultron_std": 0.008092661947848035,
+      "ultron_median": 2.720586590766907,
+      "baseline_mean": 2.8777387075424192,
+      "baseline_std": 0.023654878600997308,
+      "baseline_median": 2.864926886558533,
+      "mean_difference": -0.15632750797271716,
+      "std_difference": 0.031335272703307715,
+      "relative_mean_difference_pct": -5.4323037586070635,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -11.155445746072504,
+      "paired_t_p_value": 0.0003675264932117936,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -0.1952353879623115,
+        -0.11741962798312283
+      ],
+      "cohens_dz": -4.988867001505795,
+      "mean_diff_ci95_bootstrap": [
+        -0.18353222942352287,
+        -0.13356266593933083
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        15.189229494021081,
+        15.02986296575663,
+        15.157410458552508,
+        15.28439678363938,
+        15.349889560140616
+      ],
+      "baseline_values": [
+        17.547770179816066,
+        18.39581825748544,
+        18.028719151380525,
+        17.544918122463482,
+        17.37292472170783
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -2.358540685794985,
+        -3.3659552917288114,
+        -2.8713086928280163,
+        -2.260521338824102,
+        -2.023035161567213
+      ],
+      "ultron_mean": 15.202157852422042,
+      "ultron_std": 0.12292568787007283,
+      "ultron_median": 15.189229494021081,
+      "baseline_mean": 17.77803008657067,
+      "baseline_std": 0.4230775343972614,
+      "baseline_median": 17.547770179816066,
+      "mean_difference": -2.5758722341486253,
+      "std_difference": 0.5394029006467314,
+      "relative_mean_difference_pct": -14.489075682768762,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -10.678150618034659,
+      "paired_t_p_value": 0.0004357045827022817,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -3.2456293964083534,
+        -1.9061150718888973
+      ],
+      "cohens_dz": -4.775414131181377,
+      "mean_diff_ci95_bootstrap": [
+        -3.0459391813677104,
+        -2.185130737315523
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        2.7066182613372805,
+        2.706923818588257,
+        2.714481067657471,
+        2.7142527961730956,
+        2.7185281562805175
+      ],
+      "baseline_values": [
+        2.860824089050293,
+        2.905430221557617,
+        2.887023582458496,
+        2.8613643264770507,
+        2.85168963432312
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.1542058277130125,
+        -0.19850640296936017,
+        -0.17254251480102534,
+        -0.14711153030395518,
+        -0.1331614780426027
+      ],
+      "ultron_mean": 2.712160820007324,
+      "ultron_std": 0.005206943084149259,
+      "ultron_median": 2.7142527961730956,
+      "baseline_mean": 2.8732663707733157,
+      "baseline_std": 0.022281150999063023,
+      "baseline_median": 2.8613643264770507,
+      "mean_difference": -0.16110555076599117,
+      "std_difference": 0.025268250231993843,
+      "relative_mean_difference_pct": -5.607052391826482,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -14.256743532212274,
+      "paired_t_p_value": 0.00014059110806858115,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -0.19248022737666184,
+        -0.1297308741553205
+      ],
+      "cohens_dz": -6.375809535161422,
+      "mean_diff_ci95_bootstrap": [
+        -0.18293073458671558,
+        -0.14295036888122564
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        14.978536274574553,
+        14.983113774250757,
+        15.096773834622137,
+        15.093328064950072,
+        15.157995617681562
+      ],
+      "baseline_values": [
+        17.47592272061911,
+        18.273103444388276,
+        17.93983362212307,
+        17.485366418829845,
+        17.31701656117466
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -2.4973864460445565,
+        -3.289989670137519,
+        -2.843059787500934,
+        -2.392038353879773,
+        -2.1590209434930987
+      ],
+      "ultron_mean": 15.061949513215817,
+      "ultron_std": 0.07841403441378707,
+      "ultron_median": 15.093328064950072,
+      "baseline_mean": 17.698248553426993,
+      "baseline_std": 0.3965182537286389,
+      "baseline_median": 17.485366418829845,
+      "mean_difference": -2.6362990402111763,
+      "std_difference": 0.4406857779601404,
+      "relative_mean_difference_pct": -14.895818827794107,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -13.376750868195328,
+      "paired_t_p_value": 0.00018060884859616758,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -3.1834827052247006,
+        -2.089115375197652
+      ],
+      "cohens_dz": -5.9822648518728165,
+      "mean_diff_ci95_bootstrap": [
+        -3.0210134303586527,
+        -2.3199010081580598
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        0.246240234375,
+        0.246240234375,
+        0.245986328125,
+        0.252177734375,
+        0.243427734375
+      ],
+      "baseline_values": [
+        0.23966796875,
+        0.203349609375,
+        0.207392578125,
+        0.240107421875,
+        0.228017578125
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.006572265625000018,
+        0.042890625000000016,
+        0.03859374999999998,
+        0.012070312500000013,
+        0.015410156250000001
+      ],
+      "ultron_mean": 0.246814453125,
+      "ultron_std": 0.003224123718916947,
+      "ultron_median": 0.246240234375,
+      "baseline_mean": 0.22370703125000002,
+      "baseline_std": 0.017484930362011864,
+      "baseline_median": 0.228017578125,
+      "mean_difference": 0.023107421875000006,
+      "std_difference": 0.016474818347629882,
+      "relative_mean_difference_pct": 10.3293230194346,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": 3.13628745440456,
+      "paired_t_p_value": 0.03497259627955169,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        0.002651233055801158,
+        0.043563610694198854
+      ],
+      "cohens_dz": 1.4025903890056737,
+      "mean_diff_ci95_bootstrap": [
+        0.010539062500000012,
+        0.036535156250000006
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.550036144256592
+      ],
+      "baseline_values": [
+        2.481263017654419
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.06877312660217294
+      ],
+      "ultron_mean": 2.550036144256592,
+      "ultron_std": 0.0,
+      "ultron_median": 2.550036144256592,
+      "baseline_mean": 2.481263017654419,
+      "baseline_std": 0.0,
+      "baseline_median": 2.481263017654419,
+      "mean_difference": 0.06877312660217294,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.7716983694532056,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        12.8075666942741
+      ],
+      "baseline_values": [
+        11.956355974069714
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8512107202043868
+      ],
+      "ultron_mean": 12.8075666942741,
+      "ultron_std": 0.0,
+      "ultron_median": 12.8075666942741,
+      "baseline_mean": 11.956355974069714,
+      "baseline_std": 0.0,
+      "baseline_median": 11.956355974069714,
+      "mean_difference": 0.8512107202043868,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.11931563471718,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.5549145126342774
+      ],
+      "baseline_values": [
+        2.4867840099334715
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.0681305027008059
+      ],
+      "ultron_mean": 2.5549145126342774,
+      "ultron_std": 0.0,
+      "ultron_median": 2.5549145126342774,
+      "baseline_mean": 2.4867840099334715,
+      "baseline_std": 0.0,
+      "baseline_median": 2.4867840099334715,
+      "mean_difference": 0.0681305027008059,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.7397032644836967,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        12.870199371051962
+      ],
+      "baseline_values": [
+        12.022549481872003
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8476498891799586
+      ],
+      "ultron_mean": 12.870199371051962,
+      "ultron_std": 0.0,
+      "ultron_median": 12.870199371051962,
+      "baseline_mean": 12.022549481872003,
+      "baseline_std": 0.0,
+      "baseline_median": 12.022549481872003,
+      "mean_difference": 0.8476498891799586,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.050500315744785,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.301943359375
+      ],
+      "baseline_values": [
+        0.315048828125
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.013105468750000016
+      ],
+      "ultron_mean": 0.301943359375,
+      "ultron_std": 0.0,
+      "ultron_median": 0.301943359375,
+      "baseline_mean": 0.315048828125,
+      "baseline_std": 0.0,
+      "baseline_median": 0.315048828125,
+      "mean_difference": -0.013105468750000016,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -4.159821456247486,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.550036144256592
+      ],
+      "baseline_values": [
+        2.4825769090652465
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.06745923519134545
+      ],
+      "ultron_mean": 2.550036144256592,
+      "ultron_std": 0.0,
+      "ultron_median": 2.550036144256592,
+      "baseline_mean": 2.4825769090652465,
+      "baseline_std": 0.0,
+      "baseline_median": 2.4825769090652465,
+      "mean_difference": 0.06745923519134545,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.717306962173654,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        12.8075666942741
+      ],
+      "baseline_values": [
+        11.97207565220246
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8354910420716415
+      ],
+      "ultron_mean": 12.8075666942741,
+      "ultron_std": 0.0,
+      "ultron_median": 12.8075666942741,
+      "baseline_mean": 11.97207565220246,
+      "baseline_std": 0.0,
+      "baseline_median": 11.97207565220246,
+      "mean_difference": 0.8354910420716415,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 6.978664906097041,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.5549145126342774
+      ],
+      "baseline_values": [
+        2.488093709945679
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.06682080268859858
+      ],
+      "ultron_mean": 2.5549145126342774,
+      "ultron_std": 0.0,
+      "ultron_median": 2.5549145126342774,
+      "baseline_mean": 2.488093709945679,
+      "baseline_std": 0.0,
+      "baseline_median": 2.488093709945679,
+      "mean_difference": 0.06682080268859858,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.6856224273826665,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        12.870199371051962
+      ],
+      "baseline_values": [
+        12.038305730802639
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8318936402493229
+      ],
+      "ultron_mean": 12.870199371051962,
+      "ultron_std": 0.0,
+      "ultron_median": 12.870199371051962,
+      "baseline_mean": 12.038305730802639,
+      "baseline_std": 0.0,
+      "baseline_median": 12.038305730802639,
+      "mean_difference": 0.8318936402493229,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 6.910388046722729,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "validation_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.301943359375
+      ],
+      "baseline_values": [
+        0.315205078125
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.013261718749999984
+      ],
+      "ultron_mean": 0.301943359375,
+      "ultron_std": 0.0,
+      "ultron_median": 0.301943359375,
+      "baseline_mean": 0.315205078125,
+      "baseline_std": 0.0,
+      "baseline_median": 0.315205078125,
+      "mean_difference": -0.013261718749999984,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -4.207330297115589,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "B_compute_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_next_token_accuracy",
+      "seeds_used": [
+        42
+      ]
+    }
+  ],
+  "primary_headline": [
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.042817866536261
+      ],
+      "baseline_values": [
+        1.8638649027342862
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.17895296380197467
+      ],
+      "ultron_mean": 2.042817866536261,
+      "ultron_std": 0.0,
+      "ultron_median": 2.042817866536261,
+      "baseline_mean": 1.8638649027342862,
+      "baseline_std": 0.0,
+      "baseline_median": 1.8638649027342862,
+      "mean_difference": 0.17895296380197467,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 9.601176755860955,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        7.712310871031906
+      ],
+      "baseline_values": [
+        6.448611928307959
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.2636989427239467
+      ],
+      "ultron_mean": 7.712310871031906,
+      "ultron_std": 0.0,
+      "ultron_median": 7.712310871031906,
+      "baseline_mean": 6.448611928307959,
+      "baseline_std": 0.0,
+      "baseline_median": 6.448611928307959,
+      "mean_difference": 1.2636989427239467,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 19.596448922233822,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0018
+      ],
+      "baseline_values": [
+        0.0046
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0028
+      ],
+      "ultron_mean": 0.0018,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0018,
+      "baseline_mean": 0.0046,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0046,
+      "mean_difference": -0.0028,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -60.8695652173913,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "arithmetic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.34708104395866396
+      ],
+      "baseline_values": [
+        0.36668178272247315
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.01960073876380919
+      ],
+      "ultron_mean": 0.34708104395866396,
+      "ultron_std": 0.0,
+      "ultron_median": 0.34708104395866396,
+      "baseline_mean": 0.36668178272247315,
+      "baseline_std": 0.0,
+      "baseline_median": 0.36668178272247315,
+      "mean_difference": -0.01960073876380919,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.345435657665112,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.4149313923651075
+      ],
+      "baseline_values": [
+        1.442938678032068
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.028007285666960646
+      ],
+      "ultron_mean": 1.4149313923651075,
+      "ultron_std": 0.0,
+      "ultron_median": 1.4149313923651075,
+      "baseline_mean": 1.442938678032068,
+      "baseline_std": 0.0,
+      "baseline_median": 1.442938678032068,
+      "mean_difference": -0.028007285666960646,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.9409893222321821,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.539
+      ],
+      "baseline_values": [
+        0.495
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.04400000000000004
+      ],
+      "ultron_mean": 0.539,
+      "ultron_std": 0.0,
+      "ultron_median": 0.539,
+      "baseline_mean": 0.495,
+      "baseline_std": 0.0,
+      "baseline_median": 0.495,
+      "mean_difference": 0.04400000000000004,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 8.888888888888896,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "logic",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.176707444190979
+      ],
+      "baseline_values": [
+        2.2033939599990844
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.026686515808105327
+      ],
+      "ultron_mean": 2.176707444190979,
+      "ultron_std": 0.0,
+      "ultron_median": 2.176707444190979,
+      "baseline_mean": 2.2033939599990844,
+      "baseline_std": 0.0,
+      "baseline_median": 2.2033939599990844,
+      "mean_difference": -0.026686515808105327,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -1.2111549860160467,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        8.817227200142291
+      ],
+      "baseline_values": [
+        9.055696072502611
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.2384688723603201
+      ],
+      "ultron_mean": 8.817227200142291,
+      "ultron_std": 0.0,
+      "ultron_median": 8.817227200142291,
+      "baseline_mean": 9.055696072502611,
+      "baseline_std": 0.0,
+      "baseline_median": 9.055696072502611,
+      "mean_difference": -0.2384688723603201,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -2.6333577281201466,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "names",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        1.935407301066647
+      ],
+      "baseline_values": [
+        1.863889654019244
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.07151764704740304
+      ],
+      "ultron_mean": 1.935407301066647,
+      "ultron_std": 0.0,
+      "ultron_median": 1.935407301066647,
+      "baseline_mean": 1.863889654019244,
+      "baseline_std": 0.0,
+      "baseline_median": 1.863889654019244,
+      "mean_difference": 0.07151764704740304,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 3.837010785117253,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        6.926864800314759
+      ],
+      "baseline_values": [
+        6.448771541714689
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.4780932586000697
+      ],
+      "ultron_mean": 6.926864800314759,
+      "ultron_std": 0.0,
+      "ultron_median": 6.926864800314759,
+      "baseline_mean": 6.448771541714689,
+      "baseline_std": 0.0,
+      "baseline_median": 6.448771541714689,
+      "mean_difference": 0.4780932586000697,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.413710588248682,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.025
+      ],
+      "baseline_values": [
+        0.0265
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.0014999999999999979
+      ],
+      "ultron_mean": 0.025,
+      "ultron_std": 0.0,
+      "ultron_median": 0.025,
+      "baseline_mean": 0.0265,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0265,
+      "mean_difference": -0.0014999999999999979,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": -5.660377358490559,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "patterns",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        3.3036095713076317
+      ],
+      "baseline_values": [
+        3.263794128052489
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.039815443255142746
+      ],
+      "ultron_mean": 3.3036095713076317,
+      "ultron_std": 0.0,
+      "ultron_median": 3.3036095713076317,
+      "baseline_mean": 3.263794128052489,
+      "baseline_std": 0.0,
+      "baseline_median": 3.263794128052489,
+      "mean_difference": 0.039815443255142746,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 1.219912828230397,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        27.210680762240287
+      ],
+      "baseline_values": [
+        26.148560156352744
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        1.062120605887543
+      ],
+      "ultron_mean": 27.210680762240287,
+      "ultron_std": 0.0,
+      "ultron_median": 27.210680762240287,
+      "baseline_mean": 26.148560156352744,
+      "baseline_std": 0.0,
+      "baseline_median": 26.148560156352744,
+      "mean_difference": 1.062120605887543,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 4.061870326842844,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        0.0095
+      ],
+      "baseline_values": [
+        0.0075
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.002
+      ],
+      "ultron_mean": 0.0095,
+      "ultron_std": 0.0,
+      "ultron_median": 0.0095,
+      "baseline_mean": 0.0075,
+      "baseline_std": 0.0,
+      "baseline_median": 0.0075,
+      "mean_difference": 0.002,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 26.666666666666668,
+      "direction": "higher_is_better",
+      "ultron_better_seed_count": 1,
+      "baseline_better_seed_count": 0,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "sequences",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_exact_match_accuracy",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        2.720586590766907,
+        2.7100390863418578,
+        2.7184895515441894,
+        2.726832489967346,
+        2.7311082792282106
+      ],
+      "baseline_values": [
+        2.869688844680786,
+        2.915881538391113,
+        2.896916346549988,
+        2.869508385658264,
+        2.860617265701294
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -0.14910225391387932,
+        -0.20584245204925544,
+        -0.1784267950057985,
+        -0.142675895690918,
+        -0.12950898647308318
+      ],
+      "ultron_mean": 2.7214111995697023,
+      "ultron_std": 0.008092661947848035,
+      "ultron_median": 2.720586590766907,
+      "baseline_mean": 2.882522476196289,
+      "baseline_std": 0.023097172075358597,
+      "baseline_median": 2.869688844680786,
+      "mean_difference": -0.1611112766265869,
+      "std_difference": 0.030755039713590646,
+      "relative_mean_difference_pct": -5.58924615356983,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -11.713714884901428,
+      "paired_t_p_value": 0.00030378118567080174,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -0.1992987022022794,
+        -0.12292385105089439
+      ],
+      "cohens_dz": -5.238532550338143,
+      "mean_diff_ci95_bootstrap": [
+        -0.18772600936889655,
+        -0.13869440364837632
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 5,
+      "ultron_values": [
+        15.189229494021081,
+        15.02986296575663,
+        15.157410458552508,
+        15.28439678363938,
+        15.349889560140616
+      ],
+      "baseline_values": [
+        17.631531201508,
+        18.46508290963496,
+        18.11818892285877,
+        17.62834971969399,
+        17.472308665503558
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        -2.4423017074869193,
+        -3.4352199438783284,
+        -2.9607784643062622,
+        -2.3439529360546096,
+        -2.122419105362942
+      ],
+      "ultron_mean": 15.202157852422042,
+      "ultron_std": 0.12292568787007283,
+      "ultron_median": 15.189229494021081,
+      "baseline_mean": 17.863092283839855,
+      "baseline_std": 0.41500103958195433,
+      "baseline_median": 17.631531201508,
+      "mean_difference": -2.6609344314178123,
+      "std_difference": 0.5309662869799672,
+      "relative_mean_difference_pct": -14.896269857067642,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 5,
+      "baseline_better_seed_count": 0,
+      "paired_t_statistic": -11.20604154768958,
+      "paired_t_p_value": 0.0003611027844403532,
+      "wilcoxon_statistic": 0.0,
+      "wilcoxon_p_value": 0.0625,
+      "mean_diff_ci95_normal": [
+        -3.3202161542207653,
+        -2.001652708614859
+      ],
+      "cohens_dz": -5.01149413186417,
+      "mean_diff_ci95_bootstrap": [
+        -3.1220782463991714,
+        -2.2750091580644045
+      ],
+      "significant_at_0.05": true,
+      "dataset": "shakespeare",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42,
+        123,
+        456,
+        789,
+        2026
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        2.550036144256592
+      ],
+      "baseline_values": [
+        2.481263017654419
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.06877312660217294
+      ],
+      "ultron_mean": 2.550036144256592,
+      "ultron_std": 0.0,
+      "ultron_median": 2.550036144256592,
+      "baseline_mean": 2.481263017654419,
+      "baseline_std": 0.0,
+      "baseline_median": 2.481263017654419,
+      "mean_difference": 0.06877312660217294,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 2.7716983694532056,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_loss",
+      "seeds_used": [
+        42
+      ]
+    },
+    {
+      "n_seeds": 1,
+      "ultron_values": [
+        12.8075666942741
+      ],
+      "baseline_values": [
+        11.956355974069714
+      ],
+      "paired_difference_ultron_minus_baseline": [
+        0.8512107202043868
+      ],
+      "ultron_mean": 12.8075666942741,
+      "ultron_std": 0.0,
+      "ultron_median": 12.8075666942741,
+      "baseline_mean": 11.956355974069714,
+      "baseline_std": 0.0,
+      "baseline_median": 11.956355974069714,
+      "mean_difference": 0.8512107202043868,
+      "std_difference": 0.0,
+      "relative_mean_difference_pct": 7.11931563471718,
+      "direction": "lower_is_better",
+      "ultron_better_seed_count": 0,
+      "baseline_better_seed_count": 1,
+      "note": "n=1: inferential statistics (t-test, Wilcoxon, confidence intervals) are not computed; descriptive values only",
+      "significant_at_0.05": false,
+      "dataset": "tinystories",
+      "protocol": "A_token_matched",
+      "reference_model": "ultron",
+      "baseline_model": "nanogpt",
+      "metric": "test_perplexity",
+      "seeds_used": [
+        42
+      ]
+    }
+  ]
+}

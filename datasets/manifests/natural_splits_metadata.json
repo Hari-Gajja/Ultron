@@ -1,0 +1,70 @@
+{
+  "shakespeare": {
+    "dataset": "shakespeare",
+    "normalization": "CRLF/CR normalized to LF; original case, spaces, newlines and punctuation preserved",
+    "split_strategy": "deterministic contiguous character slices (no window crosses split boundaries)",
+    "ratios": {
+      "train": 0.9,
+      "validation": 0.05,
+      "test": 0.05
+    },
+    "characters": {
+      "train": 1003854,
+      "validation": 55769,
+      "test": 55771
+    },
+    "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "seed": 42,
+    "files": {
+      "train": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_train.txt",
+      "validation": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_validation.txt",
+      "test": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_test.txt"
+    },
+    "boundaries": {
+      "train_end": 1003854,
+      "validation_end": 1059623,
+      "test_end": 1115394
+    },
+    "reused": false
+  },
+  "names": {
+    "dataset": "names",
+    "normalization": "lowercase, strip whitespace, drop empty and exact duplicates before splitting",
+    "split_strategy": "deterministic seeded shuffle of unique names, then 80/10/10 split",
+    "counts": {
+      "train": 23595,
+      "validation": 2949,
+      "test": 2950
+    },
+    "raw_lines": 32033,
+    "duplicates_removed": 2539,
+    "empty_removed": 0,
+    "source_sha256": "0a30b5557f192f32ab962680889aac5f6fda0f4cecf40a6d0b5694f58ea8cc4d",
+    "seed": 42,
+    "files": {
+      "train": "/home/dell/Desktop/ultron/datasets/splits/names_train.jsonl",
+      "validation": "/home/dell/Desktop/ultron/datasets/splits/names_validation.jsonl",
+      "test": "/home/dell/Desktop/ultron/datasets/splits/names_test.jsonl"
+    },
+    "reused": false
+  },
+  "tinystories": {
+    "dataset": "tinystories",
+    "normalization": "Unicode NFKC, strip surrounding whitespace, drop empty/exact duplicate stories; sentence boundaries preserved",
+    "split_strategy": "official streaming splits; train=first 10k unique, validation=next 1k unique, test=next 1k unique from official validation split; cross-split overlap removed",
+    "counts": {
+      "train": 10000,
+      "validation": 1000,
+      "test": 1000
+    },
+    "train_val_test_hash_overlap_removed": 0,
+    "unique_characters": 92,
+    "seed": 42,
+    "files": {
+      "train": "/home/dell/Desktop/ultron/datasets/splits/tinystories_train.jsonl",
+      "validation": "/home/dell/Desktop/ultron/datasets/splits/tinystories_validation.jsonl",
+      "test": "/home/dell/Desktop/ultron/datasets/splits/tinystories_test.jsonl"
+    },
+    "reused": false
+  }
+}

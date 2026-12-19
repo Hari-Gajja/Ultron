@@ -1,0 +1,157 @@
+{
+  "schema": "ultron-charts-manifest-v1",
+  "generated_at": "2026-12-19T16:53:49+0530",
+  "charts": [
+    {
+      "name": "01_dataset_splits",
+      "png": "results/charts/01_dataset_splits.png",
+      "svg": "results/charts/01_dataset_splits.svg",
+      "description": "Split sizes for all prepared datasets",
+      "sources": [
+        "reports/dataset_statistics.json"
+      ]
+    },
+    {
+      "name": "02_tokenizer_vocab",
+      "png": "results/charts/02_tokenizer_vocab.png",
+      "svg": "results/charts/02_tokenizer_vocab.svg",
+      "description": "Actual tokenizer vocab sizes built from training splits",
+      "sources": [
+        "datasets/manifests/tokenizer_manifest.json",
+        "reports/dataset_statistics.json"
+      ]
+    },
+    {
+      "name": "03_training_curves",
+      "png": "results/charts/03_training_curves.png",
+      "svg": "results/charts/03_training_curves.svg",
+      "description": "Training/validation loss curves from actual seed-42 quick-profile histories",
+      "sources": [
+        "results/training/primary_quick_A_shakespeare_ultron_seed42_history.csv",
+        "results/training/primary_quick_A_shakespeare_nanogpt_seed42_history.csv"
+      ]
+    },
+    {
+      "name": "04_validation_ppl_by_seed",
+      "png": "results/charts/04_validation_ppl_by_seed.png",
+      "svg": "results/charts/04_validation_ppl_by_seed.svg",
+      "description": "Validation perplexity per seed for ULTRON and nanoGPT",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "05_test_perplexity_primary",
+      "png": "results/charts/05_test_perplexity_primary.png",
+      "svg": "results/charts/05_test_perplexity_primary.svg",
+      "description": "Test perplexity by model on Shakespeare Protocol A",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "06_protocol_token_vs_compute_matched",
+      "png": "results/charts/06_protocol_token_vs_compute_matched.png",
+      "svg": "results/charts/06_protocol_token_vs_compute_matched.svg",
+      "description": "Token-matched vs compute-matched protocol outcomes",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "07_natural_datasets_comparison",
+      "png": "results/charts/07_natural_datasets_comparison.png",
+      "svg": "results/charts/07_natural_datasets_comparison.svg",
+      "description": "ULTRON vs nanoGPT test perplexity across natural-language datasets",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "08_synthetic_task_accuracy",
+      "png": "results/charts/08_synthetic_task_accuracy.png",
+      "svg": "results/charts/08_synthetic_task_accuracy.svg",
+      "description": "Exact-match accuracy on synthetic test and OOD splits",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "09_ood_generalization_gap",
+      "png": "results/charts/09_ood_generalization_gap.png",
+      "svg": "results/charts/09_ood_generalization_gap.svg",
+      "description": "OOD loss gap and accuracy drop for synthetic tasks",
+      "sources": [
+        "results/comparison.json"
+      ]
+    },
+    {
+      "name": "10_ablation_perplexity",
+      "png": "results/charts/10_ablation_perplexity.png",
+      "svg": "results/charts/10_ablation_perplexity.svg",
+      "description": "Test perplexity for A0-A6 parameter-matched and natural variants",
+      "sources": [
+        "results/ablations.json"
+      ]
+    },
+    {
+      "name": "11_gate_histogram",
+      "png": "results/charts/11_gate_histogram.png",
+      "svg": "results/charts/11_gate_histogram.svg",
+      "description": "Histogram of learned adaptive gate values",
+      "sources": [
+        "results/eval/primary_quick_A_shakespeare_ultron_seed42_eval.json"
+      ]
+    },
+    {
+      "name": "12_gate_by_position",
+      "png": "results/charts/12_gate_by_position.png",
+      "svg": "results/charts/12_gate_by_position.svg",
+      "description": "Mean gate value per token position",
+      "sources": [
+        "results/eval/primary_quick_A_shakespeare_ultron_seed42_eval.json"
+      ]
+    },
+    {
+      "name": "13_gradient_norms_by_component",
+      "png": "results/charts/13_gradient_norms_by_component.png",
+      "svg": "results/charts/13_gradient_norms_by_component.svg",
+      "description": "Per-component gradient norms for the trained ULTRON model",
+      "sources": [
+        "results/eval/primary_quick_A_shakespeare_ultron_seed42_eval.json"
+      ]
+    },
+    {
+      "name": "14_parameter_allocation",
+      "png": "results/charts/14_parameter_allocation.png",
+      "svg": "results/charts/14_parameter_allocation.svg",
+      "description": "Trainable parameter breakdown of the canonical vocab-64 ULTRON-CDFN",
+      "sources": [
+        "results/parameter_breakdown.json"
+      ]
+    },
+    {
+      "name": "15_efficiency_training_throughput",
+      "png": "results/charts/15_efficiency_training_throughput.png",
+      "svg": "results/charts/15_efficiency_training_throughput.svg",
+      "description": "Measured training step time and throughput",
+      "sources": [
+        "results/efficiency.json"
+      ]
+    },
+    {
+      "name": "16_efficiency_inference_latency",
+      "png": "results/charts/16_efficiency_inference_latency.png",
+      "svg": "results/charts/16_efficiency_inference_latency.svg",
+      "description": "Inference latency as prefix length grows",
+      "sources": [
+        "results/efficiency.json"
+      ]
+    }
+  ],
+  "count": 16,
+  "formats": [
+    "png",
+    "svg"
+  ]
+}

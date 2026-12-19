@@ -1,0 +1,719 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "ablation_A1_natural_shakespeare_seed42",
+  "checkpoint": "checkpoints/ablation_A1_natural_shakespeare_seed42_best.pt",
+  "model_name": "ultron",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 69,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 58,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 12,
+    "correction_hidden": 8,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": false,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "adaptive",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "pad_token_id": 0,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  },
+  "trainable_parameters": 8623,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 2.78101016998291,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "validation",
+        "loss": 2.7709466075897216,
+        "perplexity": 15.973747726120006,
+        "bits_per_token": 3.997630929337788,
+        "next_token_accuracy": 0.24470703125,
+        "tokens_evaluated": 51200,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.077,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "test",
+        "loss": 2.773958783149719,
+        "perplexity": 16.02193599795439,
+        "bits_per_token": 4.001976580080483,
+        "next_token_accuracy": 0.242333984375,
+        "tokens_evaluated": 102400,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.1529,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    }
+  },
+  "generalization": {
+    "status": "not_applicable",
+    "reason": "natural-language dataset has no separate OOD split"
+  },
+  "gate_analysis": {
+    "status": "ok",
+    "gate_parameters_present": true,
+    "valid_tokens": 2048,
+    "shape": [
+      32,
+      64
+    ],
+    "mean": 0.9693506153125782,
+    "std": 0.02101318355462976,
+    "min": 0.8541561961174011,
+    "max": 0.99430251121521,
+    "quantiles": {
+      "0": 0.8541561961174011,
+      "1": 0.8914718663692475,
+      "5": 0.9245774745941162,
+      "25": 0.961857259273529,
+      "50": 0.9753595888614655,
+      "75": 0.9838938415050507,
+      "95": 0.9900654375553131,
+      "99": 0.9916453552246094,
+      "100": 0.99430251121521
+    },
+    "saturation_lt_0.05": 0.0,
+    "saturation_gt_0.95": 0.86181640625,
+    "saturation_total": 0.86181640625,
+    "below_0.1": 0.0,
+    "above_0.9": 0.98486328125,
+    "histogram": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        252,
+        1765
+      ],
+      "edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "per_position_mean": [
+      0.9657685160636902,
+      0.9689529538154602,
+      0.9746236801147461,
+      0.9644840955734253,
+      0.9551478028297424,
+      0.9548667669296265,
+      0.9568816423416138,
+      0.968636155128479,
+      0.9729620218276978,
+      0.9763271808624268,
+      0.9638102650642395,
+      0.9639773368835449,
+      0.9506345987319946,
+      0.9528336524963379,
+      0.9603338837623596,
+      0.9687175154685974,
+      0.9621575474739075,
+      0.9741716384887695,
+      0.9783318638801575,
+      0.9824234843254089,
+      0.9874194264411926,
+      0.9884376525878906,
+      0.9880712628364563,
+      0.9797502160072327,
+      0.9762231111526489,
+      0.9795404672622681,
+      0.9769035577774048,
+      0.9806991815567017,
+      0.9731061458587646,
+      0.9704762697219849,
+      0.9670491218566895,
+      0.9771924018859863,
+      0.9736248254776001,
+      0.9792275428771973,
+      0.9795374274253845,
+      0.9772554636001587,
+      0.9645668268203735,
+      0.9628123044967651,
+      0.9608359336853027,
+      0.970957338809967,
+      0.9645898342132568,
+      0.9533613920211792,
+      0.9567326307296753,
+      0.9667720794677734,
+      0.9731943607330322,
+      0.9804352521896362,
+      0.985053539276123,
+      0.9853374361991882,
+      0.9821698665618896,
+      0.9823049306869507,
+      0.9840699434280396,
+      0.9823312759399414,
+      0.9786416292190552,
+      0.9757778644561768,
+      0.9625704288482666,
+      0.9572093486785889,
+      0.9465539455413818,
+      0.9545252323150635,
+      0.9648432731628418,
+      0.9684488773345947,
+      0.9648128747940063,
+      0.9572319984436035,
+      0.9468666315078735,
+      0.9348756074905396
+    ],
+    "per_position_valid_count": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "per_sequence_mean_distribution": {
+      "mean": 0.9693506173789501,
+      "std": 0.0036208966873717517,
+      "min": 0.9624481201171875,
+      "max": 0.9770811796188354
+    },
+    "per_token": [
+      {
+        "token_id": 5,
+        "token": " ",
+        "count": 297,
+        "gate_mean": 0.9849432110786438,
+        "gate_std": 0.005468803457915783
+      },
+      {
+        "token_id": 47,
+        "token": "e",
+        "count": 168,
+        "gate_mean": 0.9344123005867004,
+        "gate_std": 0.028008155524730682
+      },
+      {
+        "token_id": 57,
+        "token": "o",
+        "count": 126,
+        "gate_mean": 0.9731131792068481,
+        "gate_std": 0.01040923036634922
+      },
+      {
+        "token_id": 62,
+        "token": "t",
+        "count": 120,
+        "gate_mean": 0.9663798213005066,
+        "gate_std": 0.01586994342505932
+      },
+      {
+        "token_id": 43,
+        "token": "a",
+        "count": 103,
+        "gate_mean": 0.9770680665969849,
+        "gate_std": 0.008173569105565548
+      },
+      {
+        "token_id": 50,
+        "token": "h",
+        "count": 93,
+        "gate_mean": 0.9690327644348145,
+        "gate_std": 0.011375212110579014
+      },
+      {
+        "token_id": 56,
+        "token": "n",
+        "count": 92,
+        "gate_mean": 0.9713314175605774,
+        "gate_std": 0.01268714014440775
+      },
+      {
+        "token_id": 61,
+        "token": "s",
+        "count": 82,
+        "gate_mean": 0.9738718271255493,
+        "gate_std": 0.010414772666990757
+      },
+      {
+        "token_id": 4,
+        "token": "\n",
+        "count": 80,
+        "gate_mean": 0.9612487554550171,
+        "gate_std": 0.014245929196476936
+      },
+      {
+        "token_id": 60,
+        "token": "r",
+        "count": 76,
+        "gate_mean": 0.980904757976532,
+        "gate_std": 0.005541275721043348
+      },
+      {
+        "token_id": 51,
+        "token": "i",
+        "count": 62,
+        "gate_mean": 0.9691306948661804,
+        "gate_std": 0.014228750951588154
+      },
+      {
+        "token_id": 63,
+        "token": "u",
+        "count": 62,
+        "gate_mean": 0.9867674112319946,
+        "gate_std": 0.004186480306088924
+      },
+      {
+        "token_id": 54,
+        "token": "l",
+        "count": 58,
+        "gate_mean": 0.9446294903755188,
+        "gate_std": 0.024235840886831284
+      },
+      {
+        "token_id": 10,
+        "token": ",",
+        "count": 50,
+        "gate_mean": 0.9648803472518921,
+        "gate_std": 0.014947456307709217
+      },
+      {
+        "token_id": 46,
+        "token": "d",
+        "count": 50,
+        "gate_mean": 0.9772034287452698,
+        "gate_std": 0.008131561800837517
+      },
+      {
+        "token_id": 67,
+        "token": "y",
+        "count": 47,
+        "gate_mean": 0.9647859334945679,
+        "gate_std": 0.015609865076839924
+      },
+      {
+        "token_id": 55,
+        "token": "m",
+        "count": 46,
+        "gate_mean": 0.9817844033241272,
+        "gate_std": 0.008101974613964558
+      },
+      {
+        "token_id": 45,
+        "token": "c",
+        "count": 34,
+        "gate_mean": 0.9792943000793457,
+        "gate_std": 0.007875777781009674
+      },
+      {
+        "token_id": 25,
+        "token": "I",
+        "count": 30,
+        "gate_mean": 0.9663790464401245,
+        "gate_std": 0.01349655445665121
+      },
+      {
+        "token_id": 65,
+        "token": "w",
+        "count": 29,
+        "gate_mean": 0.9807925224304199,
+        "gate_std": 0.007922870106995106
+      }
+    ],
+    "forward_diagnostics": {
+      "primary_norm": 4.280344009399414,
+      "secondary_norm": 0.0,
+      "refinement_norm": 4.019579887390137,
+      "correction_norm": 2.1706674098968506,
+      "hidden_norm": 3.995124340057373,
+      "gate_mean": 0.9693505764007568,
+      "gate_var": 0.00044155388604849577,
+      "gate_saturation_pct": 86.181640625,
+      "primary_secondary_cosine": 0.0,
+      "representation_variance": 0.43223249912261963,
+      "secondary_path_active": true,
+      "attention_entropy": 3.0185153484344482
+    }
+  },
+  "gradient_analysis": {
+    "loss": 2.7922253608703613,
+    "supervised_tokens": 2048,
+    "total_grad_norm_l2": 0.7435380293307581,
+    "trainable_parameters": 8623,
+    "parameter_tensors": 29,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings (tied output projection)": {
+        "parameters": 1656,
+        "grad_norm": 0.19486768615277125,
+        "grad_mean_abs": 0.0028571558459369456,
+        "grad_max_abs": 0.03818078339099884,
+        "relative_grad_share": 0.262081666929891,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 144,
+        "grad_norm": 0.14230856619412102,
+        "grad_mean_abs": 0.008085446432232857,
+        "grad_max_abs": 0.05520934239029884,
+        "relative_grad_share": 0.19139379639022602,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention projections (Q, K, V, O)": {
+        "parameters": 2400,
+        "grad_norm": 0.5609603132299669,
+        "grad_mean_abs": 0.0056300365641436655,
+        "grad_max_abs": 0.13430196046829224,
+        "relative_grad_share": 0.7544473733709016,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Primary FFN": {
+        "parameters": 2866,
+        "grad_norm": 0.3647630127783442,
+        "grad_mean_abs": 0.004755562978529548,
+        "grad_max_abs": 0.044223129749298096,
+        "relative_grad_share": 0.4905774800875474,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Refinement network (R)": {
+        "parameters": 900,
+        "grad_norm": 0.19254547046853202,
+        "grad_mean_abs": 0.004153779819607735,
+        "grad_max_abs": 0.037708863615989685,
+        "relative_grad_share": 0.25895847000837047,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Correction network (C)": {
+        "parameters": 608,
+        "grad_norm": 0.09906133514587744,
+        "grad_mean_abs": 0.0025255783816407387,
+        "grad_max_abs": 0.02067539468407631,
+        "relative_grad_share": 0.13322968192365403,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Adaptive gate (G)": {
+        "parameters": 49,
+        "grad_norm": 0.0028675971259102444,
+        "grad_mean_abs": 0.00033244841710702345,
+        "grad_max_abs": 0.0009897100972011685,
+        "relative_grad_share": 0.003856691941488594,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "blocks.0.attention.o_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.4580214768833859,
+        "grad_mean_abs": 0.010435057183106741
+      },
+      {
+        "name": "blocks.0.attention.v_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.27690560023243727,
+        "grad_mean_abs": 0.009045462641451094
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc2.weight",
+        "shape": [
+          24,
+          58
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.2639713846822359,
+        "grad_mean_abs": 0.004967046537618527
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc1.weight",
+        "shape": [
+          58,
+          24
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.24049106313434368,
+        "grad_mean_abs": 0.0044415459550660235
+      },
+      {
+        "name": "embed.embedding.weight",
+        "shape": [
+          69,
+          24
+        ],
+        "parameters": 1656,
+        "grad_norm": 0.19486768615277125,
+        "grad_mean_abs": 0.0028571558459369456
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+        "shape": [
+          12,
+          48
+        ],
+        "parameters": 576,
+        "grad_norm": 0.15400449599090846,
+        "grad_mean_abs": 0.003923964997132619
+      },
+      {
+        "name": "blocks.0.attention.o_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.1337502416269847,
+        "grad_mean_abs": 0.017301887273788452
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+        "shape": [
+          24,
+          12
+        ],
+        "parameters": 288,
+        "grad_norm": 0.1079872899968145,
+        "grad_mean_abs": 0.004501385821236504
+      },
+      {
+        "name": "blocks.0.cdfn.norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.08499292341569936,
+        "grad_mean_abs": 0.011146136869986853
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc1.weight",
+        "shape": [
+          8,
+          48
+        ],
+        "parameters": 384,
+        "grad_norm": 0.08153255761663529,
+        "grad_mean_abs": 0.0025867742175857225
+      },
+      {
+        "name": "blocks.0.attention.v_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.07858138592447425,
+        "grad_mean_abs": 0.01330420250693957
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.07052709033258167,
+        "grad_mean_abs": 0.01177293931444486
+      },
+      {
+        "name": "blocks.0.cdfn.norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.06516353364068306,
+        "grad_mean_abs": 0.008872179935375849
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc1.bias",
+        "shape": [
+          58
+        ],
+        "parameters": 58,
+        "grad_norm": 0.05415449574064912,
+        "grad_mean_abs": 0.005572425394222654
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc2.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.05101473026162823,
+        "grad_mean_abs": 0.008728419740994772
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.04940900041638342,
+        "grad_mean_abs": 0.008799718072017034
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc2.weight",
+        "shape": [
+          24,
+          8
+        ],
+        "parameters": 192,
+        "grad_norm": 0.04875305604067284,
+        "grad_mean_abs": 0.0022123030697306
+      },
+      {
+        "name": "blocks.0.attention.k_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.04628624827042999,
+        "grad_mean_abs": 0.001243939105835226
+      },
+      {
+        "name": "blocks.0.attention.q_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.044041935343999514,
+        "grad_mean_abs": 0.001399751752614975
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc2.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.03115181474027233,
+        "grad_mean_abs": 0.005111550601820151
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "evaluation_seconds": 0.483
+}

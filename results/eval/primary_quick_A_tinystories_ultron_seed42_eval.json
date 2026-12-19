@@ -1,0 +1,833 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_A_tinystories_ultron_seed42",
+  "checkpoint": "checkpoints/primary_quick_A_tinystories_ultron_seed42_best.pt",
+  "model_name": "ultron",
+  "dataset": "tinystories",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 94,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 57,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 5,
+    "correction_hidden": 8,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": true,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "adaptive",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "pad_token_id": 0,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  },
+  "trainable_parameters": 10007,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 2.5681048965454103,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "tinystories",
+        "split": "validation",
+        "loss": 2.5549145126342774,
+        "perplexity": 12.870199371051962,
+        "bits_per_token": 3.685962497272715,
+        "next_token_accuracy": 0.30216796875,
+        "tokens_evaluated": 51200,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.1031,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "tinystories",
+        "split": "test",
+        "loss": 2.550036144256592,
+        "perplexity": 12.8075666942741,
+        "bits_per_token": 3.6789244994065986,
+        "next_token_accuracy": 0.301943359375,
+        "tokens_evaluated": 102400,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.1858,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    }
+  },
+  "generalization": {
+    "status": "not_applicable",
+    "reason": "natural-language dataset has no separate OOD split"
+  },
+  "gate_analysis": {
+    "status": "ok",
+    "gate_parameters_present": true,
+    "valid_tokens": 2048,
+    "shape": [
+      32,
+      64
+    ],
+    "mean": 0.9445669671404175,
+    "std": 0.07580867172409028,
+    "min": 0.44474682211875916,
+    "max": 0.9984683394432068,
+    "quantiles": {
+      "0": 0.44474682211875916,
+      "1": 0.6085658472776413,
+      "5": 0.791689196228981,
+      "25": 0.9350414127111435,
+      "50": 0.973822146654129,
+      "75": 0.9887330532073975,
+      "95": 0.9963954895734787,
+      "99": 0.9976757764816284,
+      "100": 0.9984683394432068
+    },
+    "saturation_lt_0.05": 0.0,
+    "saturation_gt_0.95": 0.6923828125,
+    "saturation_total": 0.6923828125,
+    "below_0.1": 0.0,
+    "above_0.9": 0.826171875,
+    "histogram": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        8,
+        6,
+        15,
+        15,
+        18,
+        45,
+        77,
+        169,
+        274,
+        1418
+      ],
+      "edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "per_position_mean": [
+      0.9427870512008667,
+      0.9501935243606567,
+      0.9558594226837158,
+      0.9473846554756165,
+      0.9585343599319458,
+      0.9548261165618896,
+      0.9658752679824829,
+      0.9660595655441284,
+      0.9147975444793701,
+      0.8957395553588867,
+      0.8312879800796509,
+      0.9048233032226562,
+      0.9087442755699158,
+      0.9319009184837341,
+      0.9080593585968018,
+      0.9387503862380981,
+      0.9505164623260498,
+      0.9692310094833374,
+      0.9733543992042542,
+      0.9856998324394226,
+      0.97281813621521,
+      0.9464357495307922,
+      0.934187650680542,
+      0.9540759921073914,
+      0.9652659296989441,
+      0.9671757221221924,
+      0.9726312160491943,
+      0.9529885053634644,
+      0.9762079119682312,
+      0.9745864868164062,
+      0.9918673634529114,
+      0.9922158122062683,
+      0.9935301542282104,
+      0.9877386093139648,
+      0.9706724286079407,
+      0.9566471576690674,
+      0.9516296982765198,
+      0.9607278108596802,
+      0.9569346904754639,
+      0.9525028467178345,
+      0.891097366809845,
+      0.9339474439620972,
+      0.9580119848251343,
+      0.9752035140991211,
+      0.9824748039245605,
+      0.9838182926177979,
+      0.9581336975097656,
+      0.9375025629997253,
+      0.936201810836792,
+      0.9517930746078491,
+      0.9398058652877808,
+      0.8939226865768433,
+      0.8573172092437744,
+      0.785709023475647,
+      0.8914827108383179,
+      0.9148762822151184,
+      0.9653981924057007,
+      0.9728676080703735,
+      0.9780747890472412,
+      0.9345674514770508,
+      0.9306163787841797,
+      0.9520504474639893,
+      0.9412129521369934,
+      0.9009350538253784
+    ],
+    "per_position_valid_count": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "per_sequence_mean_distribution": {
+      "mean": 0.9445669688284397,
+      "std": 0.008799824297369951,
+      "min": 0.9230518341064453,
+      "max": 0.9587504267692566
+    },
+    "per_token": [
+      {
+        "token_id": 5,
+        "token": " ",
+        "count": 398,
+        "gate_mean": 0.9900197386741638,
+        "gate_std": 0.006862834561616182
+      },
+      {
+        "token_id": 58,
+        "token": "e",
+        "count": 197,
+        "gate_mean": 0.9680502414703369,
+        "gate_std": 0.026485251262784004
+      },
+      {
+        "token_id": 54,
+        "token": "a",
+        "count": 145,
+        "gate_mean": 0.984542727470398,
+        "gate_std": 0.011331536807119846
+      },
+      {
+        "token_id": 73,
+        "token": "t",
+        "count": 135,
+        "gate_mean": 0.8781998157501221,
+        "gate_std": 0.08455902338027954
+      },
+      {
+        "token_id": 61,
+        "token": "h",
+        "count": 105,
+        "gate_mean": 0.9765575528144836,
+        "gate_std": 0.017114562913775444
+      },
+      {
+        "token_id": 72,
+        "token": "s",
+        "count": 92,
+        "gate_mean": 0.8714771270751953,
+        "gate_std": 0.09412248432636261
+      },
+      {
+        "token_id": 62,
+        "token": "i",
+        "count": 89,
+        "gate_mean": 0.9879764318466187,
+        "gate_std": 0.008000473491847515
+      },
+      {
+        "token_id": 57,
+        "token": "d",
+        "count": 86,
+        "gate_mean": 0.9039155840873718,
+        "gate_std": 0.07035938650369644
+      },
+      {
+        "token_id": 67,
+        "token": "n",
+        "count": 86,
+        "gate_mean": 0.9808208346366882,
+        "gate_std": 0.015359663404524326
+      },
+      {
+        "token_id": 71,
+        "token": "r",
+        "count": 86,
+        "gate_mean": 0.9639210104942322,
+        "gate_std": 0.0194297693669796
+      },
+      {
+        "token_id": 68,
+        "token": "o",
+        "count": 84,
+        "gate_mean": 0.960960865020752,
+        "gate_std": 0.029428305104374886
+      },
+      {
+        "token_id": 65,
+        "token": "l",
+        "count": 54,
+        "gate_mean": 0.9494730830192566,
+        "gate_std": 0.04202409088611603
+      },
+      {
+        "token_id": 76,
+        "token": "w",
+        "count": 51,
+        "gate_mean": 0.9648672342300415,
+        "gate_std": 0.029946886003017426
+      },
+      {
+        "token_id": 66,
+        "token": "m",
+        "count": 45,
+        "gate_mean": 0.9588454961776733,
+        "gate_std": 0.02655087783932686
+      },
+      {
+        "token_id": 78,
+        "token": "y",
+        "count": 43,
+        "gate_mean": 0.8241802453994751,
+        "gate_std": 0.13588736951351166
+      },
+      {
+        "token_id": 74,
+        "token": "u",
+        "count": 40,
+        "gate_mean": 0.9694659113883972,
+        "gate_std": 0.022751957178115845
+      },
+      {
+        "token_id": 14,
+        "token": ".",
+        "count": 39,
+        "gate_mean": 0.8499505519866943,
+        "gate_std": 0.0877683237195015
+      },
+      {
+        "token_id": 56,
+        "token": "c",
+        "count": 35,
+        "gate_mean": 0.9596875905990601,
+        "gate_std": 0.02959766425192356
+      },
+      {
+        "token_id": 59,
+        "token": "f",
+        "count": 31,
+        "gate_mean": 0.9009937644004822,
+        "gate_std": 0.05110929161310196
+      },
+      {
+        "token_id": 60,
+        "token": "g",
+        "count": 28,
+        "gate_mean": 0.8651787042617798,
+        "gate_std": 0.08937540650367737
+      }
+    ],
+    "forward_diagnostics": {
+      "primary_norm": 3.6987814903259277,
+      "secondary_norm": 3.183077335357666,
+      "refinement_norm": 2.755361557006836,
+      "correction_norm": 1.5066173076629639,
+      "hidden_norm": 3.318629264831543,
+      "gate_mean": 0.9445669651031494,
+      "gate_var": 0.005746954586356878,
+      "gate_saturation_pct": 69.23828125,
+      "primary_secondary_cosine": -0.07846546918153763,
+      "representation_variance": 0.3709559440612793,
+      "secondary_path_active": true,
+      "attention_entropy": 3.053974151611328
+    }
+  },
+  "gradient_analysis": {
+    "loss": 2.5340030193328857,
+    "supervised_tokens": 2048,
+    "total_grad_norm_l2": 0.5761089429403897,
+    "trainable_parameters": 10007,
+    "parameter_tensors": 33,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings (tied output projection)": {
+        "parameters": 2256,
+        "grad_norm": 0.16143591722627415,
+        "grad_mean_abs": 0.0015668624893147895,
+        "grad_max_abs": 0.023754430934786797,
+        "relative_grad_share": 0.28021769008188785,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 144,
+        "grad_norm": 0.12079101524373073,
+        "grad_mean_abs": 0.007533974583364195,
+        "grad_max_abs": 0.028108978644013405,
+        "relative_grad_share": 0.2096669678953917,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention projections (Q, K, V, O)": {
+        "parameters": 2400,
+        "grad_norm": 0.46824717093521356,
+        "grad_mean_abs": 0.004947142866397674,
+        "grad_max_abs": 0.06942123174667358,
+        "relative_grad_share": 0.812775390267919,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Primary FFN": {
+        "parameters": 2817,
+        "grad_norm": 0.18670473521873535,
+        "grad_mean_abs": 0.002442931048215007,
+        "grad_max_abs": 0.023473501205444336,
+        "relative_grad_share": 0.3240788699890982,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Independent feature network (Q)": {
+        "parameters": 1200,
+        "grad_norm": 0.15404113493111138,
+        "grad_mean_abs": 0.0030621258417765297,
+        "grad_max_abs": 0.02548075281083584,
+        "relative_grad_share": 0.26738195408823934,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Refinement network (R)": {
+        "parameters": 509,
+        "grad_norm": 0.09935465854595664,
+        "grad_mean_abs": 0.002574659153921548,
+        "grad_max_abs": 0.02517302706837654,
+        "relative_grad_share": 0.17245810842453269,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Correction network (C)": {
+        "parameters": 608,
+        "grad_norm": 0.05889819333443783,
+        "grad_mean_abs": 0.001393808998584159,
+        "grad_max_abs": 0.01248929463326931,
+        "relative_grad_share": 0.10223447154600421,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Adaptive gate (G)": {
+        "parameters": 73,
+        "grad_norm": 0.008148714987963039,
+        "grad_mean_abs": 0.0007346609387266105,
+        "grad_max_abs": 0.0031696814112365246,
+        "relative_grad_share": 0.01414439940191345,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "blocks.0.attention.o_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.38050830016688914,
+        "grad_mean_abs": 0.010175458259052701
+      },
+      {
+        "name": "blocks.0.attention.v_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.22630690264792233,
+        "grad_mean_abs": 0.007113974955346849
+      },
+      {
+        "name": "embed.embedding.weight",
+        "shape": [
+          94,
+          24
+        ],
+        "parameters": 2256,
+        "grad_norm": 0.16143591722627415,
+        "grad_mean_abs": 0.0015668624893147895
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc2.weight",
+        "shape": [
+          24,
+          57
+        ],
+        "parameters": 1368,
+        "grad_norm": 0.13898359106570743,
+        "grad_mean_abs": 0.0025731882853814734
+      },
+      {
+        "name": "blocks.0.attention.o_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.12835755758455822,
+        "grad_mean_abs": 0.02178737272818883
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc1.weight",
+        "shape": [
+          57,
+          24
+        ],
+        "parameters": 1368,
+        "grad_norm": 0.11970517588238928,
+        "grad_mean_abs": 0.00228080153465271
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc1.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.11079011969710562,
+        "grad_mean_abs": 0.0032109427783224317
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc2.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.10034716143967409,
+        "grad_mean_abs": 0.002806817905770408
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+        "shape": [
+          24,
+          5
+        ],
+        "parameters": 120,
+        "grad_norm": 0.0811152031209481,
+        "grad_mean_abs": 0.0048750380674997965
+      },
+      {
+        "name": "blocks.0.cdfn.norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.07034360012384189,
+        "grad_mean_abs": 0.012357848385969797
+      },
+      {
+        "name": "blocks.0.attention.v_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.0667483863459161,
+        "grad_mean_abs": 0.011368227501710257
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.05865226049477648,
+        "grad_mean_abs": 0.009085113803545633
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+        "shape": [
+          5,
+          72
+        ],
+        "parameters": 360,
+        "grad_norm": 0.05134338554492698,
+        "grad_mean_abs": 0.001713518136077457
+      },
+      {
+        "name": "blocks.0.cdfn.norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.046876204495054544,
+        "grad_mean_abs": 0.007160213465491931
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.045147629165740305,
+        "grad_mean_abs": 0.006935606400171916
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc2.weight",
+        "shape": [
+          24,
+          8
+        ],
+        "parameters": 192,
+        "grad_norm": 0.04433292208512721,
+        "grad_mean_abs": 0.0019796923734247684
+      },
+      {
+        "name": "final_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.034791313951121595,
+        "grad_mean_abs": 0.0052079493179917336
+      },
+      {
+        "name": "blocks.0.attention.q_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.03380482008537527,
+        "grad_mean_abs": 0.000976724653608269
+      },
+      {
+        "name": "blocks.0.attention.k_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.033775675125370934,
+        "grad_mean_abs": 0.0009217901776234309
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc1.weight",
+        "shape": [
+          8,
+          48
+        ],
+        "parameters": 384,
+        "grad_norm": 0.030510004057360672,
+        "grad_mean_abs": 0.0009484222779671351
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "generated_examples": {
+    "dataset": "tinystories",
+    "examples": [
+      {
+        "prompt": "Once upon a time",
+        "generated_text": " t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "full_text": "Once upon a time t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "stop_reason": "max_new_tokens",
+        "seed": 1000,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": " t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "full_text": "Once upon a time t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "stop_reason": "max_new_tokens",
+        "seed": 1001,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": " t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "full_text": "Once upon a time t t the the t the the the the the the t t t t t the t the t the the the the the the the the the the the the the the t the the the the the the the the the the t",
+        "stop_reason": "max_new_tokens",
+        "seed": 1002,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": " tony ar. saad s thed tet Th de be forans tt s r pirerithoai tany be ithelinly he. artacowhit d t Thehe wud u s deee higheroaed a miliinleo tohe t d t doe she t",
+        "full_text": "Once upon a time tony ar. saad s thed tet Th de be forans tt s r pirerithoai tany be ithelinly he. artacowhit d t Thehe wud u s deee higheroaed a miliinleo tohe t d t doe she t",
+        "stop_reason": "max_new_tokens",
+        "seed": 1100,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": "d teroo toro imiice the Sigo s ant lelphetri het at ded. re, tany telohe the y. saed lide t t lat loe are hhe hed tt t hedtoowe. wt ban or t bothey. anatre lead",
+        "full_text": "Once upon a timed teroo toro imiice the Sigo s ant lelphetri het at ded. re, tany telohe the y. saed lide t t lat loe are hhe hed tt t hedtoowe. wt ban or t bothey. anatre lead",
+        "stop_reason": "max_new_tokens",
+        "seed": 1101,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": " a tt gghed ousothithed ageal be ahole Ssered cas a trhed the co fohe, lanlane aune lhe woa thed tang wly pa s t ao rihethe soarer heriihetite as ph t t fohe, a",
+        "full_text": "Once upon a time a tt gghed ousothithed ageal be ahole Ssered cas a trhed the co fohe, lanlane aune lhe woa thed tang wly pa s t ao rihethe soarer heriihetite as ph t t fohe, a",
+        "stop_reason": "max_new_tokens",
+        "seed": 1102,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": "d m.mi witmedd cawos ulend py w ahe le anny. ai iasashelitha hae d tretikeasr atlats fige.\n thufud  thed shey ohed toahe wac it tait f cg..ir hedhethhesou ladom",
+        "full_text": "Once upon a timed m.mi witmedd cawos ulend py w ahe le anny. ai iasashelitha hae d tretikeasr atlats fige.\n thufud  thed shey ohed toahe wac it tait f cg..ir hedhethhesou ladom",
+        "stop_reason": "max_new_tokens",
+        "seed": 1200,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": "dsl aroro Taey g skewmoa ahe cane sannne h. ur Tkuwin whiryersre fepedl. s Tptibadind leerect any ve t atawethe y t c. swhe te\nmmane t alioy me blpa wualyog the",
+        "full_text": "Once upon a timedsl aroro Taey g skewmoa ahe cane sannne h. ur Tkuwin whiryersre fepedl. s Tptibadind leerect any ve t atawethe y t c. swhe te\nmmane t alioy me blpa wualyog the",
+        "stop_reason": "max_new_tokens",
+        "seed": 1201,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "Once upon a time",
+        "generated_text": "t Te he cae fe fip od hed s lkitanned wind toe thild ireshereirelnd.muherohascoertm alis hed t patla r hntrissath Tanor t hit un manes ged,rr Toand ntrar aaaso ",
+        "full_text": "Once upon a timet Te he cae fe fip od hed s lkitanned wind toe thild ireshereirelnd.muherohascoertm alis hed t patla r hntrissath Tanor t hit un manes ged,rr Toand ntrar aaaso ",
+        "stop_reason": "max_new_tokens",
+        "seed": 1202,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      }
+    ]
+  },
+  "evaluation_seconds": 3.319
+}

@@ -1,0 +1,299 @@
+{
+  "total_trainable_parameters": 10015,
+  "components": [
+    {
+      "component": "Token embeddings (tied output projection)",
+      "parameters": 1536,
+      "percentage": 15.337
+    },
+    {
+      "component": "Attention projections (Q, K, V, O)",
+      "parameters": 2400,
+      "percentage": 23.964,
+      "modules": 1
+    },
+    {
+      "component": "LayerNorm modules",
+      "parameters": 144,
+      "percentage": 1.438,
+      "modules": 3
+    },
+    {
+      "component": "Primary FFN",
+      "parameters": 2866,
+      "percentage": 28.617,
+      "modules": 1
+    },
+    {
+      "component": "Independent feature network (Q)",
+      "parameters": 1200,
+      "percentage": 11.982,
+      "modules": 1
+    },
+    {
+      "component": "Refinement network (R)",
+      "parameters": 1188,
+      "percentage": 11.862,
+      "modules": 1
+    },
+    {
+      "component": "Correction network (C)",
+      "parameters": 608,
+      "percentage": 6.071,
+      "modules": 1
+    },
+    {
+      "component": "Adaptive gate (G)",
+      "parameters": 73,
+      "percentage": 0.729,
+      "modules": 1
+    }
+  ],
+  "shapes": [
+    {
+      "name": "embed.embedding.weight",
+      "shape": [
+        64,
+        24
+      ],
+      "parameters": 1536
+    },
+    {
+      "name": "blocks.0.attn_norm.weight",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.attn_norm.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.attention.q_proj.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.attention.q_proj.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.attention.k_proj.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.attention.k_proj.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.attention.v_proj.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.attention.v_proj.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.attention.o_proj.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.attention.o_proj.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.norm.weight",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.norm.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.primary.fc1.weight",
+      "shape": [
+        58,
+        24
+      ],
+      "parameters": 1392
+    },
+    {
+      "name": "blocks.0.cdfn.primary.fc1.bias",
+      "shape": [
+        58
+      ],
+      "parameters": 58
+    },
+    {
+      "name": "blocks.0.cdfn.primary.fc2.weight",
+      "shape": [
+        24,
+        58
+      ],
+      "parameters": 1392
+    },
+    {
+      "name": "blocks.0.cdfn.primary.fc2.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.secondary.fc1.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.cdfn.secondary.fc1.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.secondary.fc2.weight",
+      "shape": [
+        24,
+        24
+      ],
+      "parameters": 576
+    },
+    {
+      "name": "blocks.0.cdfn.secondary.fc2.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+      "shape": [
+        12,
+        72
+      ],
+      "parameters": 864
+    },
+    {
+      "name": "blocks.0.cdfn.refinement.net.fc1.bias",
+      "shape": [
+        12
+      ],
+      "parameters": 12
+    },
+    {
+      "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+      "shape": [
+        24,
+        12
+      ],
+      "parameters": 288
+    },
+    {
+      "name": "blocks.0.cdfn.refinement.net.fc2.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.correction.net.fc1.weight",
+      "shape": [
+        8,
+        48
+      ],
+      "parameters": 384
+    },
+    {
+      "name": "blocks.0.cdfn.correction.net.fc1.bias",
+      "shape": [
+        8
+      ],
+      "parameters": 8
+    },
+    {
+      "name": "blocks.0.cdfn.correction.net.fc2.weight",
+      "shape": [
+        24,
+        8
+      ],
+      "parameters": 192
+    },
+    {
+      "name": "blocks.0.cdfn.correction.net.fc2.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "blocks.0.cdfn.gate.proj.weight",
+      "shape": [
+        1,
+        72
+      ],
+      "parameters": 72
+    },
+    {
+      "name": "blocks.0.cdfn.gate.proj.bias",
+      "shape": [
+        1
+      ],
+      "parameters": 1
+    },
+    {
+      "name": "final_norm.weight",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    },
+    {
+      "name": "final_norm.bias",
+      "shape": [
+        24
+      ],
+      "parameters": 24
+    }
+  ]
+}

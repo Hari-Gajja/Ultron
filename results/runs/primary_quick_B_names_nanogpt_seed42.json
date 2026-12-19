@@ -1,0 +1,580 @@
+{
+  "schema": "ultron-run-record-v1",
+  "status": "ok",
+  "run_id": "primary_quick_B_names_nanogpt_seed42",
+  "model_name": "nanogpt",
+  "dataset": "names",
+  "seed": 42,
+  "profile": "quick",
+  "parameter_matched": true,
+  "ablation_overrides": {},
+  "run_seconds": 7.422,
+  "trainable_parameters": 9972,
+  "model_build": {
+    "model_type": "nanogpt",
+    "vocab_size": 30,
+    "block_size": 64,
+    "n_layer": 2,
+    "n_head": 3,
+    "n_embd": 18,
+    "dropout": 0.0,
+    "bias": true,
+    "exact_parameters": 9972,
+    "deviation_from_target": -0.0028,
+    "abs_deviation": 0.0028,
+    "within_tolerance": true,
+    "verified_actual_parameters": 9972,
+    "verified": true,
+    "target_parameters": 10000,
+    "tolerance": 0.01,
+    "search_space": {
+      "n_layer": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "n_embd": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42,
+        44,
+        46,
+        48,
+        52,
+        56,
+        60,
+        64
+      ],
+      "bias": [
+        false,
+        true
+      ],
+      "block_size": 64
+    },
+    "nanogpt_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+    "within_1pct_target": true,
+    "meets_configured_tolerance": true,
+    "run_id": "primary_quick_B_names_nanogpt_seed42",
+    "model_name": "nanogpt",
+    "dataset": "names",
+    "seed": 42,
+    "profile": "quick",
+    "tokenizer_vocab_size": 30,
+    "ablation_overrides": {},
+    "fixed_hidden": [],
+    "parameter_matched": true,
+    "actual_parameters": 9972,
+    "model_config_resolved": {
+      "vocab_size": 30,
+      "block_size": 64,
+      "n_layer": 2,
+      "n_head": 3,
+      "n_embd": 18,
+      "dropout": 0.0,
+      "bias": true,
+      "target_parameters": 10000
+    }
+  },
+  "model_build_path": "/home/dell/Desktop/ultron/results/training/primary_quick_B_names_nanogpt_seed42_model_build.json",
+  "train_summary": {
+    "schema": "ultron-training-summary-v1",
+    "run_id": "primary_quick_B_names_nanogpt_seed42",
+    "model_name": "nanogpt",
+    "dataset": "names",
+    "seed": 42,
+    "profile": "quick",
+    "status": "completed",
+    "requested_steps": 500,
+    "start_step": 0,
+    "steps_completed": 500,
+    "trained_steps_this_run": 500,
+    "trainable_parameters": 9972,
+    "batch_size": 32,
+    "context_length": 64,
+    "wall_time_seconds": 6.6695,
+    "ms_per_step": 13.339,
+    "tokens_seen": 1024000,
+    "supervised_tokens": 1024000,
+    "tokens_per_second": 153535.25,
+    "final_train_loss": 2.19429967880249,
+    "best_val_loss": 2.1929779720306395,
+    "best_val_perplexity": 8.961861588953695,
+    "last_eval": {
+      "step": 500,
+      "loss": 2.1929779720306395,
+      "perplexity": 8.961861588953695,
+      "tokens": 51200,
+      "batches": 25,
+      "accuracy": 0.34130859375,
+      "seconds": 0.0823
+    },
+    "nonfinite_events": 0,
+    "oom_batch_halvings": 0,
+    "hardware": {
+      "timestamp": "2026-12-19T16:43:46+0530",
+      "hostname": "dell-Vostro-3520",
+      "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+      "system": "Linux",
+      "release": "7.0.0-48-generic",
+      "machine": "x86_64",
+      "processor": "",
+      "python_version": "3.14.6",
+      "python_executable": "/home/dell/Desktop/ultron/.venv/bin/python",
+      "logical_cpu_count": 8,
+      "physical_cpu_count": 6,
+      "torch_version": "2.10.0+cpu",
+      "torch_cuda_version": null,
+      "cuda_available": false,
+      "cuda_device_count": 0,
+      "gpu_name": null,
+      "device_used": "cpu",
+      "torch_num_threads": 4,
+      "ram_total_bytes": 15906635776,
+      "ram_available_bytes": 6945267712,
+      "ram_total_gb": 14.81,
+      "project_root": "/home/dell/Desktop/ultron",
+      "nanoGPT_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+      "package_versions": {
+        "torch": "2.10.0+cpu",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "PyYAML": "6.0.5",
+        "requests": "2.34.2",
+        "tqdm": "4.70.2",
+        "datasets": "5.2.0",
+        "psutil": "7.2.2",
+        "pytest": "9.2.0",
+        "tensorboard": "2.22.0"
+      }
+    },
+    "training_config": {
+      "run_id": "primary_quick_B_names_nanogpt_seed42",
+      "dataset": "names",
+      "model_name": "nanogpt",
+      "seed": 42,
+      "profile": "quick",
+      "max_steps": 500,
+      "batch_size": 32,
+      "context_length": 64,
+      "lr": 0.001,
+      "minimum_lr": 0.0001,
+      "weight_decay": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "warmup_steps": 50,
+      "gradient_clipping": 1.0,
+      "evaluation_interval": 100,
+      "logging_interval": 25,
+      "checkpointing_interval": 250,
+      "precision": "fp32",
+      "device": "auto",
+      "threads": null,
+      "max_eval_batches": 25,
+      "max_test_batches": 50,
+      "eval_batch_size": 32,
+      "early_stopping_patience": null,
+      "save_checkpoints": true,
+      "checkpoint_dir": "checkpoints",
+      "log_dir": "logs",
+      "results_dir": "results/training",
+      "resume_from": null,
+      "max_wall_time_seconds": null,
+      "tensorboard": true
+    },
+    "model_config": {
+      "vocab_size": 30,
+      "block_size": 64,
+      "n_layer": 2,
+      "n_head": 3,
+      "n_embd": 18,
+      "dropout": 0.0,
+      "bias": true,
+      "target_parameters": 10000
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "eps": 1e-08,
+      "decayed_parameters": 9468,
+      "no_decay_parameters": 504,
+      "num_optimizers": 1,
+      "num_param_groups": 2,
+      "current_lr": 0.00010001096618257237,
+      "all_trainable_parameters_in_optimizer": true,
+      "trainable_parameters": 9972
+    },
+    "scheduler": {
+      "base_lr": 0.001,
+      "minimum_lr": 0.0001,
+      "warmup_steps": 50,
+      "max_steps": 500
+    },
+    "checkpoints": {
+      "best": "checkpoints/primary_quick_B_names_nanogpt_seed42_best.pt",
+      "latest": "checkpoints/primary_quick_B_names_nanogpt_seed42_latest.pt"
+    },
+    "log_jsonl": "logs/primary_quick_B_names_nanogpt_seed42.jsonl",
+    "history_csv": "results/training/primary_quick_B_names_nanogpt_seed42_history.csv",
+    "resumed": false,
+    "resumed_from": null
+  },
+  "checkpoint_path": "checkpoints/primary_quick_B_names_nanogpt_seed42_best.pt",
+  "evaluation": {
+    "schema": "ultron-evaluation-v1",
+    "run_id": "primary_quick_B_names_nanogpt_seed42",
+    "checkpoint": "checkpoints/primary_quick_B_names_nanogpt_seed42_best.pt",
+    "model_name": "nanogpt",
+    "dataset": "names",
+    "seed": 42,
+    "model_config": {
+      "vocab_size": 30,
+      "block_size": 64,
+      "n_layer": 2,
+      "n_head": 3,
+      "n_embd": 18,
+      "dropout": 0.0,
+      "bias": true,
+      "target_parameters": 10000
+    },
+    "trainable_parameters": 9972,
+    "checkpoint_step": 500,
+    "ckpt_best_val_loss": 2.1929779720306395,
+    "eval_batch_size": 32,
+    "context_length": 64,
+    "splits": {
+      "validation": {
+        "perplexity": {
+          "dataset": "names",
+          "split": "validation",
+          "loss": 2.2078040409088135,
+          "perplexity": 9.095720615744165,
+          "bits_per_token": 3.1851879410737594,
+          "next_token_accuracy": 0.33630859375,
+          "tokens_evaluated": 51200,
+          "batches_evaluated": 25,
+          "eval_seconds": 0.0887,
+          "batch_size": 32,
+          "max_batches": 25,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        }
+      },
+      "test": {
+        "perplexity": {
+          "dataset": "names",
+          "split": "test",
+          "loss": 2.2033939599990844,
+          "perplexity": 9.055696072502611,
+          "bits_per_token": 3.1788255392153744,
+          "next_token_accuracy": 0.337685546875,
+          "tokens_evaluated": 102400,
+          "batches_evaluated": 50,
+          "eval_seconds": 0.178,
+          "batch_size": 32,
+          "max_batches": 50,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        }
+      }
+    },
+    "generalization": {
+      "status": "not_applicable",
+      "reason": "natural-language dataset has no separate OOD split"
+    },
+    "gate_analysis": {
+      "status": "not_applicable",
+      "reason": "gate analysis applies to ULTRON-CDFN models"
+    },
+    "gradient_analysis": {
+      "loss": 2.2251057624816895,
+      "supervised_tokens": 2048,
+      "total_grad_norm_l2": 0.9204251559291244,
+      "trainable_parameters": 9972,
+      "parameter_tensors": 28,
+      "zero_grad_parameter_tensors": 0,
+      "zero_grad_fraction_tensors": 0.0,
+      "groups": {
+        "Token embeddings": {
+          "parameters": 540,
+          "grad_norm": 0.3810890678878264,
+          "grad_mean_abs": 0.009094955303050854,
+          "grad_max_abs": 0.11823911219835281,
+          "relative_grad_share": 0.41403591094067344,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Positional embeddings": {
+          "parameters": 1152,
+          "grad_norm": 0.28524363498289657,
+          "grad_mean_abs": 0.006299412498871486,
+          "grad_max_abs": 0.04118683561682701,
+          "relative_grad_share": 0.3099042145311174,
+          "zero_grad_parameter_tensors": 0
+        },
+        "LayerNorm modules": {
+          "parameters": 180,
+          "grad_norm": 0.06603678661805845,
+          "grad_mean_abs": 0.0035465108127229745,
+          "grad_max_abs": 0.018017586320638657,
+          "relative_grad_share": 0.07174596021487215,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Attention / recurrent input projections": {
+          "parameters": 2736,
+          "grad_norm": 0.5584903528395694,
+          "grad_mean_abs": 0.0044121183563917005,
+          "grad_max_abs": 0.19970370829105377,
+          "relative_grad_share": 0.6067743251495561,
+          "zero_grad_parameter_tensors": 0
+        },
+        "FFN": {
+          "parameters": 5364,
+          "grad_norm": 0.5516496418049948,
+          "grad_mean_abs": 0.003662981665196657,
+          "grad_max_abs": 0.1894015222787857,
+          "relative_grad_share": 0.5993422042535672,
+          "zero_grad_parameter_tensors": 0
+        }
+      },
+      "top_parameters_by_grad_norm": [
+        {
+          "name": "gpt.transformer.h.0.attn.c_proj.bias",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.3862014740333993,
+          "grad_mean_abs": 0.07132173909081353
+        },
+        {
+          "name": "gpt.transformer.h.0.mlp.c_proj.bias",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.3852434628307651,
+          "grad_mean_abs": 0.07445920175976223
+        },
+        {
+          "name": "gpt.transformer.wte.weight",
+          "shape": [
+            30,
+            18
+          ],
+          "parameters": 540,
+          "grad_norm": 0.3810890678878264,
+          "grad_mean_abs": 0.009094955303050854
+        },
+        {
+          "name": "gpt.transformer.wpe.weight",
+          "shape": [
+            64,
+            18
+          ],
+          "parameters": 1152,
+          "grad_norm": 0.28524363498289657,
+          "grad_mean_abs": 0.006299412498871486
+        },
+        {
+          "name": "gpt.transformer.h.0.mlp.c_proj.weight",
+          "shape": [
+            18,
+            72
+          ],
+          "parameters": 1296,
+          "grad_norm": 0.2635202607720549,
+          "grad_mean_abs": 0.005326177602932777
+        },
+        {
+          "name": "gpt.transformer.h.0.attn.c_proj.weight",
+          "shape": [
+            18,
+            18
+          ],
+          "parameters": 324,
+          "grad_norm": 0.2573434869548331,
+          "grad_mean_abs": 0.008084809338604962
+        },
+        {
+          "name": "gpt.transformer.h.0.mlp.c_fc.weight",
+          "shape": [
+            72,
+            18
+          ],
+          "parameters": 1296,
+          "grad_norm": 0.23991139728469812,
+          "grad_mean_abs": 0.004492285075011077
+        },
+        {
+          "name": "gpt.transformer.h.0.attn.c_attn.weight",
+          "shape": [
+            54,
+            18
+          ],
+          "parameters": 972,
+          "grad_norm": 0.18127938722923562,
+          "grad_mean_abs": 0.003332183684831784
+        },
+        {
+          "name": "gpt.transformer.h.1.attn.c_proj.bias",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.16420979926400261,
+          "grad_mean_abs": 0.033462084001964994
+        },
+        {
+          "name": "gpt.transformer.h.1.attn.c_attn.weight",
+          "shape": [
+            54,
+            18
+          ],
+          "parameters": 972,
+          "grad_norm": 0.1528795186815228,
+          "grad_mean_abs": 0.003283115816705021
+        },
+        {
+          "name": "gpt.transformer.h.1.mlp.c_proj.bias",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.09365366913908742,
+          "grad_mean_abs": 0.017710632748074003
+        },
+        {
+          "name": "gpt.transformer.h.1.mlp.c_fc.weight",
+          "shape": [
+            72,
+            18
+          ],
+          "parameters": 1296,
+          "grad_norm": 0.09140073237923911,
+          "grad_mean_abs": 0.0019059126023893004
+        },
+        {
+          "name": "gpt.transformer.h.1.mlp.c_proj.weight",
+          "shape": [
+            18,
+            72
+          ],
+          "parameters": 1296,
+          "grad_norm": 0.08812203143578147,
+          "grad_mean_abs": 0.001752282366340543
+        },
+        {
+          "name": "gpt.transformer.h.1.attn.c_attn.bias",
+          "shape": [
+            54
+          ],
+          "parameters": 54,
+          "grad_norm": 0.08328414249943794,
+          "grad_mean_abs": 0.006184642513593038
+        },
+        {
+          "name": "gpt.transformer.h.0.attn.c_attn.bias",
+          "shape": [
+            54
+          ],
+          "parameters": 54,
+          "grad_norm": 0.06969917878941521,
+          "grad_mean_abs": 0.00500804517004225
+        },
+        {
+          "name": "gpt.transformer.h.0.mlp.c_fc.bias",
+          "shape": [
+            72
+          ],
+          "parameters": 72,
+          "grad_norm": 0.05952918868864041,
+          "grad_mean_abs": 0.005276344302627776
+        },
+        {
+          "name": "gpt.transformer.h.1.attn.c_proj.weight",
+          "shape": [
+            18,
+            18
+          ],
+          "parameters": 324,
+          "grad_norm": 0.03925276849616093,
+          "grad_mean_abs": 0.00164040904722096
+        },
+        {
+          "name": "gpt.transformer.h.1.ln_1.bias",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.037978056191029175,
+          "grad_mean_abs": 0.007553886208269332
+        },
+        {
+          "name": "gpt.transformer.h.0.ln_2.weight",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.03061811100527483,
+          "grad_mean_abs": 0.004749594877163569
+        },
+        {
+          "name": "gpt.transformer.ln_f.weight",
+          "shape": [
+            18
+          ],
+          "parameters": 18,
+          "grad_norm": 0.022574384434750926,
+          "grad_mean_abs": 0.00463149282667372
+        }
+      ],
+      "batch_shape": [
+        32,
+        64
+      ]
+    },
+    "evaluation_seconds": 0.6,
+    "result_path": "/home/dell/Desktop/ultron/results/eval/primary_quick_B_names_nanogpt_seed42_eval.json"
+  },
+  "result_path": "/home/dell/Desktop/ultron/results/runs/primary_quick_B_names_nanogpt_seed42.json"
+}

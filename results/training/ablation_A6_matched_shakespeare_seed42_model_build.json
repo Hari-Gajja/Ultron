@@ -1,0 +1,117 @@
+{
+  "config": {
+    "vocab_size": 69,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 24,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 27,
+    "correction_hidden": 9,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": true,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "adaptive",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  },
+  "natural_parameters": 8469,
+  "target_parameters": 10000,
+  "tolerance": 0.005,
+  "parameter_matched": true,
+  "default_hidden": {
+    "primary_ffn_hidden": 24,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 12,
+    "correction_hidden": 8
+  },
+  "fixed_hidden": [
+    "primary_ffn_hidden"
+  ],
+  "tunable_hidden": [
+    "secondary_ffn_hidden",
+    "refinement_hidden",
+    "correction_hidden"
+  ],
+  "tuned": true,
+  "hidden": {
+    "primary_ffn_hidden": 24,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 27,
+    "correction_hidden": 9
+  },
+  "final_parameters": 9997,
+  "deviation_from_target": -0.0003,
+  "within_tolerance": true,
+  "selection": "within_tolerance",
+  "l1_hidden_change": 16,
+  "hidden_deltas": {
+    "secondary_ffn_hidden": 0,
+    "refinement_hidden": 15,
+    "correction_hidden": 1
+  },
+  "active_hidden_terms": {
+    "coefficients": {
+      "secondary_ffn_hidden": 49,
+      "refinement_hidden": 97,
+      "correction_hidden": 73
+    },
+    "constant_parameters": 5545
+  },
+  "verified_actual_parameters": 9997,
+  "run_id": "ablation_A6_matched_shakespeare_seed42",
+  "model_name": "ultron",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "profile": "quick",
+  "tokenizer_vocab_size": 69,
+  "ablation_overrides": {
+    "primary_ffn_hidden": 24
+  },
+  "actual_parameters": 9997,
+  "model_config_resolved": {
+    "vocab_size": 69,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 24,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 27,
+    "correction_hidden": 9,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": true,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "adaptive",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "pad_token_id": 0,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  }
+}

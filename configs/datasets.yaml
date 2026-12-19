@@ -1,0 +1,62 @@
+# Dataset acquisition and preprocessing configuration
+seed: 42
+datasets:
+  shakespeare:
+    kind: text
+    display_name: Tiny Shakespeare
+    url: https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt
+    raw_path: datasets/raw/tiny_shakespeare.txt
+    license: Public domain (works of William Shakespeare); source repository karpathy/char-rnn
+    split: {train: 0.90, validation: 0.05, test: 0.05}
+    normalization: preserve_case_and_punctuation_normalize_line_endings
+    min_characters: 500000
+  names:
+    kind: text
+    display_name: Names (makemore)
+    url: https://raw.githubusercontent.com/karpathy/makemore/master/names.txt
+    raw_path: datasets/raw/names.txt
+    license: Public repository karpathy/makemore (see source repository)
+    split: {train: 0.80, validation: 0.10, test: 0.10}
+    normalization: lowercase_strip_deduplicate
+    min_lines: 10000
+  tinystories:
+    kind: huggingface_stream
+    display_name: TinyStories
+    dataset_id: roneneldan/TinyStories
+    raw_dir: datasets/raw
+    license: See Hugging Face dataset card for roneneldan/TinyStories
+    target_counts: {train: 10000, validation: 1000, test: 1000}
+    normalization: NFKC_preserve_case_and_sentence_boundaries
+  arithmetic:
+    kind: synthetic
+    display_name: Synthetic Arithmetic
+    count: 50000
+    ood_count: 2000
+    split: {train: 0.80, validation: 0.10, test: 0.10}
+  sequences:
+    kind: synthetic
+    display_name: Sequence Memory
+    count: 20000
+    ood_count: 2000
+    split: {train: 0.80, validation: 0.10, test: 0.10}
+  logic:
+    kind: synthetic
+    display_name: Logical Reasoning
+    count: 10000
+    ood_count: 1000
+    split: {train: 0.80, validation: 0.10, test: 0.10}
+  patterns:
+    kind: synthetic
+    display_name: Pattern Recognition
+    count: 20000
+    ood_count: 1000
+    split: {train: 0.80, validation: 0.10, test: 0.10}
+tokenizer:
+  special_tokens: ["<PAD>", "<BOS>", "<EOS>", "<UNK>"]
+  target_vocab_size: 64
+  expand_if_needed: true
+  normalization_notes:
+    shakespeare: "Preserve case and punctuation; CRLF/CR normalized to LF."
+    names: "Lowercase, strip whitespace, remove empty/duplicates before splitting."
+    tinystories: "Unicode NFKC, strip; exact duplicate stories removed before splitting."
+    synthetic: "Generated canonical lowercase/ASCII forms; no characters dropped."

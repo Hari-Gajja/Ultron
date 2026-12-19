@@ -1,0 +1,18 @@
+{
+  "dataset": "tinystories",
+  "normalization": "Unicode NFKC, strip surrounding whitespace, drop empty/exact duplicate stories; sentence boundaries preserved",
+  "split_strategy": "official streaming splits; train=first 10k unique, validation=next 1k unique, test=next 1k unique from official validation split; cross-split overlap removed",
+  "counts": {
+    "train": 10000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "train_val_test_hash_overlap_removed": 0,
+  "unique_characters": 92,
+  "seed": 42,
+  "files": {
+    "train": "/home/dell/Desktop/ultron/datasets/splits/tinystories_train.jsonl",
+    "validation": "/home/dell/Desktop/ultron/datasets/splits/tinystories_validation.jsonl",
+    "test": "/home/dell/Desktop/ultron/datasets/splits/tinystories_test.jsonl"
+  }
+}

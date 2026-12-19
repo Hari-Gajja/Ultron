@@ -1,0 +1,833 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_A_shakespeare_ultron_seed42",
+  "checkpoint": "checkpoints/primary_quick_A_shakespeare_ultron_seed42_best.pt",
+  "model_name": "ultron",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 69,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 58,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 11,
+    "correction_hidden": 8,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": true,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "adaptive",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "pad_token_id": 0,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  },
+  "trainable_parameters": 10038,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 2.719542427062988,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "validation",
+        "loss": 2.7066182613372805,
+        "perplexity": 14.978536274574553,
+        "bits_per_token": 3.904824743210803,
+        "next_token_accuracy": 0.2458203125,
+        "tokens_evaluated": 51200,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.0673,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "test",
+        "loss": 2.720586590766907,
+        "perplexity": 15.189229494021081,
+        "bits_per_token": 3.9249767828084283,
+        "next_token_accuracy": 0.246240234375,
+        "tokens_evaluated": 102400,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.1323,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    }
+  },
+  "generalization": {
+    "status": "not_applicable",
+    "reason": "natural-language dataset has no separate OOD split"
+  },
+  "gate_analysis": {
+    "status": "ok",
+    "gate_parameters_present": true,
+    "valid_tokens": 2048,
+    "shape": [
+      32,
+      64
+    ],
+    "mean": 0.974137664801674,
+    "std": 0.03785091067140603,
+    "min": 0.5884614586830139,
+    "max": 0.9989504814147949,
+    "quantiles": {
+      "0": 0.5884614586830139,
+      "1": 0.8192713117599487,
+      "5": 0.9057406783103943,
+      "25": 0.9732353687286377,
+      "50": 0.9864125847816467,
+      "75": 0.9927501678466797,
+      "95": 0.9962854832410812,
+      "99": 0.9974701672792434,
+      "100": 0.9989504814147949
+    },
+    "saturation_lt_0.05": 0.0,
+    "saturation_gt_0.95": 0.87646484375,
+    "saturation_total": 0.87646484375,
+    "below_0.1": 0.0,
+    "above_0.9": 0.9541015625,
+    "histogram": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        4,
+        8,
+        23,
+        54,
+        159,
+        1795
+      ],
+      "edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "per_position_mean": [
+      0.9641234874725342,
+      0.9775773882865906,
+      0.9807003736495972,
+      0.9860965609550476,
+      0.9928569793701172,
+      0.9905067682266235,
+      0.9725323915481567,
+      0.9621208906173706,
+      0.9779097437858582,
+      0.9889740943908691,
+      0.9934477806091309,
+      0.9937662482261658,
+      0.9885115623474121,
+      0.9840973615646362,
+      0.9761273264884949,
+      0.9783124923706055,
+      0.9858676195144653,
+      0.9893463850021362,
+      0.973038911819458,
+      0.9465464353561401,
+      0.9491103887557983,
+      0.9742437601089478,
+      0.9891124367713928,
+      0.9892112016677856,
+      0.9816769361495972,
+      0.964469313621521,
+      0.9390320777893066,
+      0.960046648979187,
+      0.9812099933624268,
+      0.9868946075439453,
+      0.9808617234230042,
+      0.9656189680099487,
+      0.9564774036407471,
+      0.9726283550262451,
+      0.984632134437561,
+      0.9916961789131165,
+      0.9875653982162476,
+      0.9821611046791077,
+      0.964618444442749,
+      0.9740169048309326,
+      0.9863423109054565,
+      0.9915170669555664,
+      0.9812046885490417,
+      0.9764304757118225,
+      0.9522891640663147,
+      0.964455783367157,
+      0.9764103889465332,
+      0.9898178577423096,
+      0.9928231239318848,
+      0.9877223968505859,
+      0.9664000272750854,
+      0.9670449495315552,
+      0.973252534866333,
+      0.9812382459640503,
+      0.9830338954925537,
+      0.9874811768531799,
+      0.9262243509292603,
+      0.922040581703186,
+      0.9455116987228394,
+      0.9728990197181702,
+      0.9764688014984131,
+      0.978668212890625,
+      0.9591292142868042,
+      0.9286597967147827
+    ],
+    "per_position_valid_count": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "per_sequence_mean_distribution": {
+      "mean": 0.9741376712918282,
+      "std": 0.00685873129343936,
+      "min": 0.9612575173377991,
+      "max": 0.9844448566436768
+    },
+    "per_token": [
+      {
+        "token_id": 5,
+        "token": " ",
+        "count": 297,
+        "gate_mean": 0.983605146408081,
+        "gate_std": 0.009450260549783707
+      },
+      {
+        "token_id": 47,
+        "token": "e",
+        "count": 168,
+        "gate_mean": 0.9817652106285095,
+        "gate_std": 0.01560103427618742
+      },
+      {
+        "token_id": 57,
+        "token": "o",
+        "count": 126,
+        "gate_mean": 0.9852073192596436,
+        "gate_std": 0.013014351017773151
+      },
+      {
+        "token_id": 62,
+        "token": "t",
+        "count": 120,
+        "gate_mean": 0.9905692934989929,
+        "gate_std": 0.005934990476816893
+      },
+      {
+        "token_id": 43,
+        "token": "a",
+        "count": 103,
+        "gate_mean": 0.9896396398544312,
+        "gate_std": 0.008377447724342346
+      },
+      {
+        "token_id": 50,
+        "token": "h",
+        "count": 93,
+        "gate_mean": 0.981115996837616,
+        "gate_std": 0.01682348921895027
+      },
+      {
+        "token_id": 56,
+        "token": "n",
+        "count": 92,
+        "gate_mean": 0.9800500273704529,
+        "gate_std": 0.014219147153198719
+      },
+      {
+        "token_id": 61,
+        "token": "s",
+        "count": 82,
+        "gate_mean": 0.9776220321655273,
+        "gate_std": 0.019054464995861053
+      },
+      {
+        "token_id": 4,
+        "token": "\n",
+        "count": 80,
+        "gate_mean": 0.8877760767936707,
+        "gate_std": 0.06652648746967316
+      },
+      {
+        "token_id": 60,
+        "token": "r",
+        "count": 76,
+        "gate_mean": 0.9886801838874817,
+        "gate_std": 0.007293513510376215
+      },
+      {
+        "token_id": 51,
+        "token": "i",
+        "count": 62,
+        "gate_mean": 0.9855079054832458,
+        "gate_std": 0.012854328379034996
+      },
+      {
+        "token_id": 63,
+        "token": "u",
+        "count": 62,
+        "gate_mean": 0.992683470249176,
+        "gate_std": 0.0051872385665774345
+      },
+      {
+        "token_id": 54,
+        "token": "l",
+        "count": 58,
+        "gate_mean": 0.9874347448348999,
+        "gate_std": 0.010322513058781624
+      },
+      {
+        "token_id": 10,
+        "token": ",",
+        "count": 50,
+        "gate_mean": 0.9785210490226746,
+        "gate_std": 0.01401390228420496
+      },
+      {
+        "token_id": 46,
+        "token": "d",
+        "count": 50,
+        "gate_mean": 0.98321932554245,
+        "gate_std": 0.016100026667118073
+      },
+      {
+        "token_id": 67,
+        "token": "y",
+        "count": 47,
+        "gate_mean": 0.9873592257499695,
+        "gate_std": 0.009730196557939053
+      },
+      {
+        "token_id": 55,
+        "token": "m",
+        "count": 46,
+        "gate_mean": 0.9891141653060913,
+        "gate_std": 0.008930468931794167
+      },
+      {
+        "token_id": 45,
+        "token": "c",
+        "count": 34,
+        "gate_mean": 0.9738742709159851,
+        "gate_std": 0.018852075561881065
+      },
+      {
+        "token_id": 25,
+        "token": "I",
+        "count": 30,
+        "gate_mean": 0.942762017250061,
+        "gate_std": 0.03952779993414879
+      },
+      {
+        "token_id": 65,
+        "token": "w",
+        "count": 29,
+        "gate_mean": 0.9763070344924927,
+        "gate_std": 0.023974062874913216
+      }
+    ],
+    "forward_diagnostics": {
+      "primary_norm": 3.969484567642212,
+      "secondary_norm": 3.121321201324463,
+      "refinement_norm": 3.1070971488952637,
+      "correction_norm": 2.6739728450775146,
+      "hidden_norm": 3.3322348594665527,
+      "gate_mean": 0.9741376638412476,
+      "gate_var": 0.0014326914679259062,
+      "gate_saturation_pct": 87.646484375,
+      "primary_secondary_cosine": 0.11019180715084076,
+      "representation_variance": 0.2825038433074951,
+      "secondary_path_active": true,
+      "attention_entropy": 3.004892110824585
+    }
+  },
+  "gradient_analysis": {
+    "loss": 2.728600025177002,
+    "supervised_tokens": 2048,
+    "total_grad_norm_l2": 0.45179642666922026,
+    "trainable_parameters": 10038,
+    "parameter_tensors": 33,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings (tied output projection)": {
+        "parameters": 1656,
+        "grad_norm": 0.17628311992479187,
+        "grad_mean_abs": 0.00276826746797792,
+        "grad_max_abs": 0.024651382118463516,
+        "relative_grad_share": 0.39018263429926675,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 144,
+        "grad_norm": 0.08597242630448954,
+        "grad_mean_abs": 0.005400009401556518,
+        "grad_max_abs": 0.023653026670217514,
+        "relative_grad_share": 0.19029018653003574,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention projections (Q, K, V, O)": {
+        "parameters": 2400,
+        "grad_norm": 0.3226196030193083,
+        "grad_mean_abs": 0.0036036888405207414,
+        "grad_max_abs": 0.06684492528438568,
+        "relative_grad_share": 0.7140817943111182,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Primary FFN": {
+        "parameters": 2866,
+        "grad_norm": 0.15598633879853357,
+        "grad_mean_abs": 0.002007633008307206,
+        "grad_max_abs": 0.019607292488217354,
+        "relative_grad_share": 0.3452580179717489,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Independent feature network (Q)": {
+        "parameters": 1200,
+        "grad_norm": 0.12417746767109761,
+        "grad_mean_abs": 0.0024278797519703705,
+        "grad_max_abs": 0.022777581587433815,
+        "relative_grad_share": 0.2748526998909031,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Refinement network (R)": {
+        "parameters": 1091,
+        "grad_norm": 0.11818105020360457,
+        "grad_mean_abs": 0.0022405127932400358,
+        "grad_max_abs": 0.016607770696282387,
+        "relative_grad_share": 0.261580311900364,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Correction network (C)": {
+        "parameters": 608,
+        "grad_norm": 0.08843811260659808,
+        "grad_mean_abs": 0.0020439043613518343,
+        "grad_max_abs": 0.018717244267463684,
+        "relative_grad_share": 0.19574770269563785,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Adaptive gate (G)": {
+        "parameters": 73,
+        "grad_norm": 0.005455702156368789,
+        "grad_mean_abs": 0.0005237707415314978,
+        "grad_max_abs": 0.0015696745831519365,
+        "relative_grad_share": 0.012075576154043257,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "blocks.0.attention.o_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.25465075572995455,
+        "grad_mean_abs": 0.006498799141910341
+      },
+      {
+        "name": "embed.embedding.weight",
+        "shape": [
+          69,
+          24
+        ],
+        "parameters": 1656,
+        "grad_norm": 0.17628311992479187,
+        "grad_mean_abs": 0.00276826746797792
+      },
+      {
+        "name": "blocks.0.attention.v_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.16640851149119268,
+        "grad_mean_abs": 0.005492967863877614
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc2.weight",
+        "shape": [
+          24,
+          58
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.12120236632333539,
+        "grad_mean_abs": 0.0022035482628592127
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc2.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.10097521388114356,
+        "grad_mean_abs": 0.0028192558222346837
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc1.weight",
+        "shape": [
+          58,
+          24
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.09357150291048101,
+        "grad_mean_abs": 0.0017854504544159461
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+        "shape": [
+          24,
+          11
+        ],
+        "parameters": 264,
+        "grad_norm": 0.0868886256767375,
+        "grad_mean_abs": 0.003659789309357152
+      },
+      {
+        "name": "blocks.0.attention.o_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.07982857420435234,
+        "grad_mean_abs": 0.01132419208685557
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+        "shape": [
+          11,
+          72
+        ],
+        "parameters": 792,
+        "grad_norm": 0.07680975840376744,
+        "grad_mean_abs": 0.0017308535599949383
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc2.weight",
+        "shape": [
+          24,
+          8
+        ],
+        "parameters": 192,
+        "grad_norm": 0.07193050133435434,
+        "grad_mean_abs": 0.003190445713698864
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc1.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.06733803712683027,
+        "grad_mean_abs": 0.0020094987832837636
+      },
+      {
+        "name": "blocks.0.attention.v_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.050389414964977564,
+        "grad_mean_abs": 0.0087265744805336
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc1.weight",
+        "shape": [
+          8,
+          48
+        ],
+        "parameters": 384,
+        "grad_norm": 0.04666674815687731,
+        "grad_mean_abs": 0.0014139705648024876
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.04513743243608565,
+        "grad_mean_abs": 0.007599680994947751
+      },
+      {
+        "name": "blocks.0.attention.q_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.038954469188789795,
+        "grad_mean_abs": 0.0012286809376544422
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.0389207084487453,
+        "grad_mean_abs": 0.005886769543091456
+      },
+      {
+        "name": "blocks.0.cdfn.norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.036300562970297316,
+        "grad_mean_abs": 0.005133856708804767
+      },
+      {
+        "name": "blocks.0.attention.k_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.03228034242626383,
+        "grad_mean_abs": 0.0009003795890344514
+      },
+      {
+        "name": "final_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.030619220268837965,
+        "grad_mean_abs": 0.005018900769452254
+      },
+      {
+        "name": "blocks.0.cdfn.norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.02964015945962325,
+        "grad_mean_abs": 0.004587453479568164
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "generated_examples": {
+    "dataset": "shakespeare",
+    "examples": [
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "full_text": "ROMEO:\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "stop_reason": "max_new_tokens",
+        "seed": 1000,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "full_text": "ROMEO:\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "stop_reason": "max_new_tokens",
+        "seed": 1001,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "full_text": "ROMEO:\n\n\nAEhand the than than the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the ",
+        "stop_reason": "max_new_tokens",
+        "seed": 1002,
+        "temperature": 0.0,
+        "top_k": null,
+        "top_p": null,
+        "greedy": true
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\nDord\nTTir be taaroufes t t:\nR:\nLEhloup ag amd ce t l g y,\n\n\nSer t omecet s, ilanvend meigoul t land he be ase f s theurren sle te aas inon, mas bene terulalam,",
+        "full_text": "ROMEO:\nDord\nTTir be taaroufes t t:\nR:\nLEhloup ag amd ce t l g y,\n\n\nSer t omecet s, ilanvend meigoul t land he be ase f s theurren sle te aas inon, mas bene terulalam,",
+        "stop_reason": "max_new_tokens",
+        "seed": 1100,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\n\nMEEYCLEEGban s bbr fome lr hn IS\n\nTCUhithid bathaloy isan hest issad g t aisd f wela lise aen b g.\nT eiltusemdt tistsind beraf hinse a miread he f il ano w a",
+        "full_text": "ROMEO:\n\n\nMEEYCLEEGban s bbr fome lr hn IS\n\nTCUhithid bathaloy isan hest issad g t aisd f wela lise aen b g.\nT eiltusemdt tistsind beraf hinse a miread he f il ano w a",
+        "stop_reason": "max_new_tokens",
+        "seed": 1101,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\nNO:\nS:\nALLAb t mler NO:\n\nSefor we cig t cey and honomif hoowe misat t touthesd an.\n\nFe l meround ginent thang t aseansen t talclr leie hetonnd bin iremsdinder",
+        "full_text": "ROMEO:\nNO:\nS:\nALLAb t mler NO:\n\nSefor we cig t cey and honomif hoowe misat t touthesd an.\n\nFe l meround ginent thang t aseansen t talclr leie hetonnd bin iremsdinder",
+        "stop_reason": "max_new_tokens",
+        "seed": 1102,
+        "temperature": 0.8,
+        "top_k": 40,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "MTanmalnol m',\nMIilel mt s s etinece ly he, t siry rrlerowd, tos ouris wapsorogheng s:R:\n\nWR d\n\nFartig ols\nQevawims casod hasis\nhe hel saan n.'ay milthstave ima",
+        "full_text": "ROMEO:MTanmalnol m',\nMIilel mt s s etinece ly he, t siry rrlerowd, tos ouris wapsorogheng s:R:\n\nWR d\n\nFartig ols\nQevawims casod hasis\nhe hel saan n.'ay milthstave ima",
+        "stop_reason": "max_new_tokens",
+        "seed": 1200,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\nLNRUAFNal monsor. f.\nGy arlofe wthed ather Poy thinchain.\nSIouco'eowa gsd mke fe thaty he t sevss'u, g feainr.WSNee hon rtl s no, ton.\nFI thim are yonte aavit",
+        "full_text": "ROMEO:\n\nLNRUAFNal monsor. f.\nGy arlofe wthed ather Poy thinchain.\nSIouco'eowa gsd mke fe thaty he t sevss'u, g feainr.WSNee hon rtl s no, ton.\nFI thim are yonte aavit",
+        "stop_reason": "max_new_tokens",
+        "seed": 1201,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      },
+      {
+        "prompt": "ROMEO:",
+        "generated_text": "\n\nFivesoulor,\n\nIH::\nUSLSOCYB d mathIan'athe s on.\nC:O hain m than,\n\nIn.\n\n\n:F pt thin,.\nJilird cherlod, the, m, LO b:MI-en fidelabe mly on ad,:\nAR:\nLUz\nVsndd l ",
+        "full_text": "ROMEO:\n\nFivesoulor,\n\nIH::\nUSLSOCYB d mathIan'athe s on.\nC:O hain m than,\n\nIn.\n\n\n:F pt thin,.\nJilird cherlod, the, m, LO b:MI-en fidelabe mly on ad,:\nAR:\nLUz\nVsndd l ",
+        "stop_reason": "max_new_tokens",
+        "seed": 1202,
+        "temperature": 1.0,
+        "top_k": null,
+        "top_p": 0.95,
+        "greedy": false
+      }
+    ]
+  },
+  "evaluation_seconds": 1.495
+}

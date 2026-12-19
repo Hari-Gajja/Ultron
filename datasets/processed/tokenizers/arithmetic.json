@@ -1,0 +1,167 @@
+{
+  "chars": [
+    "*",
+    "+",
+    "-",
+    "/",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "="
+  ],
+  "special_tokens": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>"
+  ],
+  "id_to_token": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>",
+    "*",
+    "+",
+    "-",
+    "/",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "="
+  ],
+  "token_to_id": {
+    "<PAD>": 0,
+    "<BOS>": 1,
+    "<EOS>": 2,
+    "<UNK>": 3,
+    "*": 4,
+    "+": 5,
+    "-": 6,
+    "/": 7,
+    "0": 8,
+    "1": 9,
+    "2": 10,
+    "3": 11,
+    "4": 12,
+    "5": 13,
+    "6": 14,
+    "7": 15,
+    "8": 16,
+    "9": 17,
+    "=": 18
+  },
+  "metadata": {
+    "dataset": "arithmetic",
+    "built_from": "training split only",
+    "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+    "special_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<EOS>",
+      "<UNK>"
+    ],
+    "max_vocab_size_requested": 64,
+    "native_unique_chars": 15,
+    "retained_chars": 15,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "total_training_characters": 391979,
+    "top_character_frequencies": [
+      {
+        "char": "=",
+        "count": 40000
+      },
+      {
+        "char": "1",
+        "count": 36551
+      },
+      {
+        "char": "2",
+        "count": 34597
+      },
+      {
+        "char": "4",
+        "count": 32665
+      },
+      {
+        "char": "3",
+        "count": 32261
+      },
+      {
+        "char": "6",
+        "count": 31812
+      },
+      {
+        "char": "5",
+        "count": 31699
+      },
+      {
+        "char": "8",
+        "count": 31118
+      },
+      {
+        "char": "7",
+        "count": 30042
+      },
+      {
+        "char": "9",
+        "count": 29117
+      },
+      {
+        "char": "0",
+        "count": 22117
+      },
+      {
+        "char": "*",
+        "count": 12287
+      },
+      {
+        "char": "+",
+        "count": 12284
+      },
+      {
+        "char": "-",
+        "count": 12235
+      },
+      {
+        "char": "/",
+        "count": 3194
+      }
+    ],
+    "unmapped_characters": [],
+    "training_unknown_rate": 0.0,
+    "split_unknown_rates": {
+      "train": {
+        "characters": 391979,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 49046,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 48923,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "vocab_size": 19,
+    "expanded_beyond_target": false
+  }
+}

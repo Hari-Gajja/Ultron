@@ -1,0 +1,177 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_A_shakespeare_rnn_seed42",
+  "checkpoint": "checkpoints/primary_quick_A_shakespeare_rnn_seed42_best.pt",
+  "model_name": "rnn",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "model_config": {
+    "cell": "rnn",
+    "vocab_size": 69,
+    "embedding_dim": 16,
+    "hidden_dim": 60,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "output_bias": true,
+    "context_length": 64,
+    "target_parameters": 10000
+  },
+  "trainable_parameters": 9993,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 2.9688875102996826,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "validation",
+        "loss": 2.9607984828948974,
+        "perplexity": 19.313387009445005,
+        "bits_per_token": 4.271529288344035,
+        "next_token_accuracy": 0.1948828125,
+        "tokens_evaluated": 51200,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.0399,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "test",
+        "loss": 2.9669996881484986,
+        "perplexity": 19.433525402858294,
+        "bits_per_token": 4.28047573641094,
+        "next_token_accuracy": 0.191845703125,
+        "tokens_evaluated": 102400,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.0833,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    }
+  },
+  "generalization": {
+    "status": "not_applicable",
+    "reason": "natural-language dataset has no separate OOD split"
+  },
+  "gate_analysis": {
+    "status": "not_applicable",
+    "reason": "gate analysis applies to ULTRON-CDFN models"
+  },
+  "gradient_analysis": {
+    "loss": 2.9808855056762695,
+    "supervised_tokens": 2048,
+    "total_grad_norm_l2": 0.17911070993975944,
+    "trainable_parameters": 9993,
+    "parameter_tensors": 7,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings": {
+        "parameters": 1104,
+        "grad_norm": 0.05486920729437459,
+        "grad_mean_abs": 0.0008983816141667573,
+        "grad_max_abs": 0.009304426610469818,
+        "relative_grad_share": 0.3063424142131357,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Recurrent cell": {
+        "parameters": 4680,
+        "grad_norm": 0.08693507469935118,
+        "grad_mean_abs": 0.0008260382848799739,
+        "grad_max_abs": 0.00785679742693901,
+        "relative_grad_share": 0.4853706108841295,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Output projection": {
+        "parameters": 4209,
+        "grad_norm": 0.14667075132087457,
+        "grad_mean_abs": 0.001468921800242039,
+        "grad_max_abs": 0.014604330062866211,
+        "relative_grad_share": 0.8188832000621545,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "head.weight",
+        "shape": [
+          69,
+          60
+        ],
+        "parameters": 4140,
+        "grad_norm": 0.1450083757213545,
+        "grad_mean_abs": 0.0014611516021875944
+      },
+      {
+        "name": "rnn.weight_hh_l0",
+        "shape": [
+          60,
+          60
+        ],
+        "parameters": 3600,
+        "grad_norm": 0.08243901088174554,
+        "grad_mean_abs": 0.0009477522638108995
+      },
+      {
+        "name": "embed.weight",
+        "shape": [
+          69,
+          16
+        ],
+        "parameters": 1104,
+        "grad_norm": 0.05486920729437459,
+        "grad_mean_abs": 0.0008983816141667573
+      },
+      {
+        "name": "head.bias",
+        "shape": [
+          69
+        ],
+        "parameters": 69,
+        "grad_norm": 0.02201999690472997,
+        "grad_mean_abs": 0.0019351336835087209
+      },
+      {
+        "name": "rnn.bias_hh_l0",
+        "shape": [
+          60
+        ],
+        "parameters": 60,
+        "grad_norm": 0.01705134346615146,
+        "grad_mean_abs": 0.0016317496697107951
+      },
+      {
+        "name": "rnn.bias_ih_l0",
+        "shape": [
+          60
+        ],
+        "parameters": 60,
+        "grad_norm": 0.01705134346615146,
+        "grad_mean_abs": 0.0016317495455344519
+      },
+      {
+        "name": "rnn.weight_ih_l0",
+        "shape": [
+          60,
+          16
+        ],
+        "parameters": 960,
+        "grad_norm": 0.01341715580217637,
+        "grad_mean_abs": 0.0002688969485461712
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "evaluation_seconds": 0.345
+}

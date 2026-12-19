@@ -1,0 +1,170 @@
+{
+  "names": {
+    "vocab_size": 30,
+    "native_unique_chars": 26,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/names.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 145370,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 18273,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 18191,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "shakespeare": {
+    "vocab_size": 69,
+    "native_unique_chars": 65,
+    "expanded_beyond_budget": true,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/shakespeare.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 1003854,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 55769,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 55771,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "tinystories": {
+    "vocab_size": 94,
+    "native_unique_chars": 90,
+    "expanded_beyond_budget": true,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/tinystories.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 8675930,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 791515,
+        "unknown_characters": 3,
+        "unknown_rate": 3.79019980669981e-06
+      },
+      "test": {
+        "characters": 800561,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "arithmetic": {
+    "vocab_size": 19,
+    "native_unique_chars": 15,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/arithmetic.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 391979,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 49046,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 48923,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "sequences": {
+    "vocab_size": 42,
+    "native_unique_chars": 38,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/sequences.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 359919,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 45414,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 45003,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "logic": {
+    "vocab_size": 17,
+    "native_unique_chars": 13,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/logic.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 224251,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 28070,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 27985,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "patterns": {
+    "vocab_size": 42,
+    "native_unique_chars": 38,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/patterns.json",
+    "unknown_rates": {
+      "train": {
+        "characters": 305265,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 38254,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 38004,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  }
+}

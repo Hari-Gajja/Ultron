@@ -1,0 +1,25 @@
+{
+  "schema": "ultron-checkpoint-v1",
+  "saved_at": "2026-12-19T16:43:22+0530",
+  "step": 500,
+  "model_name": "gru",
+  "model_config": {
+    "cell": "gru",
+    "vocab_size": 69,
+    "embedding_dim": 56,
+    "hidden_dim": 20,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "output_bias": true,
+    "context_length": 64,
+    "target_parameters": 10000
+  },
+  "num_trainable_parameters": 9993,
+  "best_val_loss": 3.0481727218627928,
+  "extra": {
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "run_id": "primary_quick_B_shakespeare_gru_seed42"
+  }
+}

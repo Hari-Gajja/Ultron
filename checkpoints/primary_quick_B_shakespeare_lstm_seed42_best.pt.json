@@ -1,0 +1,26 @@
+{
+  "schema": "ultron-checkpoint-v1",
+  "saved_at": "2026-12-19T16:43:12+0530",
+  "step": 503,
+  "model_name": "lstm",
+  "model_config": {
+    "cell": "lstm",
+    "vocab_size": 69,
+    "embedding_dim": 40,
+    "hidden_dim": 22,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "output_bias": true,
+    "context_length": 64,
+    "target_parameters": 10000
+  },
+  "num_trainable_parameters": 9979,
+  "best_val_loss": 3.1276293563842774,
+  "extra": {
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+    "best_val_loss": 3.1276293563842774
+  }
+}

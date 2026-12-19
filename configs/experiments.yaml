@@ -1,0 +1,41 @@
+# Experiment, benchmark and ablation plan
+seeds: [42, 123, 456, 789, 2026]
+primary_dataset: shakespeare
+primary_comparison: [ultron, nanogpt]
+secondary_models: [lstm, gru, rnn]
+natural_language_datasets: [names, shakespeare, tinystories]
+synthetic_datasets: [arithmetic, sequences, logic, patterns]
+all_datasets: [names, shakespeare, tinystories, arithmetic, sequences, logic, patterns]
+
+benchmark:
+  quick:
+    dataset: shakespeare
+    seeds: [42]
+    max_steps: 500
+    include_secondary: false
+    include_synthetic: true
+    include_nanogpt_on_all: false
+  research:
+    dataset: shakespeare
+    seeds: [42, 123, 456, 789, 2026]
+    max_steps: 500
+    protocol_a: {name: parameter_token_matched, steps: 500}
+    protocol_b: {name: parameter_compute_matched}
+    include_secondary: true
+    include_synthetic: false
+    include_nanogpt_on_all: false
+  standard_research_override:
+    description: "Run with --base-profile standard to use the 5,000-step budget for the five seeds."
+
+ablations:
+  dataset: shakespeare
+  natural: true
+  parameter_matched: true
+  variants:
+    A0: {label: Complete ULTRON-CDFN, flags: {}}
+    A1: {label: Disable independent pathway, flags: {use_secondary: false}}
+    A2: {label: Disable refinement pathway, flags: {use_refinement: false}}
+    A3: {label: Disable correction pathway, flags: {use_correction: false}}
+    A4: {label: Fixed gate (0.5) replacing adaptive gate, flags: {gate_mode: fixed, gate_fixed: 0.5}}
+    A5: {label: Disable secondary subsystem, flags: {use_secondary: false, use_refinement: false, use_correction: false, gate_mode: "off"}}
+    A6: {label: Fixed-width primary FFN (24) with adaptive gate, flags: {primary_ffn_hidden: 24}}

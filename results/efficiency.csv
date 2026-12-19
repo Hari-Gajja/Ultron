@@ -1,0 +1,6 @@
+model_name,dataset,vocab_size,trainable_parameters,state_dict_parameter_bytes,training_ms_per_step,training_tokens_per_second,inference_ms_per_token_len8,inference_ms_per_token_len16,inference_ms_per_token_len32,inference_ms_per_token_len64,process_rss_after_build_mb
+ultron,shakespeare,69,10038,40152,9.1489,223852.84,0.4473,0.6487,0.4729,0.5281,801.24
+nanogpt,shakespeare,69,9958,39832,13.0467,156975.06,0.6987,0.6101,0.7376,0.6763,803.16
+lstm,shakespeare,69,9979,39916,6.4414,317942.78,0.6645,0.4473,0.4282,0.3083,803.18
+gru,shakespeare,69,9993,39972,10.2936,198958.5,0.2666,0.3446,0.5691,0.987,811.59
+rnn,shakespeare,69,9993,39972,5.3739,381098.76,0.1593,0.1573,0.2352,0.3814,810.64

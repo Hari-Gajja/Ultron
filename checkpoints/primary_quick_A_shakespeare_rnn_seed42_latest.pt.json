@@ -1,0 +1,28 @@
+{
+  "schema": "ultron-checkpoint-v1",
+  "saved_at": "2026-12-19T16:43:00+0530",
+  "step": 500,
+  "model_name": "rnn",
+  "model_config": {
+    "cell": "rnn",
+    "vocab_size": 69,
+    "embedding_dim": 16,
+    "hidden_dim": 60,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "output_bias": true,
+    "context_length": 64,
+    "target_parameters": 10000
+  },
+  "num_trainable_parameters": 9993,
+  "best_val_loss": 2.9688875102996826,
+  "extra": {
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "run_id": "primary_quick_A_shakespeare_rnn_seed42",
+    "status": "completed",
+    "final_train_loss": 2.964907350540161,
+    "best_val_loss": 2.9688875102996826
+  }
+}

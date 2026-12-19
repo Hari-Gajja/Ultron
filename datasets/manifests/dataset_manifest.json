@@ -1,0 +1,462 @@
+{
+  "generated_at": "2026-12-19T16:21:47+0530",
+  "schema": "ultron-dataset-manifest-v1",
+  "project": "ULTRON-CDFN Nano v0.1",
+  "entries": {
+    "shakespeare": {
+      "name": "shakespeare",
+      "display_name": "Tiny Shakespeare",
+      "kind": "public_text",
+      "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+      "local_path": "/home/dell/Desktop/ultron/datasets/raw/tiny_shakespeare.txt",
+      "license": "Public domain Shakespeare text; source repository karpathy/char-rnn",
+      "revision": "370cbcd448eb7daf32f21a6be560b70e0b33c4e3",
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "purpose": "Character-level language modeling, next-character prediction, perplexity and architecture validation.",
+      "status": "downloaded",
+      "bytes": 1115394,
+      "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "validation": "valid",
+      "natural_split_metadata": {
+        "dataset": "shakespeare",
+        "normalization": "CRLF/CR normalized to LF; original case, spaces, newlines and punctuation preserved",
+        "split_strategy": "deterministic contiguous character slices (no window crosses split boundaries)",
+        "ratios": {
+          "train": 0.9,
+          "validation": 0.05,
+          "test": 0.05
+        },
+        "characters": {
+          "train": 1003854,
+          "validation": 55769,
+          "test": 55771
+        },
+        "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+        "seed": 42,
+        "files": {
+          "train": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_train.txt",
+          "validation": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_validation.txt",
+          "test": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_test.txt"
+        },
+        "boundaries": {
+          "train_end": 1003854,
+          "validation_end": 1059623,
+          "test_end": 1115394
+        },
+        "reused": false
+      },
+      "tokenizer": {
+        "vocab_size": 69,
+        "native_unique_chars": 65,
+        "expanded_beyond_budget": true,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/shakespeare.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 1003854,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 55769,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 55771,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "names": {
+      "name": "names",
+      "display_name": "Names",
+      "kind": "public_text",
+      "source_url": "https://raw.githubusercontent.com/karpathy/makemore/master/names.txt",
+      "local_path": "/home/dell/Desktop/ultron/datasets/raw/names.txt",
+      "license": "Public repository karpathy/makemore (see repository for license)",
+      "revision": "8f79bd0126eaef5eb82d346c9f85ae20ea1c476a",
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "purpose": "Basic character pattern learning, early validation, fast CPU experiments.",
+      "status": "downloaded",
+      "bytes": 228145,
+      "sha256": "0a30b5557f192f32ab962680889aac5f6fda0f4cecf40a6d0b5694f58ea8cc4d",
+      "validation": "valid",
+      "natural_split_metadata": {
+        "dataset": "names",
+        "normalization": "lowercase, strip whitespace, drop empty and exact duplicates before splitting",
+        "split_strategy": "deterministic seeded shuffle of unique names, then 80/10/10 split",
+        "counts": {
+          "train": 23595,
+          "validation": 2949,
+          "test": 2950
+        },
+        "raw_lines": 32033,
+        "duplicates_removed": 2539,
+        "empty_removed": 0,
+        "source_sha256": "0a30b5557f192f32ab962680889aac5f6fda0f4cecf40a6d0b5694f58ea8cc4d",
+        "seed": 42,
+        "files": {
+          "train": "/home/dell/Desktop/ultron/datasets/splits/names_train.jsonl",
+          "validation": "/home/dell/Desktop/ultron/datasets/splits/names_validation.jsonl",
+          "test": "/home/dell/Desktop/ultron/datasets/splits/names_test.jsonl"
+        },
+        "reused": false
+      },
+      "tokenizer": {
+        "vocab_size": 30,
+        "native_unique_chars": 26,
+        "expanded_beyond_budget": false,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/names.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 145370,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 18273,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 18191,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "tinystories": {
+      "name": "tinystories",
+      "display_name": "TinyStories",
+      "kind": "huggingface_stream",
+      "dataset_id": "roneneldan/TinyStories",
+      "source_url": "https://huggingface.co/datasets/roneneldan/TinyStories",
+      "split_targets": {
+        "train": 10000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "retrieved_at": "2026-12-19T16:08:51+0530",
+      "license": "cdla-sharing-1.0",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "status": "reused",
+      "paths": {
+        "train": "datasets/raw/tinystories_train.jsonl",
+        "validation": "datasets/raw/tinystories_validation.jsonl",
+        "test": "datasets/raw/tinystories_test.jsonl"
+      },
+      "counts": {
+        "train": 10000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "bytes": {
+        "train": 8951669,
+        "validation": 815167,
+        "test": 823806
+      },
+      "sha256": {
+        "train": "f9dda20064caf9079de5a214df8532eafc17d239df85f71de8fe4bf227bc84ce",
+        "validation": "2af901769ab543c0c11f0ba45ecc0e0cc8c403dcedec3e3c7e360fc7229e9c81",
+        "test": "238c646aed23c6fa5d4469436c279d23f4128f45faa976fcb959b937e5d982fc"
+      },
+      "natural_split_metadata": {
+        "dataset": "tinystories",
+        "normalization": "Unicode NFKC, strip surrounding whitespace, drop empty/exact duplicate stories; sentence boundaries preserved",
+        "split_strategy": "official streaming splits; train=first 10k unique, validation=next 1k unique, test=next 1k unique from official validation split; cross-split overlap removed",
+        "counts": {
+          "train": 10000,
+          "validation": 1000,
+          "test": 1000
+        },
+        "train_val_test_hash_overlap_removed": 0,
+        "unique_characters": 92,
+        "seed": 42,
+        "files": {
+          "train": "/home/dell/Desktop/ultron/datasets/splits/tinystories_train.jsonl",
+          "validation": "/home/dell/Desktop/ultron/datasets/splits/tinystories_validation.jsonl",
+          "test": "/home/dell/Desktop/ultron/datasets/splits/tinystories_test.jsonl"
+        },
+        "reused": false
+      },
+      "tokenizer": {
+        "vocab_size": 94,
+        "native_unique_chars": 90,
+        "expanded_beyond_budget": true,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/tinystories.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 8675930,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 791515,
+            "unknown_characters": 3,
+            "unknown_rate": 3.79019980669981e-06
+          },
+          "test": {
+            "characters": 800561,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "arithmetic": {
+      "name": "arithmetic",
+      "display_name": "Synthetic Arithmetic",
+      "kind": "synthetic",
+      "generator": "data/arithmetic.py",
+      "seed": 42,
+      "counts": {
+        "train": 40000,
+        "validation": 5000,
+        "test": 5000,
+        "ood": 2000
+      },
+      "requested": {
+        "total": 50000,
+        "ood": 2000
+      },
+      "rule_distribution": {
+        "addition": 15334,
+        "subtraction": 15333,
+        "multiplication": 15333,
+        "division": 4000
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (all generated labels verified programmatically)",
+      "split_strategy": "deterministic 80/10/10 grouped by canonical operand pair for commutative tasks",
+      "generation_seconds": 0.787,
+      "files": {
+        "train": "datasets/synthetic/arithmetic_train.jsonl",
+        "validation": "datasets/synthetic/arithmetic_validation.jsonl",
+        "test": "datasets/synthetic/arithmetic_test.jsonl",
+        "ood": "datasets/synthetic/arithmetic_ood.jsonl"
+      },
+      "reused": false,
+      "tokenizer": {
+        "vocab_size": 19,
+        "native_unique_chars": 15,
+        "expanded_beyond_budget": false,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/arithmetic.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 391979,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 49046,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 48923,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "sequences": {
+      "name": "sequences",
+      "display_name": "Sequence Memory",
+      "kind": "synthetic",
+      "generator": "data/sequences.py",
+      "seed": 42,
+      "counts": {
+        "train": 16000,
+        "validation": 2000,
+        "test": 2000,
+        "ood": 2000
+      },
+      "requested": {
+        "total": 20000,
+        "ood": 2000
+      },
+      "rule_distribution": {
+        "copy": 5000,
+        "reverse": 5000,
+        "alternating": 5000,
+        "position": 5000
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (all generated targets verified programmatically)",
+      "split_strategy": "deterministic 80/10/10 over unique records",
+      "generation_seconds": 0.198,
+      "files": {
+        "train": "datasets/synthetic/sequences_train.jsonl",
+        "validation": "datasets/synthetic/sequences_validation.jsonl",
+        "test": "datasets/synthetic/sequences_test.jsonl",
+        "ood": "datasets/synthetic/sequences_ood.jsonl"
+      },
+      "reused": false,
+      "tokenizer": {
+        "vocab_size": 42,
+        "native_unique_chars": 38,
+        "expanded_beyond_budget": false,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/sequences.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 359919,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 45414,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 45003,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "logic": {
+      "name": "logic",
+      "display_name": "Logical Reasoning",
+      "kind": "synthetic",
+      "generator": "data/logic.py",
+      "seed": 42,
+      "counts": {
+        "train": 8000,
+        "validation": 1000,
+        "test": 1000,
+        "ood": 1000
+      },
+      "requested": {
+        "total": 10000,
+        "ood": 1000
+      },
+      "operation_depth_distribution": {
+        "1": 22,
+        "2": 462,
+        "3": 3983,
+        "4": 5533
+      },
+      "ood_operation_depth_distribution": {
+        "5": 284,
+        "6": 274,
+        "7": 279,
+        "8": 163
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (explicit recursive-descent Boolean evaluator)",
+      "split_strategy": "deterministic 80/10/10 over unique expressions",
+      "generation_seconds": 0.225,
+      "files": {
+        "train": "datasets/synthetic/logic_train.jsonl",
+        "validation": "datasets/synthetic/logic_validation.jsonl",
+        "test": "datasets/synthetic/logic_test.jsonl",
+        "ood": "datasets/synthetic/logic_ood.jsonl"
+      },
+      "reused": false,
+      "tokenizer": {
+        "vocab_size": 17,
+        "native_unique_chars": 13,
+        "expanded_beyond_budget": false,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/logic.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 224251,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 28070,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 27985,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    },
+    "patterns": {
+      "name": "patterns",
+      "display_name": "Pattern Recognition",
+      "kind": "synthetic",
+      "generator": "data/patterns.py",
+      "seed": 42,
+      "counts": {
+        "train": 16000,
+        "validation": 2000,
+        "test": 2000,
+        "ood": 1000
+      },
+      "requested": {
+        "total": 20000,
+        "ood": 1000
+      },
+      "rule_distribution": {
+        "repeating_sequence": 2500,
+        "alternating_two_streams": 7500,
+        "arithmetic_progression": 5500,
+        "fibonacci_like": 4060,
+        "geometric_progression": 140,
+        "alphabetical_progression": 300
+      },
+      "ood_rule_distribution": {
+        "alternating_two_streams": 288,
+        "fibonacci_like": 272,
+        "arithmetic_progression": 188,
+        "repeating_sequence": 176,
+        "alphabetical_progression": 55,
+        "geometric_progression": 21
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (rules reconstruct visible terms and ambiguity filter verifies unique next value)",
+      "split_strategy": "deterministic 80/10/10 over unambiguous unique patterns",
+      "generation_seconds": 0.655,
+      "files": {
+        "train": "datasets/synthetic/patterns_train.jsonl",
+        "validation": "datasets/synthetic/patterns_validation.jsonl",
+        "test": "datasets/synthetic/patterns_test.jsonl",
+        "ood": "datasets/synthetic/patterns_ood.jsonl"
+      },
+      "reused": false,
+      "tokenizer": {
+        "vocab_size": 42,
+        "native_unique_chars": 38,
+        "expanded_beyond_budget": false,
+        "coverage_of_training_characters": 1.0,
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/patterns.json",
+        "unknown_rates": {
+          "train": {
+            "characters": 305265,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 38254,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 38004,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "manifest_content_sha256": "4535dda9504edd4c765b11ca248b41b468e549a5d9f3170d3e74e7621c20fd44"
+}

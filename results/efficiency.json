@@ -1,0 +1,461 @@
+{
+  "schema": "ultron-efficiency-v1",
+  "generated_at": "2026-12-19T16:50:21+0530",
+  "dataset": "shakespeare",
+  "vocab_size": 69,
+  "hardware": {
+    "timestamp": "2026-12-19T16:50:21+0530",
+    "hostname": "dell-Vostro-3520",
+    "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "system": "Linux",
+    "release": "7.0.0-48-generic",
+    "machine": "x86_64",
+    "processor": "",
+    "python_version": "3.14.6",
+    "python_executable": "/home/dell/Desktop/ultron/.venv/bin/python",
+    "logical_cpu_count": 8,
+    "physical_cpu_count": 6,
+    "torch_version": "2.10.0+cpu",
+    "torch_cuda_version": null,
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "gpu_name": null,
+    "device_used": "cpu",
+    "torch_num_threads": 4,
+    "ram_total_bytes": 15906635776,
+    "ram_available_bytes": 6112059392,
+    "ram_total_gb": 14.81,
+    "project_root": "/home/dell/Desktop/ultron",
+    "nanoGPT_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+    "package_versions": {
+      "torch": "2.10.0+cpu",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "PyYAML": "6.0.5",
+      "requests": "2.34.2",
+      "tqdm": "4.70.2",
+      "datasets": "5.2.0",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0",
+      "tensorboard": "2.22.0"
+    }
+  },
+  "threads": 4,
+  "protocol": {
+    "training_step": "batch 32 x context 64, AdamW lr 1e-3, 3 warmup + 10 timed steps, CPU fp32",
+    "inference": "batch 1 greedy decoding of 16 tokens without KV cache, 2 warmup + 3 timed repeats per prefix length",
+    "state_dict_size": "sum(param.numel() * param.element_size()) for all parameters (fp32 bytes); excludes optimizer state",
+    "memory": "process RSS from psutil after model creation on top of already-imported runtime; not a peak measurement"
+  },
+  "models": {
+    "ultron": {
+      "model_name": "ultron",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 10038,
+      "model_config": {
+        "vocab_size": 69,
+        "context_length": 64,
+        "embedding_dimension": 24,
+        "attention_heads": 2,
+        "head_dimension": 12,
+        "transformer_blocks": 1,
+        "primary_ffn_hidden": 58,
+        "secondary_ffn_hidden": 24,
+        "refinement_hidden": 11,
+        "correction_hidden": 8,
+        "dropout": 0.0,
+        "activation": "gelu",
+        "normalization": "layernorm",
+        "positional_encoding": "sinusoidal",
+        "weight_tying": true,
+        "linear_bias": true,
+        "output_projection_bias": false,
+        "use_primary": true,
+        "use_secondary": true,
+        "use_refinement": true,
+        "use_correction": true,
+        "gate_mode": "adaptive",
+        "gate_fixed": 0.5,
+        "embedding_init_std": 0.2,
+        "linear_init": "xavier_normal",
+        "residual_projection_scale": 0.7071067811865476,
+        "pad_token_id": 0,
+        "target_parameters": 10000,
+        "parameter_tolerance": 0.005
+      },
+      "state_dict_parameter_bytes": 40152,
+      "state_dict_parameter_kib": 39.211,
+      "process_rss_before_build_mb": 801.24,
+      "process_rss_after_build_mb": 801.24,
+      "training_step": {
+        "batch_size": 32,
+        "context_length": 64,
+        "mean_step_seconds": 0.009149,
+        "ms_per_step": 9.1489,
+        "std_step_seconds": 0.000406,
+        "tokens_per_step": 2048,
+        "training_tokens_per_second": 223852.84
+      },
+      "inference_latency": {
+        "8": {
+          "prefix_length": 8,
+          "generated_tokens": 16,
+          "seconds": 0.00716,
+          "ms_per_generated_token": 0.4473,
+          "tokens_per_second": 2235.61
+        },
+        "16": {
+          "prefix_length": 16,
+          "generated_tokens": 16,
+          "seconds": 0.01038,
+          "ms_per_generated_token": 0.6487,
+          "tokens_per_second": 1541.55
+        },
+        "32": {
+          "prefix_length": 32,
+          "generated_tokens": 16,
+          "seconds": 0.00757,
+          "ms_per_generated_token": 0.4729,
+          "tokens_per_second": 2114.54
+        },
+        "64": {
+          "prefix_length": 64,
+          "generated_tokens": 16,
+          "seconds": 0.00845,
+          "ms_per_generated_token": 0.5281,
+          "tokens_per_second": 1893.52
+        }
+      },
+      "meets_target_1pct": true,
+      "threads": 4,
+      "device": "cpu"
+    },
+    "nanogpt": {
+      "model_name": "nanogpt",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9958,
+      "model_config": {
+        "vocab_size": 69,
+        "block_size": 64,
+        "n_layer": 4,
+        "n_head": 1,
+        "n_embd": 13,
+        "dropout": 0.0,
+        "bias": false,
+        "target_parameters": 10000
+      },
+      "state_dict_parameter_bytes": 39832,
+      "state_dict_parameter_kib": 38.898,
+      "process_rss_before_build_mb": 803.16,
+      "process_rss_after_build_mb": 803.16,
+      "training_step": {
+        "batch_size": 32,
+        "context_length": 64,
+        "mean_step_seconds": 0.013047,
+        "ms_per_step": 13.0467,
+        "std_step_seconds": 0.001617,
+        "tokens_per_step": 2048,
+        "training_tokens_per_second": 156975.06
+      },
+      "inference_latency": {
+        "8": {
+          "prefix_length": 8,
+          "generated_tokens": 16,
+          "seconds": 0.01118,
+          "ms_per_generated_token": 0.6987,
+          "tokens_per_second": 1431.23
+        },
+        "16": {
+          "prefix_length": 16,
+          "generated_tokens": 16,
+          "seconds": 0.00976,
+          "ms_per_generated_token": 0.6101,
+          "tokens_per_second": 1639.09
+        },
+        "32": {
+          "prefix_length": 32,
+          "generated_tokens": 16,
+          "seconds": 0.0118,
+          "ms_per_generated_token": 0.7376,
+          "tokens_per_second": 1355.78
+        },
+        "64": {
+          "prefix_length": 64,
+          "generated_tokens": 16,
+          "seconds": 0.01082,
+          "ms_per_generated_token": 0.6763,
+          "tokens_per_second": 1478.64
+        }
+      },
+      "meets_target_1pct": true,
+      "threads": 4,
+      "device": "cpu"
+    },
+    "lstm": {
+      "model_name": "lstm",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9979,
+      "model_config": {
+        "cell": "lstm",
+        "vocab_size": 69,
+        "embedding_dim": 40,
+        "hidden_dim": 22,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "output_bias": true,
+        "context_length": 64,
+        "target_parameters": 10000
+      },
+      "state_dict_parameter_bytes": 39916,
+      "state_dict_parameter_kib": 38.98,
+      "process_rss_before_build_mb": 803.18,
+      "process_rss_after_build_mb": 803.18,
+      "training_step": {
+        "batch_size": 32,
+        "context_length": 64,
+        "mean_step_seconds": 0.006441,
+        "ms_per_step": 6.4414,
+        "std_step_seconds": 0.000894,
+        "tokens_per_step": 2048,
+        "training_tokens_per_second": 317942.78
+      },
+      "inference_latency": {
+        "8": {
+          "prefix_length": 8,
+          "generated_tokens": 16,
+          "seconds": 0.01063,
+          "ms_per_generated_token": 0.6645,
+          "tokens_per_second": 1504.87
+        },
+        "16": {
+          "prefix_length": 16,
+          "generated_tokens": 16,
+          "seconds": 0.00716,
+          "ms_per_generated_token": 0.4473,
+          "tokens_per_second": 2235.73
+        },
+        "32": {
+          "prefix_length": 32,
+          "generated_tokens": 16,
+          "seconds": 0.00685,
+          "ms_per_generated_token": 0.4282,
+          "tokens_per_second": 2335.12
+        },
+        "64": {
+          "prefix_length": 64,
+          "generated_tokens": 16,
+          "seconds": 0.00493,
+          "ms_per_generated_token": 0.3083,
+          "tokens_per_second": 3243.65
+        }
+      },
+      "meets_target_1pct": true,
+      "threads": 4,
+      "device": "cpu"
+    },
+    "gru": {
+      "model_name": "gru",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9993,
+      "model_config": {
+        "cell": "gru",
+        "vocab_size": 69,
+        "embedding_dim": 56,
+        "hidden_dim": 20,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "output_bias": true,
+        "context_length": 64,
+        "target_parameters": 10000
+      },
+      "state_dict_parameter_bytes": 39972,
+      "state_dict_parameter_kib": 39.035,
+      "process_rss_before_build_mb": 811.59,
+      "process_rss_after_build_mb": 811.59,
+      "training_step": {
+        "batch_size": 32,
+        "context_length": 64,
+        "mean_step_seconds": 0.010294,
+        "ms_per_step": 10.2936,
+        "std_step_seconds": 0.001338,
+        "tokens_per_step": 2048,
+        "training_tokens_per_second": 198958.5
+      },
+      "inference_latency": {
+        "8": {
+          "prefix_length": 8,
+          "generated_tokens": 16,
+          "seconds": 0.00427,
+          "ms_per_generated_token": 0.2666,
+          "tokens_per_second": 3750.25
+        },
+        "16": {
+          "prefix_length": 16,
+          "generated_tokens": 16,
+          "seconds": 0.00551,
+          "ms_per_generated_token": 0.3446,
+          "tokens_per_second": 2901.53
+        },
+        "32": {
+          "prefix_length": 32,
+          "generated_tokens": 16,
+          "seconds": 0.00911,
+          "ms_per_generated_token": 0.5691,
+          "tokens_per_second": 1757.02
+        },
+        "64": {
+          "prefix_length": 64,
+          "generated_tokens": 16,
+          "seconds": 0.01579,
+          "ms_per_generated_token": 0.987,
+          "tokens_per_second": 1013.13
+        }
+      },
+      "meets_target_1pct": true,
+      "threads": 4,
+      "device": "cpu"
+    },
+    "rnn": {
+      "model_name": "rnn",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9993,
+      "model_config": {
+        "cell": "rnn",
+        "vocab_size": 69,
+        "embedding_dim": 16,
+        "hidden_dim": 60,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "output_bias": true,
+        "context_length": 64,
+        "target_parameters": 10000
+      },
+      "state_dict_parameter_bytes": 39972,
+      "state_dict_parameter_kib": 39.035,
+      "process_rss_before_build_mb": 811.64,
+      "process_rss_after_build_mb": 810.64,
+      "training_step": {
+        "batch_size": 32,
+        "context_length": 64,
+        "mean_step_seconds": 0.005374,
+        "ms_per_step": 5.3739,
+        "std_step_seconds": 0.000288,
+        "tokens_per_step": 2048,
+        "training_tokens_per_second": 381098.76
+      },
+      "inference_latency": {
+        "8": {
+          "prefix_length": 8,
+          "generated_tokens": 16,
+          "seconds": 0.00255,
+          "ms_per_generated_token": 0.1593,
+          "tokens_per_second": 6278.31
+        },
+        "16": {
+          "prefix_length": 16,
+          "generated_tokens": 16,
+          "seconds": 0.00252,
+          "ms_per_generated_token": 0.1573,
+          "tokens_per_second": 6356.05
+        },
+        "32": {
+          "prefix_length": 32,
+          "generated_tokens": 16,
+          "seconds": 0.00376,
+          "ms_per_generated_token": 0.2352,
+          "tokens_per_second": 4252.11
+        },
+        "64": {
+          "prefix_length": 64,
+          "generated_tokens": 16,
+          "seconds": 0.0061,
+          "ms_per_generated_token": 0.3814,
+          "tokens_per_second": 2621.77
+        }
+      },
+      "meets_target_1pct": true,
+      "threads": 4,
+      "device": "cpu"
+    }
+  },
+  "rows": [
+    {
+      "model_name": "ultron",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 10038,
+      "state_dict_parameter_bytes": 40152,
+      "training_ms_per_step": 9.1489,
+      "training_tokens_per_second": 223852.84,
+      "inference_ms_per_token_len8": 0.4473,
+      "inference_ms_per_token_len16": 0.6487,
+      "inference_ms_per_token_len32": 0.4729,
+      "inference_ms_per_token_len64": 0.5281,
+      "process_rss_after_build_mb": 801.24
+    },
+    {
+      "model_name": "nanogpt",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9958,
+      "state_dict_parameter_bytes": 39832,
+      "training_ms_per_step": 13.0467,
+      "training_tokens_per_second": 156975.06,
+      "inference_ms_per_token_len8": 0.6987,
+      "inference_ms_per_token_len16": 0.6101,
+      "inference_ms_per_token_len32": 0.7376,
+      "inference_ms_per_token_len64": 0.6763,
+      "process_rss_after_build_mb": 803.16
+    },
+    {
+      "model_name": "lstm",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9979,
+      "state_dict_parameter_bytes": 39916,
+      "training_ms_per_step": 6.4414,
+      "training_tokens_per_second": 317942.78,
+      "inference_ms_per_token_len8": 0.6645,
+      "inference_ms_per_token_len16": 0.4473,
+      "inference_ms_per_token_len32": 0.4282,
+      "inference_ms_per_token_len64": 0.3083,
+      "process_rss_after_build_mb": 803.18
+    },
+    {
+      "model_name": "gru",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9993,
+      "state_dict_parameter_bytes": 39972,
+      "training_ms_per_step": 10.2936,
+      "training_tokens_per_second": 198958.5,
+      "inference_ms_per_token_len8": 0.2666,
+      "inference_ms_per_token_len16": 0.3446,
+      "inference_ms_per_token_len32": 0.5691,
+      "inference_ms_per_token_len64": 0.987,
+      "process_rss_after_build_mb": 811.59
+    },
+    {
+      "model_name": "rnn",
+      "dataset": "shakespeare",
+      "vocab_size": 69,
+      "trainable_parameters": 9993,
+      "state_dict_parameter_bytes": 39972,
+      "training_ms_per_step": 5.3739,
+      "training_tokens_per_second": 381098.76,
+      "inference_ms_per_token_len8": 0.1593,
+      "inference_ms_per_token_len16": 0.1573,
+      "inference_ms_per_token_len32": 0.2352,
+      "inference_ms_per_token_len64": 0.3814,
+      "process_rss_after_build_mb": 810.64
+    }
+  ]
+}

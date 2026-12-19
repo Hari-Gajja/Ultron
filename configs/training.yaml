@@ -1,0 +1,68 @@
+# Training configuration and budgets
+optimizer: AdamW
+learning_rate: 0.001
+weight_decay: 0.01
+beta1: 0.9
+beta2: 0.95
+epsilon: 1.0e-8
+batch_size: 32
+context_length: 64
+gradient_clipping: 1.0
+warmup_steps: 100
+max_steps: 5000
+evaluation_interval: 100
+logging_interval: 25
+checkpoint_interval: 500
+scheduler: cosine_decay
+minimum_learning_rate: 0.0001
+precision: fp32
+seed: 42
+cpu_threads_fraction: 0.5
+max_eval_batches: 50
+max_test_batches: 100
+early_stopping_patience: null
+num_workers: 0
+
+profiles:
+  smoke:
+    max_steps: 20
+    batch_size: 8
+    warmup_steps: 5
+    evaluation_interval: 10
+    logging_interval: 5
+    checkpoint_interval: 10
+    max_eval_batches: 4
+    max_test_batches: 4
+  quick:
+    max_steps: 500
+    batch_size: 32
+    warmup_steps: 50
+    evaluation_interval: 100
+    logging_interval: 25
+    checkpoint_interval: 250
+    max_eval_batches: 25
+    max_test_batches: 50
+  standard:
+    max_steps: 5000
+    batch_size: 32
+    warmup_steps: 100
+    evaluation_interval: 100
+    logging_interval: 25
+    checkpoint_interval: 500
+    max_eval_batches: 50
+    max_test_batches: 100
+  research:
+    # The research profile executes the five pre-registered seeds on the
+    # primary comparison.  max_steps is taken from the selected base profile
+    # (quick -> 500, standard -> 5000) and recorded in every result file.
+    seeds: [42, 123, 456, 789, 2026]
+    max_steps: 500
+    batch_size: 32
+    warmup_steps: 50
+    evaluation_interval: 100
+    logging_interval: 25
+    checkpoint_interval: 250
+    max_eval_batches: 25
+    max_test_batches: 50
+
+seeds: [42, 123, 456, 789, 2026]

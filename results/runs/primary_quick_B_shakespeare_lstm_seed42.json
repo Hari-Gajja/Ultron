@@ -1,0 +1,385 @@
+{
+  "schema": "ultron-run-record-v1",
+  "status": "ok",
+  "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+  "model_name": "lstm",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "profile": "quick",
+  "parameter_matched": true,
+  "ablation_overrides": {},
+  "run_seconds": 4.382,
+  "trainable_parameters": 9979,
+  "model_build": {
+    "model_type": "recurrent",
+    "cell": "lstm",
+    "vocab_size": 69,
+    "embedding_dim": 40,
+    "hidden_dim": 22,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "output_bias": true,
+    "context_length": 64,
+    "exact_parameters": 9979,
+    "deviation_from_target": -0.0021,
+    "within_tolerance": true,
+    "verified_actual_parameters": 9979,
+    "verified": true,
+    "target_parameters": 10000,
+    "tolerance": 0.01,
+    "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+    "model_name": "lstm",
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "tokenizer_vocab_size": 69,
+    "ablation_overrides": {},
+    "fixed_hidden": [],
+    "parameter_matched": true,
+    "actual_parameters": 9979,
+    "model_config_resolved": {
+      "cell": "lstm",
+      "vocab_size": 69,
+      "embedding_dim": 40,
+      "hidden_dim": 22,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "output_bias": true,
+      "context_length": 64,
+      "target_parameters": 10000
+    }
+  },
+  "model_build_path": "/home/dell/Desktop/ultron/results/training/primary_quick_B_shakespeare_lstm_seed42_model_build.json",
+  "train_summary": {
+    "schema": "ultron-training-summary-v1",
+    "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+    "model_name": "lstm",
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "status": "completed",
+    "requested_steps": 503,
+    "start_step": 0,
+    "steps_completed": 503,
+    "trained_steps_this_run": 503,
+    "trainable_parameters": 9979,
+    "batch_size": 32,
+    "context_length": 64,
+    "wall_time_seconds": 3.854,
+    "ms_per_step": 7.662,
+    "tokens_seen": 1030144,
+    "supervised_tokens": 1030144,
+    "tokens_per_second": 267294.35,
+    "final_train_loss": 3.123121519088745,
+    "best_val_loss": 3.1276293563842774,
+    "best_val_perplexity": 22.819817713434997,
+    "last_eval": {
+      "step": 503,
+      "loss": 3.1276293563842774,
+      "perplexity": 22.819817713434997,
+      "tokens": 51200,
+      "batches": 25,
+      "accuracy": 0.157421875,
+      "seconds": 0.0669
+    },
+    "nonfinite_events": 0,
+    "oom_batch_halvings": 0,
+    "hardware": {
+      "timestamp": "2026-12-19T16:43:12+0530",
+      "hostname": "dell-Vostro-3520",
+      "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+      "system": "Linux",
+      "release": "7.0.0-48-generic",
+      "machine": "x86_64",
+      "processor": "",
+      "python_version": "3.14.6",
+      "python_executable": "/home/dell/Desktop/ultron/.venv/bin/python",
+      "logical_cpu_count": 8,
+      "physical_cpu_count": 6,
+      "torch_version": "2.10.0+cpu",
+      "torch_cuda_version": null,
+      "cuda_available": false,
+      "cuda_device_count": 0,
+      "gpu_name": null,
+      "device_used": "cpu",
+      "torch_num_threads": 4,
+      "ram_total_bytes": 15906635776,
+      "ram_available_bytes": 6947176448,
+      "ram_total_gb": 14.81,
+      "project_root": "/home/dell/Desktop/ultron",
+      "nanoGPT_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+      "package_versions": {
+        "torch": "2.10.0+cpu",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "PyYAML": "6.0.5",
+        "requests": "2.34.2",
+        "tqdm": "4.70.2",
+        "datasets": "5.2.0",
+        "psutil": "7.2.2",
+        "pytest": "9.2.0",
+        "tensorboard": "2.22.0"
+      }
+    },
+    "training_config": {
+      "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+      "dataset": "shakespeare",
+      "model_name": "lstm",
+      "seed": 42,
+      "profile": "quick",
+      "max_steps": 503,
+      "batch_size": 32,
+      "context_length": 64,
+      "lr": 0.001,
+      "minimum_lr": 0.0001,
+      "weight_decay": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "warmup_steps": 50,
+      "gradient_clipping": 1.0,
+      "evaluation_interval": 100,
+      "logging_interval": 25,
+      "checkpointing_interval": 250,
+      "precision": "fp32",
+      "device": "auto",
+      "threads": null,
+      "max_eval_batches": 25,
+      "max_test_batches": 50,
+      "eval_batch_size": 32,
+      "early_stopping_patience": null,
+      "save_checkpoints": true,
+      "checkpoint_dir": "checkpoints",
+      "log_dir": "logs",
+      "results_dir": "results/training",
+      "resume_from": null,
+      "max_wall_time_seconds": null,
+      "tensorboard": true
+    },
+    "model_config": {
+      "cell": "lstm",
+      "vocab_size": 69,
+      "embedding_dim": 40,
+      "hidden_dim": 22,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "output_bias": true,
+      "context_length": 64,
+      "target_parameters": 10000
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "eps": 1e-08,
+      "decayed_parameters": 9734,
+      "no_decay_parameters": 245,
+      "num_optimizers": 1,
+      "num_param_groups": 2,
+      "current_lr": 0.00010001082141665312,
+      "all_trainable_parameters_in_optimizer": true,
+      "trainable_parameters": 9979
+    },
+    "scheduler": {
+      "base_lr": 0.001,
+      "minimum_lr": 0.0001,
+      "warmup_steps": 50,
+      "max_steps": 503
+    },
+    "checkpoints": {
+      "best": "checkpoints/primary_quick_B_shakespeare_lstm_seed42_best.pt",
+      "latest": "checkpoints/primary_quick_B_shakespeare_lstm_seed42_latest.pt"
+    },
+    "log_jsonl": "logs/primary_quick_B_shakespeare_lstm_seed42.jsonl",
+    "history_csv": "results/training/primary_quick_B_shakespeare_lstm_seed42_history.csv",
+    "resumed": false,
+    "resumed_from": null
+  },
+  "checkpoint_path": "checkpoints/primary_quick_B_shakespeare_lstm_seed42_best.pt",
+  "evaluation": {
+    "schema": "ultron-evaluation-v1",
+    "run_id": "primary_quick_B_shakespeare_lstm_seed42",
+    "checkpoint": "checkpoints/primary_quick_B_shakespeare_lstm_seed42_best.pt",
+    "model_name": "lstm",
+    "dataset": "shakespeare",
+    "seed": 42,
+    "model_config": {
+      "cell": "lstm",
+      "vocab_size": 69,
+      "embedding_dim": 40,
+      "hidden_dim": 22,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "output_bias": true,
+      "context_length": 64,
+      "target_parameters": 10000
+    },
+    "trainable_parameters": 9979,
+    "checkpoint_step": 503,
+    "ckpt_best_val_loss": 3.1276293563842774,
+    "eval_batch_size": 32,
+    "context_length": 64,
+    "splits": {
+      "validation": {
+        "perplexity": {
+          "dataset": "shakespeare",
+          "split": "validation",
+          "loss": 3.1351129150390626,
+          "perplexity": 22.99123175130475,
+          "bits_per_token": 4.523011855153798,
+          "next_token_accuracy": 0.16115234375,
+          "tokens_evaluated": 51200,
+          "batches_evaluated": 25,
+          "eval_seconds": 0.0666,
+          "batch_size": 32,
+          "max_batches": 25,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        }
+      },
+      "test": {
+        "perplexity": {
+          "dataset": "shakespeare",
+          "split": "test",
+          "loss": 3.149399452209473,
+          "perplexity": 23.322054366241844,
+          "bits_per_token": 4.543622971481025,
+          "next_token_accuracy": 0.155888671875,
+          "tokens_evaluated": 102400,
+          "batches_evaluated": 50,
+          "eval_seconds": 0.1145,
+          "batch_size": 32,
+          "max_batches": 50,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        }
+      }
+    },
+    "generalization": {
+      "status": "not_applicable",
+      "reason": "natural-language dataset has no separate OOD split"
+    },
+    "gate_analysis": {
+      "status": "not_applicable",
+      "reason": "gate analysis applies to ULTRON-CDFN models"
+    },
+    "gradient_analysis": {
+      "loss": 3.161325454711914,
+      "supervised_tokens": 2048,
+      "total_grad_norm_l2": 0.10465828759868516,
+      "trainable_parameters": 9979,
+      "parameter_tensors": 7,
+      "zero_grad_parameter_tensors": 0,
+      "zero_grad_fraction_tensors": 0.0,
+      "groups": {
+        "Token embeddings": {
+          "parameters": 2760,
+          "grad_norm": 0.02900959867751572,
+          "grad_mean_abs": 0.0002553803117378898,
+          "grad_max_abs": 0.0044457861222326756,
+          "relative_grad_share": 0.27718396070795426,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Recurrent cell": {
+          "parameters": 5632,
+          "grad_norm": 0.027387072936766108,
+          "grad_mean_abs": 0.00012787618801336396,
+          "grad_max_abs": 0.005697389133274555,
+          "relative_grad_share": 0.26168088132477885,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Output projection": {
+          "parameters": 1587,
+          "grad_norm": 0.09675612943692419,
+          "grad_mean_abs": 0.0014650034281016148,
+          "grad_max_abs": 0.02251715585589409,
+          "relative_grad_share": 0.9244956291272222,
+          "zero_grad_parameter_tensors": 0
+        }
+      },
+      "top_parameters_by_grad_norm": [
+        {
+          "name": "head.weight",
+          "shape": [
+            69,
+            22
+          ],
+          "parameters": 1518,
+          "grad_norm": 0.09264631094222202,
+          "grad_mean_abs": 0.00141501128280901
+        },
+        {
+          "name": "embed.weight",
+          "shape": [
+            69,
+            40
+          ],
+          "parameters": 2760,
+          "grad_norm": 0.02900959867751572,
+          "grad_mean_abs": 0.0002553803117378898
+        },
+        {
+          "name": "head.bias",
+          "shape": [
+            69
+          ],
+          "parameters": 69,
+          "grad_norm": 0.02789999377082256,
+          "grad_mean_abs": 0.002564830624538919
+        },
+        {
+          "name": "rnn.weight_hh_l0",
+          "shape": [
+            88,
+            22
+          ],
+          "parameters": 1936,
+          "grad_norm": 0.0176223820283273,
+          "grad_mean_abs": 0.0002277966219285303
+        },
+        {
+          "name": "rnn.bias_hh_l0",
+          "shape": [
+            88
+          ],
+          "parameters": 88,
+          "grad_norm": 0.014625977145262047,
+          "grad_mean_abs": 0.000890386968173764
+        },
+        {
+          "name": "rnn.bias_ih_l0",
+          "shape": [
+            88
+          ],
+          "parameters": 88,
+          "grad_norm": 0.014625977145262047,
+          "grad_mean_abs": 0.000890386968173764
+        },
+        {
+          "name": "rnn.weight_ih_l0",
+          "shape": [
+            88,
+            40
+          ],
+          "parameters": 3520,
+          "grad_norm": 0.003415406386358442,
+          "grad_mean_abs": 3.479441035200249e-05
+        }
+      ],
+      "batch_shape": [
+        32,
+        64
+      ]
+    },
+    "evaluation_seconds": 0.383,
+    "result_path": "/home/dell/Desktop/ultron/results/eval/primary_quick_B_shakespeare_lstm_seed42_eval.json"
+  },
+  "result_path": "/home/dell/Desktop/ultron/results/runs/primary_quick_B_shakespeare_lstm_seed42.json"
+}

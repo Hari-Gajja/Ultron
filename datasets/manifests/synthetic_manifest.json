@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-19T16:21:47+0530",
+  "schema": "ultron-synthetic-manifest-v1",
+  "entries": {
+    "arithmetic": {
+      "name": "arithmetic",
+      "display_name": "Synthetic Arithmetic",
+      "kind": "synthetic",
+      "generator": "data/arithmetic.py",
+      "seed": 42,
+      "counts": {
+        "train": 40000,
+        "validation": 5000,
+        "test": 5000,
+        "ood": 2000
+      },
+      "requested": {
+        "total": 50000,
+        "ood": 2000
+      },
+      "rule_distribution": {
+        "addition": 15334,
+        "subtraction": 15333,
+        "multiplication": 15333,
+        "division": 4000
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (all generated labels verified programmatically)",
+      "split_strategy": "deterministic 80/10/10 grouped by canonical operand pair for commutative tasks",
+      "generation_seconds": 0.787,
+      "files": {
+        "train": "datasets/synthetic/arithmetic_train.jsonl",
+        "validation": "datasets/synthetic/arithmetic_validation.jsonl",
+        "test": "datasets/synthetic/arithmetic_test.jsonl",
+        "ood": "datasets/synthetic/arithmetic_ood.jsonl"
+      },
+      "reused": false
+    },
+    "sequences": {
+      "name": "sequences",
+      "display_name": "Sequence Memory",
+      "kind": "synthetic",
+      "generator": "data/sequences.py",
+      "seed": 42,
+      "counts": {
+        "train": 16000,
+        "validation": 2000,
+        "test": 2000,
+        "ood": 2000
+      },
+      "requested": {
+        "total": 20000,
+        "ood": 2000
+      },
+      "rule_distribution": {
+        "copy": 5000,
+        "reverse": 5000,
+        "alternating": 5000,
+        "position": 5000
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (all generated targets verified programmatically)",
+      "split_strategy": "deterministic 80/10/10 over unique records",
+      "generation_seconds": 0.198,
+      "files": {
+        "train": "datasets/synthetic/sequences_train.jsonl",
+        "validation": "datasets/synthetic/sequences_validation.jsonl",
+        "test": "datasets/synthetic/sequences_test.jsonl",
+        "ood": "datasets/synthetic/sequences_ood.jsonl"
+      },
+      "reused": false
+    },
+    "logic": {
+      "name": "logic",
+      "display_name": "Logical Reasoning",
+      "kind": "synthetic",
+      "generator": "data/logic.py",
+      "seed": 42,
+      "counts": {
+        "train": 8000,
+        "validation": 1000,
+        "test": 1000,
+        "ood": 1000
+      },
+      "requested": {
+        "total": 10000,
+        "ood": 1000
+      },
+      "operation_depth_distribution": {
+        "1": 22,
+        "2": 462,
+        "3": 3983,
+        "4": 5533
+      },
+      "ood_operation_depth_distribution": {
+        "5": 284,
+        "6": 274,
+        "7": 279,
+        "8": 163
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (explicit recursive-descent Boolean evaluator)",
+      "split_strategy": "deterministic 80/10/10 over unique expressions",
+      "generation_seconds": 0.225,
+      "files": {
+        "train": "datasets/synthetic/logic_train.jsonl",
+        "validation": "datasets/synthetic/logic_validation.jsonl",
+        "test": "datasets/synthetic/logic_test.jsonl",
+        "ood": "datasets/synthetic/logic_ood.jsonl"
+      },
+      "reused": false
+    },
+    "patterns": {
+      "name": "patterns",
+      "display_name": "Pattern Recognition",
+      "kind": "synthetic",
+      "generator": "data/patterns.py",
+      "seed": 42,
+      "counts": {
+        "train": 16000,
+        "validation": 2000,
+        "test": 2000,
+        "ood": 1000
+      },
+      "requested": {
+        "total": 20000,
+        "ood": 1000
+      },
+      "rule_distribution": {
+        "repeating_sequence": 2500,
+        "alternating_two_streams": 7500,
+        "arithmetic_progression": 5500,
+        "fibonacci_like": 4060,
+        "geometric_progression": 140,
+        "alphabetical_progression": 300
+      },
+      "ood_rule_distribution": {
+        "alternating_two_streams": 288,
+        "fibonacci_like": 272,
+        "arithmetic_progression": 188,
+        "repeating_sequence": 176,
+        "alphabetical_progression": 55,
+        "geometric_progression": 21
+      },
+      "context_length_checked": 64,
+      "label_verification": "passed (rules reconstruct visible terms and ambiguity filter verifies unique next value)",
+      "split_strategy": "deterministic 80/10/10 over unambiguous unique patterns",
+      "generation_seconds": 0.655,
+      "files": {
+        "train": "datasets/synthetic/patterns_train.jsonl",
+        "validation": "datasets/synthetic/patterns_validation.jsonl",
+        "test": "datasets/synthetic/patterns_test.jsonl",
+        "ood": "datasets/synthetic/patterns_ood.jsonl"
+      },
+      "reused": false
+    }
+  }
+}

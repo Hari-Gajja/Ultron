@@ -1,0 +1,153 @@
+{
+  "chars": [
+    " ",
+    "(",
+    ")",
+    "0",
+    "1",
+    "=",
+    "A",
+    "D",
+    "N",
+    "O",
+    "R",
+    "T",
+    "X"
+  ],
+  "special_tokens": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>"
+  ],
+  "id_to_token": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>",
+    " ",
+    "(",
+    ")",
+    "0",
+    "1",
+    "=",
+    "A",
+    "D",
+    "N",
+    "O",
+    "R",
+    "T",
+    "X"
+  ],
+  "token_to_id": {
+    "<PAD>": 0,
+    "<BOS>": 1,
+    "<EOS>": 2,
+    "<UNK>": 3,
+    " ": 4,
+    "(": 5,
+    ")": 6,
+    "0": 7,
+    "1": 8,
+    "=": 9,
+    "A": 10,
+    "D": 11,
+    "N": 12,
+    "O": 13,
+    "R": 14,
+    "T": 15,
+    "X": 16
+  },
+  "metadata": {
+    "dataset": "logic",
+    "built_from": "training split only",
+    "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+    "special_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<EOS>",
+      "<UNK>"
+    ],
+    "max_vocab_size_requested": 64,
+    "native_unique_chars": 13,
+    "retained_chars": 13,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "total_training_characters": 224251,
+    "top_character_frequencies": [
+      {
+        "char": " ",
+        "count": 52167
+      },
+      {
+        "char": "N",
+        "count": 23088
+      },
+      {
+        "char": "0",
+        "count": 20154
+      },
+      {
+        "char": "(",
+        "count": 20025
+      },
+      {
+        "char": ")",
+        "count": 20025
+      },
+      {
+        "char": "1",
+        "count": 19988
+      },
+      {
+        "char": "O",
+        "count": 18382
+      },
+      {
+        "char": "R",
+        "count": 14499
+      },
+      {
+        "char": "A",
+        "count": 9643
+      },
+      {
+        "char": "D",
+        "count": 9643
+      },
+      {
+        "char": "=",
+        "count": 8000
+      },
+      {
+        "char": "X",
+        "count": 4754
+      },
+      {
+        "char": "T",
+        "count": 3883
+      }
+    ],
+    "unmapped_characters": [],
+    "training_unknown_rate": 0.0,
+    "split_unknown_rates": {
+      "train": {
+        "characters": 224251,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 28070,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 27985,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "vocab_size": 17,
+    "expanded_beyond_target": false
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_B_arithmetic_nanogpt_seed42",
+  "checkpoint": "checkpoints/primary_quick_B_arithmetic_nanogpt_seed42_best.pt",
+  "model_name": "nanogpt",
+  "dataset": "arithmetic",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 19,
+    "block_size": 64,
+    "n_layer": 3,
+    "n_head": 3,
+    "n_embd": 15,
+    "dropout": 0.0,
+    "bias": true,
+    "target_parameters": 10000
+  },
+  "trainable_parameters": 9960,
+  "checkpoint_step": 502,
+  "ckpt_best_val_loss": 1.8330703617371236,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "arithmetic",
+        "split": "validation",
+        "loss": 1.8397364916459793,
+        "perplexity": 6.294879289179535,
+        "bits_per_token": 2.6541787130401144,
+        "next_token_accuracy": 0.3454828660436137,
+        "tokens_evaluated": 3210,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.1053,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "arithmetic_validation",
+        "samples_evaluated": 5000,
+        "total_available": 5000,
+        "exact_match_accuracy": 0.0042,
+        "macro_task_accuracy": 0.010826225643159281,
+        "per_task": {
+          "addition": {
+            "samples": 1541,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "multiplication": {
+            "samples": 1523,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "subtraction": {
+            "samples": 1518,
+            "correct": 4,
+            "accuracy": 0.002635046113306983
+          },
+          "division": {
+            "samples": 418,
+            "correct": 17,
+            "accuracy": 0.04066985645933014
+          }
+        },
+        "eos_hit_rate": 0.9618,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 4.5808,
+        "max_new_tokens": 7,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "93+56=",
+            "target": "149",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "56+93=",
+            "target": "149",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "82+4=",
+            "target": "86",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "4+82=",
+            "target": "86",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "9*84=",
+            "target": "756",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "84*9=",
+            "target": "756",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "45*1=",
+            "target": "45",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "1*45=",
+            "target": "45",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "943+9=",
+            "target": "952",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "9+943=",
+            "target": "952",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "4+943=",
+            "target": "947",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "943+4=",
+            "target": "947",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "904*2=",
+            "target": "1808",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "2*904=",
+            "target": "1808",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "842*5=",
+            "target": "4210",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "5*842=",
+            "target": "4210",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "23*5=",
+            "target": "115",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "5*23=",
+            "target": "115",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "83+88=",
+            "target": "171",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "88+83=",
+            "target": "171",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "3+34=",
+            "target": "37",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "34+3=",
+            "target": "37",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "4*933=",
+            "target": "3732",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "933*4=",
+            "target": "3732",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "8+75=",
+            "target": "83",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          }
+        ]
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "arithmetic",
+        "split": "test",
+        "loss": 1.861623586011161,
+        "perplexity": 6.434174731760897,
+        "bits_per_token": 2.6857551155402306,
+        "next_token_accuracy": 0.3290332372135377,
+        "tokens_evaluated": 6589,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.2069,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "arithmetic_test",
+        "samples_evaluated": 5000,
+        "total_available": 5000,
+        "exact_match_accuracy": 0.0052,
+        "macro_task_accuracy": 0.00999773918941426,
+        "per_task": {
+          "multiplication": {
+            "samples": 1523,
+            "correct": 1,
+            "accuracy": 0.0006565988181221273
+          },
+          "addition": {
+            "samples": 1509,
+            "correct": 6,
+            "accuracy": 0.003976143141153081
+          },
+          "subtraction": {
+            "samples": 1580,
+            "correct": 7,
+            "accuracy": 0.004430379746835443
+          },
+          "division": {
+            "samples": 388,
+            "correct": 12,
+            "accuracy": 0.030927835051546393
+          }
+        },
+        "eos_hit_rate": 0.9656,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 4.5732,
+        "max_new_tokens": 7,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "1*910=",
+            "target": "910",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "910*1=",
+            "target": "910",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "49*2=",
+            "target": "98",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "2*49=",
+            "target": "98",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "57*2=",
+            "target": "114",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "2*57=",
+            "target": "114",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "29*8=",
+            "target": "232",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "8*29=",
+            "target": "232",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "160+1=",
+            "target": "161",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "1+160=",
+            "target": "161",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "37+61=",
+            "target": "98",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "61+37=",
+            "target": "98",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "6*30=",
+            "target": "180",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "30*6=",
+            "target": "180",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "5*24=",
+            "target": "120",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "24*5=",
+            "target": "120",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "9*71=",
+            "target": "639",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "71*9=",
+            "target": "639",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "99+30=",
+            "target": "129",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "30+99=",
+            "target": "129",
+            "prediction": "111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "913+71=",
+            "target": "984",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "71+913=",
+            "target": "984",
+            "prediction": "1111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "addition"
+          },
+          {
+            "input": "73*75=",
+            "target": "5475",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "75*73=",
+            "target": "5475",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          },
+          {
+            "input": "7*190=",
+            "target": "1330",
+            "prediction": "11111",
+            "correct": false,
+            "hit_eos": true,
+            "task": "multiplication"
+          }
+        ]
+      }
+    },
+    "ood": {
+      "perplexity": {
+        "dataset": "arithmetic",
+        "split": "ood",
+        "loss": 2.411002521032612,
+        "perplexity": 11.14512877224475,
+        "bits_per_token": 3.478341380664538,
+        "next_token_accuracy": 0.16152779259575376,
+        "tokens_evaluated": 9373,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.2341,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "arithmetic_ood",
+        "samples_evaluated": 2000,
+        "total_available": 2000,
+        "exact_match_accuracy": 0.0,
+        "macro_task_accuracy": 0.0,
+        "per_task": {
+          "addition": {
+            "samples": 528,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "subtraction": {
+            "samples": 516,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "multiplication": {
+            "samples": 444,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "division": {
+            "samples": 512,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        },
+        "eos_hit_rate": 0.504,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 6.2535,
+        "max_new_tokens": 8,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "3910+30848=",
+            "target": "34758",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "8848+29601=",
+            "target": "38449",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "1500+89718=",
+            "target": "91218",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "48445+4426=",
+            "target": "52871",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "53697+5939=",
+            "target": "59636",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "8684+73128=",
+            "target": "81812",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "7698+34600=",
+            "target": "42298",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "3797+63785=",
+            "target": "67582",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "39476+5124=",
+            "target": "44600",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "10011+1754=",
+            "target": "11765",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "1801+9712=",
+            "target": "11513",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "1246+6472=",
+            "target": "7718",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "16914+7038=",
+            "target": "23952",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "2317+4321=",
+            "target": "6638",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "38300+98858=",
+            "target": "137158",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "71510+7140=",
+            "target": "78650",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "57896+8731=",
+            "target": "66627",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "7333+93929=",
+            "target": "101262",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "66829+9354=",
+            "target": "76183",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "5606+7734=",
+            "target": "13340",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "89121+83251=",
+            "target": "172372",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "10751+76484=",
+            "target": "87235",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "8207+59322=",
+            "target": "67529",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "23901+63512=",
+            "target": "87413",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          },
+          {
+            "input": "5744+8617=",
+            "target": "14361",
+            "prediction": "11111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "addition"
+          }
+        ]
+      }
+    }
+  },
+  "generalization": {
+    "test_loss": 1.861623586011161,
+    "ood_loss": 2.411002521032612,
+    "loss_gap_ood_minus_test": 0.5493789350214511,
+    "loss_ratio_ood_over_test": 1.2951074208286042,
+    "test_exact_match": 0.0052,
+    "ood_exact_match": 0.0,
+    "accuracy_drop_ood_minus_test": -0.0052,
+    "accuracy_ratio_ood_over_test": 0.0
+  },
+  "gate_analysis": {
+    "status": "not_applicable",
+    "reason": "gate analysis applies to ULTRON-CDFN models"
+  },
+  "gradient_analysis": {
+    "loss": 1.8060821294784546,
+    "supervised_tokens": 128,
+    "total_grad_norm_l2": 2.8504601501138365,
+    "trainable_parameters": 9960,
+    "parameter_tensors": 40,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings": {
+        "parameters": 285,
+        "grad_norm": 1.066120766234917,
+        "grad_mean_abs": 0.040528404503537896,
+        "grad_max_abs": 0.25643390417099,
+        "relative_grad_share": 0.3740170744686047,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Positional embeddings": {
+        "parameters": 960,
+        "grad_norm": 1.3326234815399418,
+        "grad_mean_abs": 0.011252699295679729,
+        "grad_max_abs": 0.44559210538864136,
+        "relative_grad_share": 0.4675117038512964,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 210,
+        "grad_norm": 0.20814587519707417,
+        "grad_mean_abs": 0.008100911926123357,
+        "grad_max_abs": 0.103310227394104,
+        "relative_grad_share": 0.07302185059095165,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention / recurrent input projections": {
+        "parameters": 2880,
+        "grad_norm": 1.904063379426039,
+        "grad_mean_abs": 0.011630571129110952,
+        "grad_max_abs": 0.8265900611877441,
+        "relative_grad_share": 0.6679845635975644,
+        "zero_grad_parameter_tensors": 0
+      },
+      "FFN": {
+        "parameters": 5625,
+        "grad_norm": 1.242514457624203,
+        "grad_mean_abs": 0.004676722966300117,
+        "grad_max_abs": 0.4919132590293884,
+        "relative_grad_share": 0.43589960644585113,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 1.5837100317050832,
+        "grad_mean_abs": 0.32253955205281576
+      },
+      {
+        "name": "gpt.transformer.wpe.weight",
+        "shape": [
+          64,
+          15
+        ],
+        "parameters": 960,
+        "grad_norm": 1.3326234815399418,
+        "grad_mean_abs": 0.011252699295679729
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 1.0815969759371202,
+        "grad_mean_abs": 0.22288594245910645
+      },
+      {
+        "name": "gpt.transformer.wte.weight",
+        "shape": [
+          19,
+          15
+        ],
+        "parameters": 285,
+        "grad_norm": 1.066120766234917,
+        "grad_mean_abs": 0.040528404503537896
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_attn.weight",
+        "shape": [
+          45,
+          15
+        ],
+        "parameters": 675,
+        "grad_norm": 0.7672151673216874,
+        "grad_mean_abs": 0.019164023222746674
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.weight",
+        "shape": [
+          15,
+          60
+        ],
+        "parameters": 900,
+        "grad_norm": 0.42829295922089355,
+        "grad_mean_abs": 0.009227711359659831
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.weight",
+        "shape": [
+          15,
+          15
+        ],
+        "parameters": 225,
+        "grad_norm": 0.42405135784536746,
+        "grad_mean_abs": 0.02213292439778646
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_attn.bias",
+        "shape": [
+          45
+        ],
+        "parameters": 45,
+        "grad_norm": 0.40552834456894016,
+        "grad_mean_abs": 0.03787923918830024
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_fc.weight",
+        "shape": [
+          60,
+          15
+        ],
+        "parameters": 900,
+        "grad_norm": 0.38012034778576853,
+        "grad_mean_abs": 0.009163196351793077
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_attn.weight",
+        "shape": [
+          45,
+          15
+        ],
+        "parameters": 675,
+        "grad_norm": 0.2693658404109565,
+        "grad_mean_abs": 0.007312915943287037
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.2646537442396696,
+        "grad_mean_abs": 0.060748612880706786
+      },
+      {
+        "name": "gpt.transformer.h.0.ln_1.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.160918144802882,
+        "grad_mean_abs": 0.034538733959198
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_attn.bias",
+        "shape": [
+          45
+        ],
+        "parameters": 45,
+        "grad_norm": 0.14844050529850833,
+        "grad_mean_abs": 0.012927822271982829
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_fc.bias",
+        "shape": [
+          60
+        ],
+        "parameters": 60,
+        "grad_norm": 0.1374675137983907,
+        "grad_mean_abs": 0.014697606364885965
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.10443666801400896,
+        "grad_mean_abs": 0.023724180459976197
+      },
+      {
+        "name": "gpt.transformer.h.1.attn.c_proj.weight",
+        "shape": [
+          15,
+          15
+        ],
+        "parameters": 225,
+        "grad_norm": 0.09153911743624722,
+        "grad_mean_abs": 0.004939503669738769
+      },
+      {
+        "name": "gpt.transformer.h.2.attn.c_proj.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.07699874951091103,
+        "grad_mean_abs": 0.01703942616780599
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_proj.weight",
+        "shape": [
+          15,
+          60
+        ],
+        "parameters": 900,
+        "grad_norm": 0.07541402060925372,
+        "grad_mean_abs": 0.001956318219502767
+      },
+      {
+        "name": "gpt.transformer.h.1.ln_1.bias",
+        "shape": [
+          15
+        ],
+        "parameters": 15,
+        "grad_norm": 0.07283934114845049,
+        "grad_mean_abs": 0.01706805427869161
+      },
+      {
+        "name": "gpt.transformer.h.1.mlp.c_fc.weight",
+        "shape": [
+          60,
+          15
+        ],
+        "parameters": 900,
+        "grad_norm": 0.06978660851031643,
+        "grad_mean_abs": 0.001684991651111179
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "evaluation_seconds": 6.102
+}

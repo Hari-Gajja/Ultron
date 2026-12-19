@@ -1,0 +1,377 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "ablation_A4_matched_shakespeare_seed42",
+  "checkpoint": "checkpoints/ablation_A4_matched_shakespeare_seed42_best.pt",
+  "model_name": "ultron",
+  "dataset": "shakespeare",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 69,
+    "context_length": 64,
+    "embedding_dimension": 24,
+    "attention_heads": 2,
+    "head_dimension": 12,
+    "transformer_blocks": 1,
+    "primary_ffn_hidden": 58,
+    "secondary_ffn_hidden": 24,
+    "refinement_hidden": 12,
+    "correction_hidden": 7,
+    "dropout": 0.0,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "positional_encoding": "sinusoidal",
+    "weight_tying": true,
+    "linear_bias": true,
+    "output_projection_bias": false,
+    "use_primary": true,
+    "use_secondary": true,
+    "use_refinement": true,
+    "use_correction": true,
+    "gate_mode": "fixed",
+    "gate_fixed": 0.5,
+    "embedding_init_std": 0.2,
+    "linear_init": "xavier_normal",
+    "residual_projection_scale": 0.7071067811865476,
+    "pad_token_id": 0,
+    "target_parameters": 10000,
+    "parameter_tolerance": 0.005
+  },
+  "trainable_parameters": 9989,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 2.716881399154663,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "validation",
+        "loss": 2.701946897506714,
+        "perplexity": 14.90872925591963,
+        "bits_per_token": 3.8980853897782564,
+        "next_token_accuracy": 0.25708984375,
+        "tokens_evaluated": 51200,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.0779,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "shakespeare",
+        "split": "test",
+        "loss": 2.704983253479004,
+        "perplexity": 14.954066259844538,
+        "bits_per_token": 3.902465925481853,
+        "next_token_accuracy": 0.25576171875,
+        "tokens_evaluated": 102400,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.1524,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      }
+    }
+  },
+  "generalization": {
+    "status": "not_applicable",
+    "reason": "natural-language dataset has no separate OOD split"
+  },
+  "gate_analysis": {
+    "status": "inactive",
+    "gate_mode": "fixed",
+    "reason": "adaptive gate is disabled or fixed in this ablation; no learned gate parameters exist",
+    "gate_parameters_present": false,
+    "diagnostics": {
+      "primary_norm": 3.6444597244262695,
+      "secondary_norm": 3.9248478412628174,
+      "refinement_norm": 4.25056266784668,
+      "correction_norm": 2.929316759109497,
+      "hidden_norm": 3.0582520961761475,
+      "gate_mean": 0.5,
+      "gate_var": 0.0,
+      "gate_saturation_pct": 0.0,
+      "primary_secondary_cosine": 0.08461631089448929,
+      "representation_variance": 0.29097044467926025,
+      "secondary_path_active": true,
+      "attention_entropy": 2.9982821941375732
+    },
+    "constant_gate_values": {
+      "mean": 0.5,
+      "std": 0.0,
+      "min": 0.5,
+      "max": 0.5
+    }
+  },
+  "gradient_analysis": {
+    "loss": 2.719207763671875,
+    "supervised_tokens": 2048,
+    "total_grad_norm_l2": 0.4115591173654566,
+    "trainable_parameters": 9989,
+    "parameter_tensors": 31,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings (tied output projection)": {
+        "parameters": 1656,
+        "grad_norm": 0.1753947512389786,
+        "grad_mean_abs": 0.002778786392027629,
+        "grad_max_abs": 0.020394353196024895,
+        "relative_grad_share": 0.42617146319524113,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 144,
+        "grad_norm": 0.077540389239998,
+        "grad_mean_abs": 0.004910271563049819,
+        "grad_max_abs": 0.022824726998806,
+        "relative_grad_share": 0.18840644264270695,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention projections (Q, K, V, O)": {
+        "parameters": 2400,
+        "grad_norm": 0.28881490062221044,
+        "grad_mean_abs": 0.003225191381645042,
+        "grad_max_abs": 0.04594048112630844,
+        "relative_grad_share": 0.7017579940180219,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Primary FFN": {
+        "parameters": 2866,
+        "grad_norm": 0.18538062441681413,
+        "grad_mean_abs": 0.0025097149224732195,
+        "grad_max_abs": 0.02081151306629181,
+        "relative_grad_share": 0.4504349839301451,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Independent feature network (Q)": {
+        "parameters": 1200,
+        "grad_norm": 0.07132820598344003,
+        "grad_mean_abs": 0.001474809618666768,
+        "grad_max_abs": 0.009525109082460403,
+        "relative_grad_share": 0.17331217551451292,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Refinement network (R)": {
+        "parameters": 1188,
+        "grad_norm": 0.087590292097242,
+        "grad_mean_abs": 0.0016849365881848014,
+        "grad_max_abs": 0.018012594431638718,
+        "relative_grad_share": 0.21282554170574602,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Correction network (C)": {
+        "parameters": 535,
+        "grad_norm": 0.045445367111276266,
+        "grad_mean_abs": 0.0014953431751683493,
+        "grad_max_abs": 0.007116304710507393,
+        "relative_grad_share": 0.11042245255599976,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "blocks.0.attention.o_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.23136258960736364,
+        "grad_mean_abs": 0.006175456361638175
+      },
+      {
+        "name": "embed.embedding.weight",
+        "shape": [
+          69,
+          24
+        ],
+        "parameters": 1656,
+        "grad_norm": 0.1753947512389786,
+        "grad_mean_abs": 0.002778786392027629
+      },
+      {
+        "name": "blocks.0.attention.v_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.14826703950141087,
+        "grad_mean_abs": 0.0046315909259849125
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc2.weight",
+        "shape": [
+          24,
+          58
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.14399252832751244,
+        "grad_mean_abs": 0.002849068792386987
+      },
+      {
+        "name": "blocks.0.cdfn.primary.fc1.weight",
+        "shape": [
+          58,
+          24
+        ],
+        "parameters": 1392,
+        "grad_norm": 0.11263541575247521,
+        "grad_mean_abs": 0.002165593635076764
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+        "shape": [
+          24,
+          12
+        ],
+        "parameters": 288,
+        "grad_norm": 0.06726495137691477,
+        "grad_mean_abs": 0.002827107078499264
+      },
+      {
+        "name": "blocks.0.attention.o_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.06414876950045309,
+        "grad_mean_abs": 0.010499941805998484
+      },
+      {
+        "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+        "shape": [
+          12,
+          72
+        ],
+        "parameters": 864,
+        "grad_norm": 0.05485265775623997,
+        "grad_mean_abs": 0.0013072777677465368
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc2.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.05211409936632595,
+        "grad_mean_abs": 0.0015724441036581993
+      },
+      {
+        "name": "blocks.0.cdfn.secondary.fc1.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.04637904856661675,
+        "grad_mean_abs": 0.0013583444265855683
+      },
+      {
+        "name": "blocks.0.attention.v_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.04172739555485801,
+        "grad_mean_abs": 0.0065782709668080015
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.040562005904058215,
+        "grad_mean_abs": 0.006594740475217502
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.0370503414059574,
+        "grad_mean_abs": 0.005168646884461244
+      },
+      {
+        "name": "blocks.0.attention.k_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.03362794095378857,
+        "grad_mean_abs": 0.0009133136934704251
+      },
+      {
+        "name": "blocks.0.cdfn.norm.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.03340437673162053,
+        "grad_mean_abs": 0.0056788120418787
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc2.weight",
+        "shape": [
+          24,
+          7
+        ],
+        "parameters": 168,
+        "grad_norm": 0.031699112417779576,
+        "grad_mean_abs": 0.0018916030724843342
+      },
+      {
+        "name": "blocks.0.cdfn.correction.net.fc1.weight",
+        "shape": [
+          7,
+          48
+        ],
+        "parameters": 336,
+        "grad_norm": 0.03056986525649801,
+        "grad_mean_abs": 0.0012811095941634406
+      },
+      {
+        "name": "blocks.0.attention.q_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.02966142088530049,
+        "grad_mean_abs": 0.0009637615746921963
+      },
+      {
+        "name": "blocks.0.cdfn.norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.027329811733084092,
+        "grad_mean_abs": 0.004520362243056297
+      },
+      {
+        "name": "final_norm.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.02645347965307487,
+        "grad_mean_abs": 0.004092906291286151
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "evaluation_seconds": 0.478
+}

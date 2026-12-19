@@ -1,0 +1,3127 @@
+{
+  "generated_at": "2026-12-19T16:56:37+0530",
+  "datasets": {
+    "names": {
+      "dataset": "names",
+      "kind": "natural_language",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/names_train.jsonl",
+          "exists": true,
+          "samples": 23595,
+          "characters": 145370,
+          "unique_texts": 23595,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 452105,
+          "sha256": "bd818e483a1ebf30f7d6eceed0b9b3d4699f7e9c92795a0ae0b302294791794a",
+          "unique_characters": 26,
+          "top_characters": [
+            {
+              "char": "a",
+              "count": 25720
+            },
+            {
+              "char": "e",
+              "count": 14964
+            },
+            {
+              "char": "n",
+              "count": 13536
+            },
+            {
+              "char": "i",
+              "count": 13221
+            },
+            {
+              "char": "l",
+              "count": 10349
+            },
+            {
+              "char": "r",
+              "count": 9224
+            },
+            {
+              "char": "y",
+              "count": 7135
+            },
+            {
+              "char": "s",
+              "count": 6007
+            },
+            {
+              "char": "h",
+              "count": 5794
+            },
+            {
+              "char": "o",
+              "count": 5743
+            },
+            {
+              "char": "m",
+              "count": 4961
+            },
+            {
+              "char": "d",
+              "count": 4100
+            },
+            {
+              "char": "t",
+              "count": 4069
+            },
+            {
+              "char": "k",
+              "count": 3722
+            },
+            {
+              "char": "c",
+              "count": 2530
+            },
+            {
+              "char": "u",
+              "count": 2316
+            },
+            {
+              "char": "j",
+              "count": 2156
+            },
+            {
+              "char": "v",
+              "count": 1948
+            },
+            {
+              "char": "b",
+              "count": 1927
+            },
+            {
+              "char": "z",
+              "count": 1830
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 145370,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/names_validation.jsonl",
+          "exists": true,
+          "samples": 2949,
+          "characters": 18273,
+          "unique_texts": 2949,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 56610,
+          "sha256": "383c8afe579a8e45971b34a51f4b6865c441437d02bed26bfca6aa811bb4aba2",
+          "unique_characters": 26,
+          "top_characters": [
+            {
+              "char": "a",
+              "count": 3152
+            },
+            {
+              "char": "e",
+              "count": 1946
+            },
+            {
+              "char": "n",
+              "count": 1706
+            },
+            {
+              "char": "i",
+              "count": 1669
+            },
+            {
+              "char": "l",
+              "count": 1314
+            },
+            {
+              "char": "r",
+              "count": 1186
+            },
+            {
+              "char": "y",
+              "count": 919
+            },
+            {
+              "char": "s",
+              "count": 754
+            },
+            {
+              "char": "o",
+              "count": 736
+            },
+            {
+              "char": "h",
+              "count": 686
+            },
+            {
+              "char": "m",
+              "count": 616
+            },
+            {
+              "char": "t",
+              "count": 527
+            },
+            {
+              "char": "d",
+              "count": 477
+            },
+            {
+              "char": "k",
+              "count": 444
+            },
+            {
+              "char": "c",
+              "count": 322
+            },
+            {
+              "char": "u",
+              "count": 279
+            },
+            {
+              "char": "j",
+              "count": 271
+            },
+            {
+              "char": "v",
+              "count": 264
+            },
+            {
+              "char": "b",
+              "count": 251
+            },
+            {
+              "char": "z",
+              "count": 204
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 18273,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/names_test.jsonl",
+          "exists": true,
+          "samples": 2950,
+          "characters": 18191,
+          "unique_texts": 2950,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 56541,
+          "sha256": "52355ac5af92d3b1fc3fa3b8076c3fc5a69e322180414992a1adf9bb76ea1af4",
+          "unique_characters": 26,
+          "top_characters": [
+            {
+              "char": "a",
+              "count": 3129
+            },
+            {
+              "char": "e",
+              "count": 1931
+            },
+            {
+              "char": "n",
+              "count": 1658
+            },
+            {
+              "char": "i",
+              "count": 1633
+            },
+            {
+              "char": "l",
+              "count": 1325
+            },
+            {
+              "char": "r",
+              "count": 1183
+            },
+            {
+              "char": "y",
+              "count": 882
+            },
+            {
+              "char": "s",
+              "count": 766
+            },
+            {
+              "char": "o",
+              "count": 739
+            },
+            {
+              "char": "h",
+              "count": 702
+            },
+            {
+              "char": "m",
+              "count": 603
+            },
+            {
+              "char": "t",
+              "count": 542
+            },
+            {
+              "char": "d",
+              "count": 502
+            },
+            {
+              "char": "k",
+              "count": 451
+            },
+            {
+              "char": "c",
+              "count": 340
+            },
+            {
+              "char": "u",
+              "count": 315
+            },
+            {
+              "char": "j",
+              "count": 256
+            },
+            {
+              "char": "b",
+              "count": 239
+            },
+            {
+              "char": "z",
+              "count": 233
+            },
+            {
+              "char": "v",
+              "count": 213
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 18191,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "empty_samples": 0,
+        "exact_duplicate_texts_in_splits": 0,
+        "cross_split_text_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0
+        },
+        "no_train_test_leakage": true,
+        "sequence_length_rule": "context windows are constructed within each split and never cross split boundaries",
+        "total_samples": 29494,
+        "split_counts": {
+          "train": 23595,
+          "validation": 2949,
+          "test": 2950
+        },
+        "split_ratios": {
+          "train": 0.7999932189597885,
+          "validation": 0.09998643791957686,
+          "test": 0.10002034312063471
+        },
+        "max_name_length": 15,
+        "names_fit_context": true
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/names.json",
+        "vocab_size": 30,
+        "native_unique_chars": 26,
+        "retained_chars": 26,
+        "expanded_beyond_budget": false,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 145370,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 18273,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 18191,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "Lowercase, strip whitespace, remove empty/duplicates before splitting.",
+        "characters": "abcdefghijklmnopqrstuvwxyz"
+      }
+    },
+    "shakespeare": {
+      "dataset": "shakespeare",
+      "kind": "natural_language",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_train.txt",
+          "exists": true,
+          "samples": 1,
+          "characters": 1003854,
+          "unique_texts": 1,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 1003854,
+          "sha256": "a9e24e23a1ec77744dad26844bfd5a09b6e041954e1eef0000e7f24cba6db735",
+          "unique_characters": 65,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 153275
+            },
+            {
+              "char": "e",
+              "count": 85496
+            },
+            {
+              "char": "t",
+              "count": 60384
+            },
+            {
+              "char": "o",
+              "count": 59521
+            },
+            {
+              "char": "a",
+              "count": 49718
+            },
+            {
+              "char": "h",
+              "count": 46390
+            },
+            {
+              "char": "s",
+              "count": 44820
+            },
+            {
+              "char": "r",
+              "count": 44271
+            },
+            {
+              "char": "n",
+              "count": 43817
+            },
+            {
+              "char": "i",
+              "count": 40984
+            },
+            {
+              "char": "\n",
+              "count": 35525
+            },
+            {
+              "char": "l",
+              "count": 30239
+            },
+            {
+              "char": "d",
+              "count": 28462
+            },
+            {
+              "char": "u",
+              "count": 24055
+            },
+            {
+              "char": "m",
+              "count": 19968
+            },
+            {
+              "char": "y",
+              "count": 18400
+            },
+            {
+              "char": ",",
+              "count": 17706
+            },
+            {
+              "char": "w",
+              "count": 15756
+            },
+            {
+              "char": "f",
+              "count": 14305
+            },
+            {
+              "char": "c",
+              "count": 14142
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 1003854,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_validation.txt",
+          "exists": true,
+          "samples": 1,
+          "characters": 55769,
+          "unique_texts": 1,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 55769,
+          "sha256": "2005a733cb87b490f256a123d9dc47073809546e912a45fd9a0eb504f7562f3e",
+          "unique_characters": 60,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 8477
+            },
+            {
+              "char": "e",
+              "count": 4594
+            },
+            {
+              "char": "t",
+              "count": 3327
+            },
+            {
+              "char": "o",
+              "count": 3151
+            },
+            {
+              "char": "a",
+              "count": 2971
+            },
+            {
+              "char": "s",
+              "count": 2400
+            },
+            {
+              "char": "h",
+              "count": 2389
+            },
+            {
+              "char": "r",
+              "count": 2338
+            },
+            {
+              "char": "n",
+              "count": 2296
+            },
+            {
+              "char": "i",
+              "count": 2224
+            },
+            {
+              "char": "\n",
+              "count": 2142
+            },
+            {
+              "char": "l",
+              "count": 1647
+            },
+            {
+              "char": "d",
+              "count": 1395
+            },
+            {
+              "char": "u",
+              "count": 1313
+            },
+            {
+              "char": "m",
+              "count": 1176
+            },
+            {
+              "char": ",",
+              "count": 1160
+            },
+            {
+              "char": "y",
+              "count": 1095
+            },
+            {
+              "char": "w",
+              "count": 905
+            },
+            {
+              "char": "I",
+              "count": 806
+            },
+            {
+              "char": "c",
+              "count": 766
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 55769,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_test.txt",
+          "exists": true,
+          "samples": 1,
+          "characters": 55771,
+          "unique_texts": 1,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 55771,
+          "sha256": "2762f01f8b72c92df265d3f3d1f16606421d6c7d11ae688a065f6a421915e43c",
+          "unique_characters": 60,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 8140
+            },
+            {
+              "char": "e",
+              "count": 4521
+            },
+            {
+              "char": "t",
+              "count": 3298
+            },
+            {
+              "char": "o",
+              "count": 3126
+            },
+            {
+              "char": "a",
+              "count": 2818
+            },
+            {
+              "char": "h",
+              "count": 2531
+            },
+            {
+              "char": "s",
+              "count": 2476
+            },
+            {
+              "char": "n",
+              "count": 2416
+            },
+            {
+              "char": "\n",
+              "count": 2333
+            },
+            {
+              "char": "i",
+              "count": 2329
+            },
+            {
+              "char": "r",
+              "count": 2280
+            },
+            {
+              "char": "d",
+              "count": 1501
+            },
+            {
+              "char": "l",
+              "count": 1453
+            },
+            {
+              "char": "u",
+              "count": 1216
+            },
+            {
+              "char": "m",
+              "count": 1099
+            },
+            {
+              "char": ",",
+              "count": 980
+            },
+            {
+              "char": "y",
+              "count": 953
+            },
+            {
+              "char": "w",
+              "count": 924
+            },
+            {
+              "char": "f",
+              "count": 731
+            },
+            {
+              "char": "c",
+              "count": 715
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 55771,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "empty_samples": 0,
+        "exact_duplicate_texts_in_splits": 0,
+        "cross_split_text_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0
+        },
+        "no_train_test_leakage": true,
+        "sequence_length_rule": "context windows are constructed within each split and never cross split boundaries",
+        "total_samples": 3,
+        "split_counts": {
+          "train": 1,
+          "validation": 1,
+          "test": 1
+        },
+        "split_ratios": {
+          "train": 0.3333333333333333,
+          "validation": 0.3333333333333333,
+          "test": 0.3333333333333333
+        }
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/shakespeare.json",
+        "vocab_size": 69,
+        "native_unique_chars": 65,
+        "retained_chars": 65,
+        "expanded_beyond_budget": true,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 1003854,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 55769,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 55771,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "Preserve case and punctuation; CRLF/CR normalized to LF.",
+        "characters": "\n !$&',-.3:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+      }
+    },
+    "tinystories": {
+      "dataset": "tinystories",
+      "kind": "natural_language",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/tinystories_train.jsonl",
+          "exists": true,
+          "samples": 10000,
+          "characters": 8675930,
+          "unique_texts": 10000,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 8951669,
+          "sha256": "f9dda20064caf9079de5a214df8532eafc17d239df85f71de8fe4bf227bc84ce",
+          "unique_characters": 90,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 1647296
+            },
+            {
+              "char": "e",
+              "count": 828161
+            },
+            {
+              "char": "a",
+              "count": 582066
+            },
+            {
+              "char": "t",
+              "count": 542834
+            },
+            {
+              "char": "o",
+              "count": 451034
+            },
+            {
+              "char": "h",
+              "count": 424471
+            },
+            {
+              "char": "n",
+              "count": 405058
+            },
+            {
+              "char": "i",
+              "count": 375545
+            },
+            {
+              "char": "d",
+              "count": 373640
+            },
+            {
+              "char": "s",
+              "count": 357950
+            },
+            {
+              "char": "r",
+              "count": 315265
+            },
+            {
+              "char": "l",
+              "count": 270573
+            },
+            {
+              "char": "y",
+              "count": 194161
+            },
+            {
+              "char": "m",
+              "count": 171925
+            },
+            {
+              "char": "w",
+              "count": 171871
+            },
+            {
+              "char": "u",
+              "count": 165442
+            },
+            {
+              "char": ".",
+              "count": 159928
+            },
+            {
+              "char": "g",
+              "count": 129474
+            },
+            {
+              "char": "c",
+              "count": 125604
+            },
+            {
+              "char": "p",
+              "count": 122563
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 8675930,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/tinystories_validation.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "characters": 791515,
+          "unique_texts": 1000,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 815167,
+          "sha256": "2af901769ab543c0c11f0ba45ecc0e0cc8c403dcedec3e3c7e360fc7229e9c81",
+          "unique_characters": 79,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 151310
+            },
+            {
+              "char": "e",
+              "count": 75599
+            },
+            {
+              "char": "a",
+              "count": 53294
+            },
+            {
+              "char": "t",
+              "count": 51530
+            },
+            {
+              "char": "o",
+              "count": 40827
+            },
+            {
+              "char": "h",
+              "count": 38533
+            },
+            {
+              "char": "n",
+              "count": 36782
+            },
+            {
+              "char": "i",
+              "count": 34764
+            },
+            {
+              "char": "d",
+              "count": 33984
+            },
+            {
+              "char": "s",
+              "count": 31878
+            },
+            {
+              "char": "r",
+              "count": 28746
+            },
+            {
+              "char": "l",
+              "count": 25396
+            },
+            {
+              "char": "y",
+              "count": 18078
+            },
+            {
+              "char": "m",
+              "count": 16545
+            },
+            {
+              "char": "w",
+              "count": 15930
+            },
+            {
+              "char": "u",
+              "count": 15130
+            },
+            {
+              "char": ".",
+              "count": 13856
+            },
+            {
+              "char": "c",
+              "count": 11654
+            },
+            {
+              "char": "p",
+              "count": 11574
+            },
+            {
+              "char": "g",
+              "count": 11557
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 791515,
+            "unknown_characters": 3,
+            "unknown_rate": 3.79019980669981e-06
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/splits/tinystories_test.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "characters": 800561,
+          "unique_texts": 1000,
+          "duplicate_texts": 0,
+          "empty_samples": 0,
+          "file_bytes": 823806,
+          "sha256": "238c646aed23c6fa5d4469436c279d23f4128f45faa976fcb959b937e5d982fc",
+          "unique_characters": 78,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 152456
+            },
+            {
+              "char": "e",
+              "count": 78278
+            },
+            {
+              "char": "a",
+              "count": 54028
+            },
+            {
+              "char": "t",
+              "count": 51616
+            },
+            {
+              "char": "o",
+              "count": 41130
+            },
+            {
+              "char": "h",
+              "count": 39970
+            },
+            {
+              "char": "n",
+              "count": 37966
+            },
+            {
+              "char": "i",
+              "count": 34866
+            },
+            {
+              "char": "d",
+              "count": 34560
+            },
+            {
+              "char": "s",
+              "count": 33029
+            },
+            {
+              "char": "r",
+              "count": 29538
+            },
+            {
+              "char": "l",
+              "count": 25587
+            },
+            {
+              "char": "w",
+              "count": 16978
+            },
+            {
+              "char": "y",
+              "count": 16799
+            },
+            {
+              "char": "u",
+              "count": 15457
+            },
+            {
+              "char": "m",
+              "count": 15253
+            },
+            {
+              "char": ".",
+              "count": 13673
+            },
+            {
+              "char": "g",
+              "count": 12608
+            },
+            {
+              "char": "p",
+              "count": 12085
+            },
+            {
+              "char": "c",
+              "count": 11815
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 800561,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "empty_samples": 0,
+        "exact_duplicate_texts_in_splits": 0,
+        "cross_split_text_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0
+        },
+        "no_train_test_leakage": true,
+        "sequence_length_rule": "context windows are constructed within each split and never cross split boundaries",
+        "total_samples": 12000,
+        "split_counts": {
+          "train": 10000,
+          "validation": 1000,
+          "test": 1000
+        },
+        "split_ratios": {
+          "train": 0.8333333333333334,
+          "validation": 0.08333333333333333,
+          "test": 0.08333333333333333
+        },
+        "story_length_stats": {
+          "min": 205,
+          "max": 4540,
+          "mean": 867.593,
+          "packing": "stories separated by <EOS> and sampled as contiguous T+1 windows"
+        }
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/tinystories.json",
+        "vocab_size": 94,
+        "native_unique_chars": 90,
+        "retained_chars": 90,
+        "expanded_beyond_budget": true,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 8675930,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 791515,
+            "unknown_characters": 3,
+            "unknown_rate": 3.79019980669981e-06
+          },
+          "test": {
+            "characters": 800561,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "Unicode NFKC, strip; exact duplicate stories removed before splitting.",
+        "characters": "\n !\"$&'*,-.0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡¦©«±»ÂÃâœ̃“”€"
+      }
+    },
+    "arithmetic": {
+      "dataset": "arithmetic",
+      "kind": "synthetic",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/arithmetic_train.jsonl",
+          "exists": true,
+          "samples": 40000,
+          "file_bytes": 3365244,
+          "sha256": "f6d2ba02043fa42b4f14cc6d963fbca190252fddda319aa5c04bc013e08ac1f3",
+          "verification": {
+            "total": 40000,
+            "valid": 40000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "addition": 12284,
+            "multiplication": 12287,
+            "subtraction": 12235,
+            "division": 3194
+          },
+          "unique_characters": 15,
+          "top_characters": [
+            {
+              "char": "=",
+              "count": 40000
+            },
+            {
+              "char": "1",
+              "count": 36551
+            },
+            {
+              "char": "2",
+              "count": 34597
+            },
+            {
+              "char": "4",
+              "count": 32665
+            },
+            {
+              "char": "3",
+              "count": 32261
+            },
+            {
+              "char": "6",
+              "count": 31812
+            },
+            {
+              "char": "5",
+              "count": 31699
+            },
+            {
+              "char": "8",
+              "count": 31118
+            },
+            {
+              "char": "7",
+              "count": 30042
+            },
+            {
+              "char": "9",
+              "count": 29117
+            },
+            {
+              "char": "0",
+              "count": 22117
+            },
+            {
+              "char": "*",
+              "count": 12287
+            },
+            {
+              "char": "+",
+              "count": 12284
+            },
+            {
+              "char": "-",
+              "count": 12235
+            },
+            {
+              "char": "/",
+              "count": 3194
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 391979,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "difficulty_distribution": {
+            "easy": 8581,
+            "medium": 31419
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/arithmetic_validation.jsonl",
+          "exists": true,
+          "samples": 5000,
+          "file_bytes": 420652,
+          "sha256": "4e432b12a0a43a5028b12c4076f8228d6c31633dd322575eaca57da49f894051",
+          "verification": {
+            "total": 5000,
+            "valid": 5000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "addition": 1541,
+            "multiplication": 1523,
+            "subtraction": 1518,
+            "division": 418
+          },
+          "unique_characters": 15,
+          "top_characters": [
+            {
+              "char": "=",
+              "count": 5000
+            },
+            {
+              "char": "1",
+              "count": 4588
+            },
+            {
+              "char": "2",
+              "count": 4284
+            },
+            {
+              "char": "4",
+              "count": 4085
+            },
+            {
+              "char": "6",
+              "count": 4022
+            },
+            {
+              "char": "3",
+              "count": 4017
+            },
+            {
+              "char": "5",
+              "count": 3957
+            },
+            {
+              "char": "8",
+              "count": 3942
+            },
+            {
+              "char": "7",
+              "count": 3691
+            },
+            {
+              "char": "9",
+              "count": 3643
+            },
+            {
+              "char": "0",
+              "count": 2817
+            },
+            {
+              "char": "+",
+              "count": 1541
+            },
+            {
+              "char": "*",
+              "count": 1523
+            },
+            {
+              "char": "-",
+              "count": 1518
+            },
+            {
+              "char": "/",
+              "count": 418
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 49046,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "difficulty_distribution": {
+            "easy": 1043,
+            "medium": 3957
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/arithmetic_test.jsonl",
+          "exists": true,
+          "samples": 5000,
+          "file_bytes": 420549,
+          "sha256": "c5ffb55c78ddb9d43d0c8be5f7bc8f37523151f4b3de1e85e33518efc860e0f6",
+          "verification": {
+            "total": 5000,
+            "valid": 5000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "multiplication": 1523,
+            "addition": 1509,
+            "subtraction": 1580,
+            "division": 388
+          },
+          "unique_characters": 15,
+          "top_characters": [
+            {
+              "char": "=",
+              "count": 5000
+            },
+            {
+              "char": "1",
+              "count": 4541
+            },
+            {
+              "char": "2",
+              "count": 4234
+            },
+            {
+              "char": "3",
+              "count": 4113
+            },
+            {
+              "char": "4",
+              "count": 4092
+            },
+            {
+              "char": "6",
+              "count": 3964
+            },
+            {
+              "char": "5",
+              "count": 3934
+            },
+            {
+              "char": "8",
+              "count": 3867
+            },
+            {
+              "char": "9",
+              "count": 3681
+            },
+            {
+              "char": "7",
+              "count": 3653
+            },
+            {
+              "char": "0",
+              "count": 2844
+            },
+            {
+              "char": "-",
+              "count": 1580
+            },
+            {
+              "char": "*",
+              "count": 1523
+            },
+            {
+              "char": "+",
+              "count": 1509
+            },
+            {
+              "char": "/",
+              "count": 388
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 48923,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "difficulty_distribution": {
+            "medium": 3874,
+            "easy": 1126
+          }
+        },
+        "ood": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/arithmetic_ood.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 172818,
+          "sha256": "edec3f3504d476c5146a9f5eb4015ae3559406f46844bca44666a8c0d9a15ffe",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "addition": 528,
+            "subtraction": 516,
+            "multiplication": 444,
+            "division": 512
+          },
+          "unique_characters": 15,
+          "top_characters": [
+            {
+              "char": "1",
+              "count": 2718
+            },
+            {
+              "char": "2",
+              "count": 2576
+            },
+            {
+              "char": "3",
+              "count": 2530
+            },
+            {
+              "char": "4",
+              "count": 2493
+            },
+            {
+              "char": "5",
+              "count": 2443
+            },
+            {
+              "char": "6",
+              "count": 2393
+            },
+            {
+              "char": "7",
+              "count": 2364
+            },
+            {
+              "char": "8",
+              "count": 2350
+            },
+            {
+              "char": "9",
+              "count": 2302
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "0",
+              "count": 1977
+            },
+            {
+              "char": "+",
+              "count": 528
+            },
+            {
+              "char": "-",
+              "count": 516
+            },
+            {
+              "char": "/",
+              "count": 512
+            },
+            {
+              "char": "*",
+              "count": 444
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 28146,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "difficulty_distribution": {
+            "hard": 1721,
+            "easy": 49,
+            "medium": 230
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "label_verification_all_valid": true,
+        "empty_samples": 0,
+        "duplicate_inputs": 0,
+        "over_context_length": 0,
+        "cross_split_input_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "validation_ood": 0,
+          "test_ood": 0
+        },
+        "cross_split_commutative_group_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "test_ood": 0
+        },
+        "no_train_test_leakage": true,
+        "no_ood_leakage": true,
+        "context_length_limit": 64,
+        "ood": {
+          "samples": 2000,
+          "purpose": "held-out out-of-distribution split never used for training, validation or hyperparameter selection"
+        },
+        "total_train_val_test_samples": 50000,
+        "split_counts": {
+          "train": 40000,
+          "validation": 5000,
+          "test": 5000
+        },
+        "split_ratios": {
+          "train": 0.8,
+          "validation": 0.1,
+          "test": 0.1
+        },
+        "task_distribution_train": {
+          "addition": 12284,
+          "multiplication": 12287,
+          "subtraction": 12235,
+          "division": 3194
+        }
+      },
+      "train_character_frequency": {
+        "2": 34597,
+        "7": 30042,
+        "+": 12284,
+        "9": 29117,
+        "=": 40000,
+        "3": 32261,
+        "6": 31812,
+        "4": 32665,
+        "*": 12287,
+        "5": 31699,
+        "0": 22117,
+        "8": 31118,
+        "1": 36551,
+        "-": 12235,
+        "/": 3194
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/arithmetic.json",
+        "vocab_size": 19,
+        "native_unique_chars": 15,
+        "retained_chars": 15,
+        "expanded_beyond_budget": false,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 391979,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 49046,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 48923,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+        "characters": "*+-/0123456789="
+      }
+    },
+    "sequences": {
+      "dataset": "sequences",
+      "kind": "synthetic",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/sequences_train.jsonl",
+          "exists": true,
+          "samples": 16000,
+          "file_bytes": 1907865,
+          "sha256": "5217ca1e1bc014d4d6a7675fd74571507a2f333a8de9ec39911a8a43caf5d5ad",
+          "verification": {
+            "total": 16000,
+            "valid": 16000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "reverse": 3964,
+            "position": 3999,
+            "copy": 4043,
+            "alternating": 3994
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": "e",
+              "count": 21518
+            },
+            {
+              "char": ":",
+              "count": 19999
+            },
+            {
+              "char": "o",
+              "count": 17611
+            },
+            {
+              "char": "t",
+              "count": 17567
+            },
+            {
+              "char": "r",
+              "count": 17533
+            },
+            {
+              "char": "n",
+              "count": 17487
+            },
+            {
+              "char": "i",
+              "count": 17396
+            },
+            {
+              "char": "=",
+              "count": 16000
+            },
+            {
+              "char": "p",
+              "count": 13661
+            },
+            {
+              "char": "s",
+              "count": 13394
+            },
+            {
+              "char": "a",
+              "count": 13391
+            },
+            {
+              "char": "v",
+              "count": 9685
+            },
+            {
+              "char": "y",
+              "count": 9669
+            },
+            {
+              "char": "l",
+              "count": 9524
+            },
+            {
+              "char": "c",
+              "count": 9510
+            },
+            {
+              "char": "g",
+              "count": 9459
+            },
+            {
+              "char": "1",
+              "count": 6493
+            },
+            {
+              "char": "2",
+              "count": 6218
+            },
+            {
+              "char": "4",
+              "count": 6056
+            },
+            {
+              "char": "3",
+              "count": 6014
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 359919,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "sequence_length": {
+            "min": 3,
+            "max": 12,
+            "mean": 7.498
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/sequences_validation.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 238798,
+          "sha256": "46257ed89ed514fe98e94daf79e4829b47ce284874ecb4385a33a40586bc48f7",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "alternating": 513,
+            "copy": 481,
+            "position": 482,
+            "reverse": 524
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": "e",
+              "count": 2776
+            },
+            {
+              "char": ":",
+              "count": 2482
+            },
+            {
+              "char": "t",
+              "count": 2250
+            },
+            {
+              "char": "n",
+              "count": 2245
+            },
+            {
+              "char": "r",
+              "count": 2242
+            },
+            {
+              "char": "i",
+              "count": 2192
+            },
+            {
+              "char": "o",
+              "count": 2120
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "s",
+              "count": 1744
+            },
+            {
+              "char": "a",
+              "count": 1724
+            },
+            {
+              "char": "p",
+              "count": 1683
+            },
+            {
+              "char": "v",
+              "count": 1254
+            },
+            {
+              "char": "l",
+              "count": 1237
+            },
+            {
+              "char": "g",
+              "count": 1220
+            },
+            {
+              "char": "c",
+              "count": 1212
+            },
+            {
+              "char": "y",
+              "count": 1147
+            },
+            {
+              "char": "3",
+              "count": 818
+            },
+            {
+              "char": "2",
+              "count": 787
+            },
+            {
+              "char": "4",
+              "count": 778
+            },
+            {
+              "char": "w",
+              "count": 774
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 45414,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "sequence_length": {
+            "min": 3,
+            "max": 12,
+            "mean": 7.5795
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/sequences_test.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 238900,
+          "sha256": "92f871f71a00dfc918c4f3f23ba9beac88b2bb203c5aec85a6a1199290e52d8d",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "copy": 476,
+            "position": 519,
+            "reverse": 512,
+            "alternating": 493
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": "e",
+              "count": 2721
+            },
+            {
+              "char": ":",
+              "count": 2519
+            },
+            {
+              "char": "i",
+              "count": 2247
+            },
+            {
+              "char": "t",
+              "count": 2246
+            },
+            {
+              "char": "n",
+              "count": 2237
+            },
+            {
+              "char": "o",
+              "count": 2181
+            },
+            {
+              "char": "r",
+              "count": 2118
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "s",
+              "count": 1755
+            },
+            {
+              "char": "a",
+              "count": 1720
+            },
+            {
+              "char": "p",
+              "count": 1660
+            },
+            {
+              "char": "v",
+              "count": 1226
+            },
+            {
+              "char": "y",
+              "count": 1196
+            },
+            {
+              "char": "c",
+              "count": 1177
+            },
+            {
+              "char": "l",
+              "count": 1161
+            },
+            {
+              "char": "g",
+              "count": 1140
+            },
+            {
+              "char": "1",
+              "count": 808
+            },
+            {
+              "char": "4",
+              "count": 798
+            },
+            {
+              "char": "3",
+              "count": 746
+            },
+            {
+              "char": "7",
+              "count": 742
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 45003,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "sequence_length": {
+            "min": 3,
+            "max": 12,
+            "mean": 7.497
+          }
+        },
+        "ood": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/sequences_ood.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 271760,
+          "sha256": "30c722f959c16143e8139cdecd0a6ea72ce21d2af768dd5209f7b444aa9a4824",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "copy": 500,
+            "reverse": 500,
+            "alternating": 500,
+            "position": 500
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": "e",
+              "count": 3600
+            },
+            {
+              "char": "n",
+              "count": 3245
+            },
+            {
+              "char": "i",
+              "count": 3245
+            },
+            {
+              "char": "o",
+              "count": 3242
+            },
+            {
+              "char": "r",
+              "count": 3180
+            },
+            {
+              "char": "t",
+              "count": 3130
+            },
+            {
+              "char": "a",
+              "count": 2833
+            },
+            {
+              "char": "p",
+              "count": 2727
+            },
+            {
+              "char": "s",
+              "count": 2609
+            },
+            {
+              "char": ":",
+              "count": 2500
+            },
+            {
+              "char": "v",
+              "count": 2324
+            },
+            {
+              "char": "y",
+              "count": 2249
+            },
+            {
+              "char": "g",
+              "count": 2215
+            },
+            {
+              "char": "l",
+              "count": 2189
+            },
+            {
+              "char": "c",
+              "count": 2166
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "1",
+              "count": 1835
+            },
+            {
+              "char": "m",
+              "count": 1822
+            },
+            {
+              "char": "8",
+              "count": 1802
+            },
+            {
+              "char": "2",
+              "count": 1783
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 81008,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "sequence_length": {
+            "min": 13,
+            "max": 24,
+            "mean": 18.4905
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "label_verification_all_valid": true,
+        "empty_samples": 0,
+        "duplicate_inputs": 0,
+        "over_context_length": 0,
+        "cross_split_input_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "validation_ood": 0,
+          "test_ood": 0
+        },
+        "cross_split_commutative_group_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "test_ood": 0
+        },
+        "no_train_test_leakage": true,
+        "no_ood_leakage": true,
+        "context_length_limit": 64,
+        "ood": {
+          "samples": 2000,
+          "purpose": "held-out out-of-distribution split never used for training, validation or hyperparameter selection"
+        },
+        "total_train_val_test_samples": 20000,
+        "split_counts": {
+          "train": 16000,
+          "validation": 2000,
+          "test": 2000
+        },
+        "split_ratios": {
+          "train": 0.8,
+          "validation": 0.1,
+          "test": 0.1
+        },
+        "task_distribution_train": {
+          "reverse": 3964,
+          "position": 3999,
+          "copy": 4043,
+          "alternating": 3994
+        }
+      },
+      "train_character_frequency": {
+        "r": 17533,
+        "e": 21518,
+        "v": 9685,
+        "s": 13394,
+        ":": 19999,
+        "0": 5677,
+        "1": 6493,
+        "5": 5965,
+        "y": 9669,
+        "p": 13661,
+        "8": 5808,
+        "b": 5558,
+        "=": 16000,
+        "o": 17611,
+        "i": 17396,
+        "t": 17567,
+        "n": 17487,
+        "9": 5878,
+        "4": 6056,
+        "h": 5591,
+        "c": 9510,
+        "a": 13391,
+        "w": 5640,
+        "6": 5904,
+        "z": 5501,
+        "d": 5509,
+        "f": 5679,
+        "g": 9459,
+        "3": 6014,
+        "7": 5741,
+        "u": 5571,
+        "k": 5480,
+        "j": 5527,
+        "q": 5775,
+        "m": 5307,
+        "x": 5623,
+        "2": 6218,
+        "l": 9524
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/sequences.json",
+        "vocab_size": 42,
+        "native_unique_chars": 38,
+        "retained_chars": 38,
+        "expanded_beyond_budget": false,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 359919,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 45414,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 45003,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+        "characters": "0123456789:=abcdefghijklmnopqrstuvwxyz"
+      }
+    },
+    "logic": {
+      "dataset": "logic",
+      "kind": "synthetic",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/logic_train.jsonl",
+          "exists": true,
+          "samples": 8000,
+          "file_bytes": 911481,
+          "sha256": "04010f77c74fd52f63b0d7986cfb09c285359194d2116086a48e8f99b8f303e4",
+          "verification": {
+            "total": 8000,
+            "valid": 8000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "logic": 8000
+          },
+          "unique_characters": 13,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 52167
+            },
+            {
+              "char": "N",
+              "count": 23088
+            },
+            {
+              "char": "0",
+              "count": 20154
+            },
+            {
+              "char": "(",
+              "count": 20025
+            },
+            {
+              "char": ")",
+              "count": 20025
+            },
+            {
+              "char": "1",
+              "count": 19988
+            },
+            {
+              "char": "O",
+              "count": 18382
+            },
+            {
+              "char": "R",
+              "count": 14499
+            },
+            {
+              "char": "A",
+              "count": 9643
+            },
+            {
+              "char": "D",
+              "count": 9643
+            },
+            {
+              "char": "=",
+              "count": 8000
+            },
+            {
+              "char": "X",
+              "count": 4754
+            },
+            {
+              "char": "T",
+              "count": 3883
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 224251,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "operations": {
+            "min": 1,
+            "max": 4,
+            "mean": 3.503125
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/logic_validation.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "file_bytes": 113964,
+          "sha256": "84d56f412679edd9b3414320f736655c56e0e0c171ceed3b995253c6b530ecea",
+          "verification": {
+            "total": 1000,
+            "valid": 1000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "logic": 1000
+          },
+          "unique_characters": 13,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 6536
+            },
+            {
+              "char": "N",
+              "count": 2893
+            },
+            {
+              "char": "0",
+              "count": 2573
+            },
+            {
+              "char": "(",
+              "count": 2498
+            },
+            {
+              "char": ")",
+              "count": 2498
+            },
+            {
+              "char": "1",
+              "count": 2465
+            },
+            {
+              "char": "O",
+              "count": 2303
+            },
+            {
+              "char": "R",
+              "count": 1843
+            },
+            {
+              "char": "A",
+              "count": 1195
+            },
+            {
+              "char": "D",
+              "count": 1195
+            },
+            {
+              "char": "=",
+              "count": 1000
+            },
+            {
+              "char": "X",
+              "count": 611
+            },
+            {
+              "char": "T",
+              "count": 460
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 28070,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "operations": {
+            "min": 1,
+            "max": 4,
+            "mean": 3.498
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/logic_test.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "file_bytes": 113893,
+          "sha256": "346858a93fa03ab4292a6422ca4b9a60755470f9768d3bdf15012e2e8e5ed7a6",
+          "verification": {
+            "total": 1000,
+            "valid": 1000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "logic": 1000
+          },
+          "unique_characters": 13,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 6520
+            },
+            {
+              "char": "N",
+              "count": 2804
+            },
+            {
+              "char": "1",
+              "count": 2535
+            },
+            {
+              "char": "(",
+              "count": 2504
+            },
+            {
+              "char": ")",
+              "count": 2504
+            },
+            {
+              "char": "0",
+              "count": 2481
+            },
+            {
+              "char": "O",
+              "count": 2346
+            },
+            {
+              "char": "R",
+              "count": 1858
+            },
+            {
+              "char": "A",
+              "count": 1158
+            },
+            {
+              "char": "D",
+              "count": 1158
+            },
+            {
+              "char": "=",
+              "count": 1000
+            },
+            {
+              "char": "X",
+              "count": 629
+            },
+            {
+              "char": "T",
+              "count": 488
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 27985,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "operations": {
+            "min": 1,
+            "max": 4,
+            "mean": 3.504
+          }
+        },
+        "ood": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/logic_ood.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "file_bytes": 133323,
+          "sha256": "b97ee90830a90eef6dfd3c1e6beb5f42b111dada586b774e23b27741b851d700",
+          "verification": {
+            "total": 1000,
+            "valid": 1000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "logic": 1000
+          },
+          "unique_characters": 13,
+          "top_characters": [
+            {
+              "char": " ",
+              "count": 11553
+            },
+            {
+              "char": "(",
+              "count": 5321
+            },
+            {
+              "char": ")",
+              "count": 5321
+            },
+            {
+              "char": "N",
+              "count": 5172
+            },
+            {
+              "char": "O",
+              "count": 4268
+            },
+            {
+              "char": "1",
+              "count": 3623
+            },
+            {
+              "char": "0",
+              "count": 3609
+            },
+            {
+              "char": "R",
+              "count": 3179
+            },
+            {
+              "char": "A",
+              "count": 2053
+            },
+            {
+              "char": "D",
+              "count": 2053
+            },
+            {
+              "char": "T",
+              "count": 1089
+            },
+            {
+              "char": "X",
+              "count": 1082
+            },
+            {
+              "char": "=",
+              "count": 1000
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 49323,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "operations": {
+            "min": 5,
+            "max": 8,
+            "mean": 6.321
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "label_verification_all_valid": true,
+        "empty_samples": 0,
+        "duplicate_inputs": 0,
+        "over_context_length": 0,
+        "cross_split_input_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "validation_ood": 0,
+          "test_ood": 0
+        },
+        "cross_split_commutative_group_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "test_ood": 0
+        },
+        "no_train_test_leakage": true,
+        "no_ood_leakage": true,
+        "context_length_limit": 64,
+        "ood": {
+          "samples": 1000,
+          "purpose": "held-out out-of-distribution split never used for training, validation or hyperparameter selection"
+        },
+        "total_train_val_test_samples": 10000,
+        "split_counts": {
+          "train": 8000,
+          "validation": 1000,
+          "test": 1000
+        },
+        "split_ratios": {
+          "train": 0.8,
+          "validation": 0.1,
+          "test": 0.1
+        },
+        "task_distribution_train": {
+          "logic": 8000
+        }
+      },
+      "train_character_frequency": {
+        "0": 20154,
+        " ": 52167,
+        "O": 18382,
+        "R": 14499,
+        "(": 20025,
+        "1": 19988,
+        "X": 4754,
+        ")": 20025,
+        "=": 8000,
+        "N": 23088,
+        "T": 3883,
+        "A": 9643,
+        "D": 9643
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/logic.json",
+        "vocab_size": 17,
+        "native_unique_chars": 13,
+        "retained_chars": 13,
+        "expanded_beyond_budget": false,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 224251,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 28070,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 27985,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+        "characters": " ()01=ADNORTX"
+      }
+    },
+    "patterns": {
+      "dataset": "patterns",
+      "kind": "synthetic",
+      "splits": {
+        "train": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/patterns_train.jsonl",
+          "exists": true,
+          "samples": 16000,
+          "file_bytes": 3515683,
+          "sha256": "cb1563cf1dd6c437d453eb8d80ccdbd0f1ba8856488f9fad9ca0ce840e28a373",
+          "verification": {
+            "total": 16000,
+            "valid": 16000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "fibonacci_like": 3264,
+            "alternating_two_streams": 5983,
+            "arithmetic_progression": 4380,
+            "geometric_progression": 111,
+            "repeating_sequence": 2017,
+            "alphabetical_progression": 245
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": ",",
+              "count": 75678
+            },
+            {
+              "char": "1",
+              "count": 35591
+            },
+            {
+              "char": "2",
+              "count": 24578
+            },
+            {
+              "char": "3",
+              "count": 22686
+            },
+            {
+              "char": "4",
+              "count": 22385
+            },
+            {
+              "char": "5",
+              "count": 21761
+            },
+            {
+              "char": "6",
+              "count": 20775
+            },
+            {
+              "char": "7",
+              "count": 19053
+            },
+            {
+              "char": "8",
+              "count": 16222
+            },
+            {
+              "char": "=",
+              "count": 16000
+            },
+            {
+              "char": "0",
+              "count": 14567
+            },
+            {
+              "char": "9",
+              "count": 14531
+            },
+            {
+              "char": "m",
+              "count": 81
+            },
+            {
+              "char": "n",
+              "count": 80
+            },
+            {
+              "char": "q",
+              "count": 80
+            },
+            {
+              "char": "p",
+              "count": 75
+            },
+            {
+              "char": "o",
+              "count": 75
+            },
+            {
+              "char": "k",
+              "count": 73
+            },
+            {
+              "char": "j",
+              "count": 72
+            },
+            {
+              "char": "i",
+              "count": 72
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 305265,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "validation": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/patterns_validation.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 441008,
+          "sha256": "84cf28395700a6e87494edf5401875d5c54e99f76e31fed6a68d2fe7abb2f021",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "fibonacci_like": 413,
+            "repeating_sequence": 223,
+            "alternating_two_streams": 770,
+            "arithmetic_progression": 556,
+            "geometric_progression": 13,
+            "alphabetical_progression": 25
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": ",",
+              "count": 9371
+            },
+            {
+              "char": "1",
+              "count": 4392
+            },
+            {
+              "char": "2",
+              "count": 3108
+            },
+            {
+              "char": "3",
+              "count": 2928
+            },
+            {
+              "char": "5",
+              "count": 2859
+            },
+            {
+              "char": "4",
+              "count": 2749
+            },
+            {
+              "char": "6",
+              "count": 2576
+            },
+            {
+              "char": "7",
+              "count": 2458
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "8",
+              "count": 2000
+            },
+            {
+              "char": "9",
+              "count": 1864
+            },
+            {
+              "char": "0",
+              "count": 1797
+            },
+            {
+              "char": "j",
+              "count": 11
+            },
+            {
+              "char": "m",
+              "count": 11
+            },
+            {
+              "char": "i",
+              "count": 10
+            },
+            {
+              "char": "l",
+              "count": 10
+            },
+            {
+              "char": "k",
+              "count": 8
+            },
+            {
+              "char": "g",
+              "count": 7
+            },
+            {
+              "char": "n",
+              "count": 7
+            },
+            {
+              "char": "o",
+              "count": 7
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 38254,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "test": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/patterns_test.jsonl",
+          "exists": true,
+          "samples": 2000,
+          "file_bytes": 439826,
+          "sha256": "f6860bb9ed44d3daf877eca4a0ba9bbfc632218f43ca93c74426ff53ab501ef2",
+          "verification": {
+            "total": 2000,
+            "valid": 2000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "fibonacci_like": 383,
+            "alternating_two_streams": 747,
+            "repeating_sequence": 260,
+            "arithmetic_progression": 564,
+            "geometric_progression": 16,
+            "alphabetical_progression": 30
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": ",",
+              "count": 9463
+            },
+            {
+              "char": "1",
+              "count": 4620
+            },
+            {
+              "char": "2",
+              "count": 3105
+            },
+            {
+              "char": "4",
+              "count": 2765
+            },
+            {
+              "char": "3",
+              "count": 2761
+            },
+            {
+              "char": "5",
+              "count": 2628
+            },
+            {
+              "char": "6",
+              "count": 2550
+            },
+            {
+              "char": "7",
+              "count": 2309
+            },
+            {
+              "char": "8",
+              "count": 2047
+            },
+            {
+              "char": "=",
+              "count": 2000
+            },
+            {
+              "char": "9",
+              "count": 1796
+            },
+            {
+              "char": "0",
+              "count": 1786
+            },
+            {
+              "char": "h",
+              "count": 12
+            },
+            {
+              "char": "n",
+              "count": 12
+            },
+            {
+              "char": "k",
+              "count": 11
+            },
+            {
+              "char": "t",
+              "count": 11
+            },
+            {
+              "char": "j",
+              "count": 10
+            },
+            {
+              "char": "p",
+              "count": 10
+            },
+            {
+              "char": "d",
+              "count": 9
+            },
+            {
+              "char": "e",
+              "count": 9
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 38004,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "ood": {
+          "path": "/home/dell/Desktop/ultron/datasets/synthetic/patterns_ood.jsonl",
+          "exists": true,
+          "samples": 1000,
+          "file_bytes": 224806,
+          "sha256": "a92dba674d96ff0482190dac52414303ddf5dc11205171f2489079ba93e1c4c8",
+          "verification": {
+            "total": 1000,
+            "valid": 1000,
+            "invalid": 0,
+            "errors": []
+          },
+          "duplicate_inputs": 0,
+          "empty_samples": 0,
+          "over_context_length": 0,
+          "task_distribution": {
+            "alternating_two_streams": 288,
+            "fibonacci_like": 272,
+            "arithmetic_progression": 188,
+            "repeating_sequence": 176,
+            "alphabetical_progression": 55,
+            "geometric_progression": 21
+          },
+          "unique_characters": 38,
+          "top_characters": [
+            {
+              "char": ",",
+              "count": 7045
+            },
+            {
+              "char": "1",
+              "count": 3624
+            },
+            {
+              "char": "2",
+              "count": 3301
+            },
+            {
+              "char": "3",
+              "count": 2298
+            },
+            {
+              "char": "4",
+              "count": 2006
+            },
+            {
+              "char": "5",
+              "count": 1999
+            },
+            {
+              "char": "6",
+              "count": 1890
+            },
+            {
+              "char": "7",
+              "count": 1877
+            },
+            {
+              "char": "8",
+              "count": 1722
+            },
+            {
+              "char": "0",
+              "count": 1694
+            },
+            {
+              "char": "9",
+              "count": 1662
+            },
+            {
+              "char": "=",
+              "count": 1000
+            },
+            {
+              "char": "p",
+              "count": 28
+            },
+            {
+              "char": "m",
+              "count": 27
+            },
+            {
+              "char": "j",
+              "count": 26
+            },
+            {
+              "char": "n",
+              "count": 26
+            },
+            {
+              "char": "k",
+              "count": 25
+            },
+            {
+              "char": "q",
+              "count": 24
+            },
+            {
+              "char": "l",
+              "count": 24
+            },
+            {
+              "char": "s",
+              "count": 24
+            }
+          ],
+          "unknown_token_rate": {
+            "characters": 30606,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        }
+      },
+      "checks": {
+        "all_splits_exist": true,
+        "label_verification_all_valid": true,
+        "empty_samples": 0,
+        "duplicate_inputs": 0,
+        "over_context_length": 0,
+        "cross_split_input_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "validation_ood": 0,
+          "test_ood": 0
+        },
+        "cross_split_commutative_group_overlap": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0,
+          "train_ood": 0,
+          "test_ood": 0
+        },
+        "no_train_test_leakage": true,
+        "no_ood_leakage": true,
+        "context_length_limit": 64,
+        "ood": {
+          "samples": 1000,
+          "purpose": "held-out out-of-distribution split never used for training, validation or hyperparameter selection"
+        },
+        "total_train_val_test_samples": 20000,
+        "split_counts": {
+          "train": 16000,
+          "validation": 2000,
+          "test": 2000
+        },
+        "split_ratios": {
+          "train": 0.8,
+          "validation": 0.1,
+          "test": 0.1
+        },
+        "task_distribution_train": {
+          "fibonacci_like": 3264,
+          "alternating_two_streams": 5983,
+          "arithmetic_progression": 4380,
+          "geometric_progression": 111,
+          "repeating_sequence": 2017,
+          "alphabetical_progression": 245
+        }
+      },
+      "train_character_frequency": {
+        "1": 35591,
+        "6": 20775,
+        ",": 75678,
+        "3": 22686,
+        "9": 14531,
+        "2": 24578,
+        "4": 22385,
+        "=": 16000,
+        "0": 14567,
+        "5": 21761,
+        "8": 16222,
+        "7": 19053,
+        "p": 75,
+        "o": 75,
+        "n": 80,
+        "m": 81,
+        "l": 69,
+        "e": 52,
+        "d": 37,
+        "c": 28,
+        "b": 24,
+        "a": 17,
+        "j": 72,
+        "k": 73,
+        "w": 42,
+        "t": 61,
+        "q": 80,
+        "h": 62,
+        "s": 65,
+        "r": 71,
+        "u": 63,
+        "v": 52,
+        "x": 27,
+        "y": 23,
+        "g": 62,
+        "i": 72,
+        "f": 57,
+        "z": 18
+      },
+      "tokenizer": {
+        "path": "/home/dell/Desktop/ultron/datasets/processed/tokenizers/patterns.json",
+        "vocab_size": 42,
+        "native_unique_chars": 38,
+        "retained_chars": 38,
+        "expanded_beyond_budget": false,
+        "max_vocab_size_requested": 64,
+        "coverage_of_training_characters": 1.0,
+        "split_unknown_rates": {
+          "train": {
+            "characters": 305265,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "validation": {
+            "characters": 38254,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          },
+          "test": {
+            "characters": 38004,
+            "unknown_characters": 0,
+            "unknown_rate": 0.0
+          }
+        },
+        "normalization": "task-specific canonical preprocessing in data/preprocess.py",
+        "characters": ",0123456789=abcdefghijklmnopqrstuvwxyz"
+      }
+    }
+  }
+}

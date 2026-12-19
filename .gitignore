@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Scratch / logs
+logs/tensorboard/
+*.tmp
+.DS_Store
+
+# Large raw downloads (reproducible via `python main.py download`)
+datasets/raw/*
+!datasets/raw/.gitkeep
+
+# Nested git metadata of the cloned external baseline (code and license stay tracked)
+external/nanoGPT/.git/

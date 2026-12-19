@@ -1,0 +1,24 @@
+{
+  "schema": "ultron-checkpoint-v1",
+  "saved_at": "2026-12-19T16:47:05+0530",
+  "step": 250,
+  "model_name": "nanogpt",
+  "model_config": {
+    "vocab_size": 69,
+    "block_size": 64,
+    "n_layer": 4,
+    "n_head": 1,
+    "n_embd": 13,
+    "dropout": 0.0,
+    "bias": false,
+    "target_parameters": 10000
+  },
+  "num_trainable_parameters": 9958,
+  "best_val_loss": 3.1489821338653563,
+  "extra": {
+    "dataset": "shakespeare",
+    "seed": 42,
+    "profile": "quick",
+    "run_id": "primary_research_A_shakespeare_nanogpt_seed42"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "chars": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "special_tokens": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>"
+  ],
+  "id_to_token": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "<UNK>",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "token_to_id": {
+    "<PAD>": 0,
+    "<BOS>": 1,
+    "<EOS>": 2,
+    "<UNK>": 3,
+    "a": 4,
+    "b": 5,
+    "c": 6,
+    "d": 7,
+    "e": 8,
+    "f": 9,
+    "g": 10,
+    "h": 11,
+    "i": 12,
+    "j": 13,
+    "k": 14,
+    "l": 15,
+    "m": 16,
+    "n": 17,
+    "o": 18,
+    "p": 19,
+    "q": 20,
+    "r": 21,
+    "s": 22,
+    "t": 23,
+    "u": 24,
+    "v": 25,
+    "w": 26,
+    "x": 27,
+    "y": 28,
+    "z": 29
+  },
+  "metadata": {
+    "dataset": "names",
+    "built_from": "training split only",
+    "normalization": "Lowercase, strip whitespace, remove empty/duplicates before splitting.",
+    "special_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<EOS>",
+      "<UNK>"
+    ],
+    "max_vocab_size_requested": 64,
+    "native_unique_chars": 26,
+    "retained_chars": 26,
+    "expanded_beyond_budget": false,
+    "coverage_of_training_characters": 1.0,
+    "total_training_characters": 145370,
+    "top_character_frequencies": [
+      {
+        "char": "a",
+        "count": 25720
+      },
+      {
+        "char": "e",
+        "count": 14964
+      },
+      {
+        "char": "n",
+        "count": 13536
+      },
+      {
+        "char": "i",
+        "count": 13221
+      },
+      {
+        "char": "l",
+        "count": 10349
+      },
+      {
+        "char": "r",
+        "count": 9224
+      },
+      {
+        "char": "y",
+        "count": 7135
+      },
+      {
+        "char": "s",
+        "count": 6007
+      },
+      {
+        "char": "h",
+        "count": 5794
+      },
+      {
+        "char": "o",
+        "count": 5743
+      },
+      {
+        "char": "m",
+        "count": 4961
+      },
+      {
+        "char": "d",
+        "count": 4100
+      },
+      {
+        "char": "t",
+        "count": 4069
+      },
+      {
+        "char": "k",
+        "count": 3722
+      },
+      {
+        "char": "c",
+        "count": 2530
+      },
+      {
+        "char": "u",
+        "count": 2316
+      },
+      {
+        "char": "j",
+        "count": 2156
+      },
+      {
+        "char": "v",
+        "count": 1948
+      },
+      {
+        "char": "b",
+        "count": 1927
+      },
+      {
+        "char": "z",
+        "count": 1830
+      }
+    ],
+    "unmapped_characters": [],
+    "training_unknown_rate": 0.0,
+    "split_unknown_rates": {
+      "train": {
+        "characters": 145370,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "validation": {
+        "characters": 18273,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "characters": 18191,
+        "unknown_characters": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "vocab_size": 30,
+    "expanded_beyond_target": false
+  }
+}

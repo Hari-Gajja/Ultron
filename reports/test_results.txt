@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/dell/Desktop/ultron
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, huggingface_hub-2.8.0
+collected 83 items
+
+tests/test_ablations_and_stats.py ......                                 [  7%]
+tests/test_architecture.py ..........                                    [ 19%]
+tests/test_baselines.py ......                                           [ 26%]
+tests/test_cdfn_ablations.py .......                                     [ 34%]
+tests/test_cli.py ......                                                 [ 42%]
+tests/test_data.py ......                                                [ 49%]
+tests/test_evaluation.py ........                                        [ 59%]
+tests/test_inference.py ......                                           [ 66%]
+tests/test_initialization.py ....                                        [ 71%]
+tests/test_parameter_count.py ......                                     [ 78%]
+tests/test_tokenizer.py .......                                          [ 86%]
+tests/test_training.py ........                                          [ 96%]
+tests/test_visualization.py ...                                          [100%]
+
+=============================== warnings summary ===============================
+tests/test_ablations_and_stats.py::test_paired_stats_guards_small_n_and_computes_effect
+  /home/dell/Desktop/ultron/.venv/lib/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:431: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+    return hypotest_fun_in(*args, **kwds)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 83 passed, 1 warning in 8.74s =========================

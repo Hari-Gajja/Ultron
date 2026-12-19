@@ -1,0 +1,1731 @@
+{
+  "schema": "ultron-run-record-v1",
+  "status": "ok",
+  "run_id": "primary_quick_A_arithmetic_ultron_seed42",
+  "model_name": "ultron",
+  "dataset": "arithmetic",
+  "seed": 42,
+  "profile": "quick",
+  "parameter_matched": true,
+  "ablation_overrides": {},
+  "run_seconds": 13.615,
+  "trainable_parameters": 10002,
+  "model_build": {
+    "config": {
+      "vocab_size": 19,
+      "context_length": 64,
+      "embedding_dimension": 24,
+      "attention_heads": 2,
+      "head_dimension": 12,
+      "transformer_blocks": 1,
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 23,
+      "correction_hidden": 8,
+      "dropout": 0.0,
+      "activation": "gelu",
+      "normalization": "layernorm",
+      "positional_encoding": "sinusoidal",
+      "weight_tying": true,
+      "linear_bias": true,
+      "output_projection_bias": false,
+      "use_primary": true,
+      "use_secondary": true,
+      "use_refinement": true,
+      "use_correction": true,
+      "gate_mode": "adaptive",
+      "gate_fixed": 0.5,
+      "embedding_init_std": 0.2,
+      "linear_init": "xavier_normal",
+      "residual_projection_scale": 0.7071067811865476,
+      "target_parameters": 10000,
+      "parameter_tolerance": 0.005
+    },
+    "natural_parameters": 8935,
+    "target_parameters": 10000,
+    "tolerance": 0.005,
+    "parameter_matched": true,
+    "default_hidden": {
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 12,
+      "correction_hidden": 8
+    },
+    "tuned": true,
+    "hidden": {
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 23,
+      "correction_hidden": 8
+    },
+    "final_parameters": 10002,
+    "deviation_from_target": 0.0002,
+    "within_tolerance": true,
+    "selection": "within_tolerance",
+    "l1_hidden_change": 11,
+    "hidden_deltas": {
+      "primary_ffn_hidden": 0,
+      "secondary_ffn_hidden": 0,
+      "refinement_hidden": 11,
+      "correction_hidden": 0
+    },
+    "active_hidden_terms": {
+      "coefficients": {
+        "primary_ffn_hidden": 49,
+        "secondary_ffn_hidden": 49,
+        "refinement_hidden": 97,
+        "correction_hidden": 73
+      },
+      "constant_parameters": 3169
+    },
+    "verified_actual_parameters": 10002,
+    "run_id": "primary_quick_A_arithmetic_ultron_seed42",
+    "model_name": "ultron",
+    "dataset": "arithmetic",
+    "seed": 42,
+    "profile": "quick",
+    "tokenizer_vocab_size": 19,
+    "ablation_overrides": {},
+    "fixed_hidden": [],
+    "actual_parameters": 10002,
+    "model_config_resolved": {
+      "vocab_size": 19,
+      "context_length": 64,
+      "embedding_dimension": 24,
+      "attention_heads": 2,
+      "head_dimension": 12,
+      "transformer_blocks": 1,
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 23,
+      "correction_hidden": 8,
+      "dropout": 0.0,
+      "activation": "gelu",
+      "normalization": "layernorm",
+      "positional_encoding": "sinusoidal",
+      "weight_tying": true,
+      "linear_bias": true,
+      "output_projection_bias": false,
+      "use_primary": true,
+      "use_secondary": true,
+      "use_refinement": true,
+      "use_correction": true,
+      "gate_mode": "adaptive",
+      "gate_fixed": 0.5,
+      "embedding_init_std": 0.2,
+      "linear_init": "xavier_normal",
+      "residual_projection_scale": 0.7071067811865476,
+      "pad_token_id": 0,
+      "target_parameters": 10000,
+      "parameter_tolerance": 0.005
+    }
+  },
+  "model_build_path": "/home/dell/Desktop/ultron/results/training/primary_quick_A_arithmetic_ultron_seed42_model_build.json",
+  "train_summary": {
+    "schema": "ultron-training-summary-v1",
+    "run_id": "primary_quick_A_arithmetic_ultron_seed42",
+    "model_name": "ultron",
+    "dataset": "arithmetic",
+    "seed": 42,
+    "profile": "quick",
+    "status": "completed",
+    "requested_steps": 500,
+    "start_step": 0,
+    "steps_completed": 500,
+    "trained_steps_this_run": 500,
+    "trainable_parameters": 10002,
+    "batch_size": 32,
+    "context_length": 64,
+    "wall_time_seconds": 7.8507,
+    "ms_per_step": 15.7014,
+    "tokens_seen": 1024000,
+    "supervised_tokens": 67721,
+    "tokens_per_second": 130434.49,
+    "final_train_loss": 2.0525951290130617,
+    "best_val_loss": 2.070219128402238,
+    "best_val_perplexity": 7.926559861955352,
+    "last_eval": {
+      "step": 500,
+      "loss": 2.070219128402238,
+      "perplexity": 7.926559861955352,
+      "tokens": 3104,
+      "batches": 25,
+      "accuracy": 0.30927835051546393,
+      "seconds": 0.1145
+    },
+    "nonfinite_events": 0,
+    "oom_batch_halvings": 0,
+    "hardware": {
+      "timestamp": "2026-12-19T16:44:21+0530",
+      "hostname": "dell-Vostro-3520",
+      "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+      "system": "Linux",
+      "release": "7.0.0-48-generic",
+      "machine": "x86_64",
+      "processor": "",
+      "python_version": "3.14.6",
+      "python_executable": "/home/dell/Desktop/ultron/.venv/bin/python",
+      "logical_cpu_count": 8,
+      "physical_cpu_count": 6,
+      "torch_version": "2.10.0+cpu",
+      "torch_cuda_version": null,
+      "cuda_available": false,
+      "cuda_device_count": 0,
+      "gpu_name": null,
+      "device_used": "cpu",
+      "torch_num_threads": 4,
+      "ram_total_bytes": 15906635776,
+      "ram_available_bytes": 6837985280,
+      "ram_total_gb": 14.81,
+      "project_root": "/home/dell/Desktop/ultron",
+      "nanoGPT_commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+      "package_versions": {
+        "torch": "2.10.0+cpu",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "pandas": "3.1.2",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "PyYAML": "6.0.5",
+        "requests": "2.34.2",
+        "tqdm": "4.70.2",
+        "datasets": "5.2.0",
+        "psutil": "7.2.2",
+        "pytest": "9.2.0",
+        "tensorboard": "2.22.0"
+      }
+    },
+    "training_config": {
+      "run_id": "primary_quick_A_arithmetic_ultron_seed42",
+      "dataset": "arithmetic",
+      "model_name": "ultron",
+      "seed": 42,
+      "profile": "quick",
+      "max_steps": 500,
+      "batch_size": 32,
+      "context_length": 64,
+      "lr": 0.001,
+      "minimum_lr": 0.0001,
+      "weight_decay": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "warmup_steps": 50,
+      "gradient_clipping": 1.0,
+      "evaluation_interval": 100,
+      "logging_interval": 25,
+      "checkpointing_interval": 250,
+      "precision": "fp32",
+      "device": "auto",
+      "threads": null,
+      "max_eval_batches": 25,
+      "max_test_batches": 50,
+      "eval_batch_size": 32,
+      "early_stopping_patience": null,
+      "save_checkpoints": true,
+      "checkpoint_dir": "checkpoints",
+      "log_dir": "logs",
+      "results_dir": "results/training",
+      "resume_from": null,
+      "max_wall_time_seconds": null,
+      "tensorboard": true
+    },
+    "model_config": {
+      "vocab_size": 19,
+      "context_length": 64,
+      "embedding_dimension": 24,
+      "attention_heads": 2,
+      "head_dimension": 12,
+      "transformer_blocks": 1,
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 23,
+      "correction_hidden": 8,
+      "dropout": 0.0,
+      "activation": "gelu",
+      "normalization": "layernorm",
+      "positional_encoding": "sinusoidal",
+      "weight_tying": true,
+      "linear_bias": true,
+      "output_projection_bias": false,
+      "use_primary": true,
+      "use_secondary": true,
+      "use_refinement": true,
+      "use_correction": true,
+      "gate_mode": "adaptive",
+      "gate_fixed": 0.5,
+      "embedding_init_std": 0.2,
+      "linear_init": "xavier_normal",
+      "residual_projection_scale": 0.7071067811865476,
+      "pad_token_id": 0,
+      "target_parameters": 10000,
+      "parameter_tolerance": 0.005
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "eps": 1e-08,
+      "decayed_parameters": 9552,
+      "no_decay_parameters": 450,
+      "num_optimizers": 1,
+      "num_param_groups": 2,
+      "current_lr": 0.00010001096618257237,
+      "all_trainable_parameters_in_optimizer": true,
+      "trainable_parameters": 10002
+    },
+    "scheduler": {
+      "base_lr": 0.001,
+      "minimum_lr": 0.0001,
+      "warmup_steps": 50,
+      "max_steps": 500
+    },
+    "checkpoints": {
+      "best": "checkpoints/primary_quick_A_arithmetic_ultron_seed42_best.pt",
+      "latest": "checkpoints/primary_quick_A_arithmetic_ultron_seed42_latest.pt"
+    },
+    "log_jsonl": "logs/primary_quick_A_arithmetic_ultron_seed42.jsonl",
+    "history_csv": "results/training/primary_quick_A_arithmetic_ultron_seed42_history.csv",
+    "resumed": false,
+    "resumed_from": null
+  },
+  "checkpoint_path": "checkpoints/primary_quick_A_arithmetic_ultron_seed42_best.pt",
+  "evaluation": {
+    "schema": "ultron-evaluation-v1",
+    "run_id": "primary_quick_A_arithmetic_ultron_seed42",
+    "checkpoint": "checkpoints/primary_quick_A_arithmetic_ultron_seed42_best.pt",
+    "model_name": "ultron",
+    "dataset": "arithmetic",
+    "seed": 42,
+    "model_config": {
+      "vocab_size": 19,
+      "context_length": 64,
+      "embedding_dimension": 24,
+      "attention_heads": 2,
+      "head_dimension": 12,
+      "transformer_blocks": 1,
+      "primary_ffn_hidden": 58,
+      "secondary_ffn_hidden": 24,
+      "refinement_hidden": 23,
+      "correction_hidden": 8,
+      "dropout": 0.0,
+      "activation": "gelu",
+      "normalization": "layernorm",
+      "positional_encoding": "sinusoidal",
+      "weight_tying": true,
+      "linear_bias": true,
+      "output_projection_bias": false,
+      "use_primary": true,
+      "use_secondary": true,
+      "use_refinement": true,
+      "use_correction": true,
+      "gate_mode": "adaptive",
+      "gate_fixed": 0.5,
+      "embedding_init_std": 0.2,
+      "linear_init": "xavier_normal",
+      "residual_projection_scale": 0.7071067811865476,
+      "pad_token_id": 0,
+      "target_parameters": 10000,
+      "parameter_tolerance": 0.005
+    },
+    "trainable_parameters": 10002,
+    "checkpoint_step": 500,
+    "ckpt_best_val_loss": 2.070219128402238,
+    "eval_batch_size": 32,
+    "context_length": 64,
+    "splits": {
+      "validation": {
+        "perplexity": {
+          "dataset": "arithmetic",
+          "split": "validation",
+          "loss": 2.0637431920131792,
+          "perplexity": 7.875393817345964,
+          "bits_per_token": 2.9773520687857737,
+          "next_token_accuracy": 0.3099688473520249,
+          "tokens_evaluated": 3210,
+          "batches_evaluated": 25,
+          "eval_seconds": 0.0913,
+          "batch_size": 32,
+          "max_batches": 25,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        },
+        "accuracy": {
+          "split": "arithmetic_validation",
+          "samples_evaluated": 5000,
+          "total_available": 5000,
+          "exact_match_accuracy": 0.003,
+          "macro_task_accuracy": 0.00549920979665848,
+          "per_task": {
+            "addition": {
+              "samples": 1541,
+              "correct": 2,
+              "accuracy": 0.0012978585334198572
+            },
+            "multiplication": {
+              "samples": 1523,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "subtraction": {
+              "samples": 1518,
+              "correct": 6,
+              "accuracy": 0.003952569169960474
+            },
+            "division": {
+              "samples": 418,
+              "correct": 7,
+              "accuracy": 0.01674641148325359
+            }
+          },
+          "eos_hit_rate": 1.0,
+          "empty_prediction_rate": 0.0,
+          "mean_generated_tokens": 3.2512,
+          "max_new_tokens": 7,
+          "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+          "examples": [
+            {
+              "input": "93+56=",
+              "target": "149",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "56+93=",
+              "target": "149",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "82+4=",
+              "target": "86",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "4+82=",
+              "target": "86",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "9*84=",
+              "target": "756",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "84*9=",
+              "target": "756",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "45*1=",
+              "target": "45",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "1*45=",
+              "target": "45",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "943+9=",
+              "target": "952",
+              "prediction": "166",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "9+943=",
+              "target": "952",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "4+943=",
+              "target": "947",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "943+4=",
+              "target": "947",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "904*2=",
+              "target": "1808",
+              "prediction": "11110",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "2*904=",
+              "target": "1808",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "842*5=",
+              "target": "4210",
+              "prediction": "111100",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "5*842=",
+              "target": "4210",
+              "prediction": "14",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "23*5=",
+              "target": "115",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "5*23=",
+              "target": "115",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "83+88=",
+              "target": "171",
+              "prediction": "111",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "88+83=",
+              "target": "171",
+              "prediction": "111",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "3+34=",
+              "target": "37",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "34+3=",
+              "target": "37",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "4*933=",
+              "target": "3732",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "933*4=",
+              "target": "3732",
+              "prediction": "11110",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "8+75=",
+              "target": "83",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            }
+          ]
+        }
+      },
+      "test": {
+        "perplexity": {
+          "dataset": "arithmetic",
+          "split": "test",
+          "loss": 2.042817866536261,
+          "perplexity": 7.712310871031906,
+          "bits_per_token": 2.947163205491236,
+          "next_token_accuracy": 0.3109728335103961,
+          "tokens_evaluated": 6589,
+          "batches_evaluated": 50,
+          "eval_seconds": 0.1588,
+          "batch_size": 32,
+          "max_batches": 50,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        },
+        "accuracy": {
+          "split": "arithmetic_test",
+          "samples_evaluated": 5000,
+          "total_available": 5000,
+          "exact_match_accuracy": 0.0018,
+          "macro_task_accuracy": 0.0028972463448894694,
+          "per_task": {
+            "multiplication": {
+              "samples": 1523,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "addition": {
+              "samples": 1509,
+              "correct": 2,
+              "accuracy": 0.0013253810470510272
+            },
+            "subtraction": {
+              "samples": 1580,
+              "correct": 4,
+              "accuracy": 0.002531645569620253
+            },
+            "division": {
+              "samples": 388,
+              "correct": 3,
+              "accuracy": 0.007731958762886598
+            }
+          },
+          "eos_hit_rate": 1.0,
+          "empty_prediction_rate": 0.0,
+          "mean_generated_tokens": 3.2362,
+          "max_new_tokens": 7,
+          "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+          "examples": [
+            {
+              "input": "1*910=",
+              "target": "910",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "910*1=",
+              "target": "910",
+              "prediction": "111100",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "49*2=",
+              "target": "98",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "2*49=",
+              "target": "98",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "57*2=",
+              "target": "114",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "2*57=",
+              "target": "114",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "29*8=",
+              "target": "232",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "8*29=",
+              "target": "232",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "160+1=",
+              "target": "161",
+              "prediction": "111",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "1+160=",
+              "target": "161",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "37+61=",
+              "target": "98",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "61+37=",
+              "target": "98",
+              "prediction": "110",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "6*30=",
+              "target": "180",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "30*6=",
+              "target": "180",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "5*24=",
+              "target": "120",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "24*5=",
+              "target": "120",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "9*71=",
+              "target": "639",
+              "prediction": "16",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "71*9=",
+              "target": "639",
+              "prediction": "160",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "99+30=",
+              "target": "129",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "30+99=",
+              "target": "129",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "913+71=",
+              "target": "984",
+              "prediction": "11",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "71+913=",
+              "target": "984",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "73*75=",
+              "target": "5475",
+              "prediction": "100",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "75*73=",
+              "target": "5475",
+              "prediction": "110",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            },
+            {
+              "input": "7*190=",
+              "target": "1330",
+              "prediction": "10",
+              "correct": false,
+              "hit_eos": true,
+              "task": "multiplication"
+            }
+          ]
+        }
+      },
+      "ood": {
+        "perplexity": {
+          "dataset": "arithmetic",
+          "split": "ood",
+          "loss": 3.2142008459200464,
+          "perplexity": 24.883398293921697,
+          "bits_per_token": 4.6371116208299625,
+          "next_token_accuracy": 0.19833564493758668,
+          "tokens_evaluated": 9373,
+          "batches_evaluated": 50,
+          "eval_seconds": 0.1422,
+          "batch_size": 32,
+          "max_batches": 50,
+          "context_length": 64,
+          "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+        },
+        "accuracy": {
+          "split": "arithmetic_ood",
+          "samples_evaluated": 2000,
+          "total_available": 2000,
+          "exact_match_accuracy": 0.0,
+          "macro_task_accuracy": 0.0,
+          "per_task": {
+            "addition": {
+              "samples": 528,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "subtraction": {
+              "samples": 516,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "multiplication": {
+              "samples": 444,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "division": {
+              "samples": 512,
+              "correct": 0,
+              "accuracy": 0.0
+            }
+          },
+          "eos_hit_rate": 1.0,
+          "empty_prediction_rate": 0.578,
+          "mean_generated_tokens": 1.78,
+          "max_new_tokens": 8,
+          "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+          "examples": [
+            {
+              "input": "3910+30848=",
+              "target": "34758",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "8848+29601=",
+              "target": "38449",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "1500+89718=",
+              "target": "91218",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "48445+4426=",
+              "target": "52871",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "53697+5939=",
+              "target": "59636",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "8684+73128=",
+              "target": "81812",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "7698+34600=",
+              "target": "42298",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "3797+63785=",
+              "target": "67582",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "39476+5124=",
+              "target": "44600",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "10011+1754=",
+              "target": "11765",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "1801+9712=",
+              "target": "11513",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "1246+6472=",
+              "target": "7718",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "16914+7038=",
+              "target": "23952",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "2317+4321=",
+              "target": "6638",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "38300+98858=",
+              "target": "137158",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "71510+7140=",
+              "target": "78650",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "57896+8731=",
+              "target": "66627",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "7333+93929=",
+              "target": "101262",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "66829+9354=",
+              "target": "76183",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "5606+7734=",
+              "target": "13340",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "89121+83251=",
+              "target": "172372",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "10751+76484=",
+              "target": "87235",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "8207+59322=",
+              "target": "67529",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "23901+63512=",
+              "target": "87413",
+              "prediction": "",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            },
+            {
+              "input": "5744+8617=",
+              "target": "14361",
+              "prediction": "1",
+              "correct": false,
+              "hit_eos": true,
+              "task": "addition"
+            }
+          ]
+        }
+      }
+    },
+    "generalization": {
+      "test_loss": 2.042817866536261,
+      "ood_loss": 3.2142008459200464,
+      "loss_gap_ood_minus_test": 1.1713829793837855,
+      "loss_ratio_ood_over_test": 1.573415280222679,
+      "test_exact_match": 0.0018,
+      "ood_exact_match": 0.0,
+      "accuracy_drop_ood_minus_test": -0.0018,
+      "accuracy_ratio_ood_over_test": 0.0
+    },
+    "gate_analysis": {
+      "status": "ok",
+      "gate_parameters_present": true,
+      "valid_tokens": 276,
+      "shape": [
+        32,
+        64
+      ],
+      "mean": 0.9244884032270183,
+      "std": 0.04659159467942065,
+      "min": 0.7514697313308716,
+      "max": 0.9868926405906677,
+      "quantiles": {
+        "0": 0.7514697313308716,
+        "1": 0.7799965292215347,
+        "5": 0.8394703716039658,
+        "25": 0.8982600569725037,
+        "50": 0.9363768696784973,
+        "75": 0.9604439437389374,
+        "95": 0.9769299924373627,
+        "99": 0.9815787225961685,
+        "100": 0.9868926405906677
+      },
+      "saturation_lt_0.05": 0.0,
+      "saturation_gt_0.95": 0.3695652173913043,
+      "saturation_total": 0.3695652173913043,
+      "below_0.1": 0.0,
+      "above_0.9": 0.7318840579710145,
+      "histogram": {
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          20,
+          48,
+          100,
+          102
+        ],
+        "edges": [
+          0.0,
+          0.05,
+          0.1,
+          0.15000000000000002,
+          0.2,
+          0.25,
+          0.30000000000000004,
+          0.35000000000000003,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6000000000000001,
+          0.65,
+          0.7000000000000001,
+          0.75,
+          0.8,
+          0.8500000000000001,
+          0.9,
+          0.9500000000000001,
+          1.0
+        ]
+      },
+      "per_position_mean": [
+        0.9746542572975159,
+        0.9420822858810425,
+        0.9314650297164917,
+        0.9272649884223938,
+        0.9084932804107666,
+        0.8782016038894653,
+        0.9310616254806519,
+        0.9248139262199402,
+        0.9029264450073242,
+        0.8902002573013306,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_position_valid_count": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        24,
+        20,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_sequence_mean_distribution": {
+        "mean": 0.925502821803093,
+        "std": 0.014210271980364035,
+        "min": 0.8902758359909058,
+        "max": 0.9466169476509094
+      },
+      "per_token": [
+        {
+          "token_id": 12,
+          "token": "4",
+          "count": 34,
+          "gate_mean": 0.9544260501861572,
+          "gate_std": 0.020859012380242348
+        },
+        {
+          "token_id": 18,
+          "token": "=",
+          "count": 32,
+          "gate_mean": 0.8382222056388855,
+          "gate_std": 0.03568853810429573
+        },
+        {
+          "token_id": 11,
+          "token": "3",
+          "count": 28,
+          "gate_mean": 0.9542216062545776,
+          "gate_std": 0.018012698739767075
+        },
+        {
+          "token_id": 16,
+          "token": "8",
+          "count": 28,
+          "gate_mean": 0.9593774676322937,
+          "gate_std": 0.01957142911851406
+        },
+        {
+          "token_id": 17,
+          "token": "9",
+          "count": 26,
+          "gate_mean": 0.9397162795066833,
+          "gate_std": 0.022463001310825348
+        },
+        {
+          "token_id": 10,
+          "token": "2",
+          "count": 24,
+          "gate_mean": 0.9303157925605774,
+          "gate_std": 0.031447649002075195
+        },
+        {
+          "token_id": 13,
+          "token": "5",
+          "count": 24,
+          "gate_mean": 0.9488927721977234,
+          "gate_std": 0.02050280012190342
+        },
+        {
+          "token_id": 5,
+          "token": "+",
+          "count": 18,
+          "gate_mean": 0.8951560258865356,
+          "gate_std": 0.009042355231940746
+        },
+        {
+          "token_id": 9,
+          "token": "1",
+          "count": 16,
+          "gate_mean": 0.9018068313598633,
+          "gate_std": 0.030552232638001442
+        },
+        {
+          "token_id": 15,
+          "token": "7",
+          "count": 16,
+          "gate_mean": 0.9442290663719177,
+          "gate_std": 0.024203570559620857
+        },
+        {
+          "token_id": 4,
+          "token": "*",
+          "count": 14,
+          "gate_mean": 0.8942132592201233,
+          "gate_std": 0.0215379036962986
+        },
+        {
+          "token_id": 14,
+          "token": "6",
+          "count": 10,
+          "gate_mean": 0.944200873374939,
+          "gate_std": 0.02776692807674408
+        }
+      ],
+      "forward_diagnostics": {
+        "primary_norm": 3.5552167892456055,
+        "secondary_norm": 2.3501412868499756,
+        "refinement_norm": 3.100172996520996,
+        "correction_norm": 1.1473538875579834,
+        "hidden_norm": 3.598238706588745,
+        "gate_mean": 0.6924837231636047,
+        "gate_var": 0.023651938885450363,
+        "gate_saturation_pct": 4.98046875,
+        "primary_secondary_cosine": 0.18623234331607819,
+        "representation_variance": 0.48155874013900757,
+        "secondary_path_active": true,
+        "attention_entropy": 1.7977752685546875
+      }
+    },
+    "gradient_analysis": {
+      "loss": 2.049724817276001,
+      "supervised_tokens": 128,
+      "total_grad_norm_l2": 1.451622783295454,
+      "trainable_parameters": 10002,
+      "parameter_tensors": 33,
+      "zero_grad_parameter_tensors": 0,
+      "zero_grad_fraction_tensors": 0.0,
+      "groups": {
+        "Token embeddings (tied output projection)": {
+          "parameters": 456,
+          "grad_norm": 0.6287513210366176,
+          "grad_mean_abs": 0.018562438195211847,
+          "grad_max_abs": 0.16225771605968475,
+          "relative_grad_share": 0.4331368508898951,
+          "zero_grad_parameter_tensors": 0
+        },
+        "LayerNorm modules": {
+          "parameters": 144,
+          "grad_norm": 0.43113437800923743,
+          "grad_mean_abs": 0.02305334247648716,
+          "grad_max_abs": 0.22382578253746033,
+          "relative_grad_share": 0.29700166115502963,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Attention projections (Q, K, V, O)": {
+          "parameters": 2400,
+          "grad_norm": 1.107461223668525,
+          "grad_mean_abs": 0.014431653110089732,
+          "grad_max_abs": 0.15486031770706177,
+          "relative_grad_share": 0.7629125392716569,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Primary FFN": {
+          "parameters": 2866,
+          "grad_norm": 0.3723094326994057,
+          "grad_mean_abs": 0.004444210832341934,
+          "grad_max_abs": 0.04566522687673569,
+          "relative_grad_share": 0.2564780857559937,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Independent feature network (Q)": {
+          "parameters": 1200,
+          "grad_norm": 0.2798680670288627,
+          "grad_mean_abs": 0.004866807522873084,
+          "grad_max_abs": 0.058264292776584625,
+          "relative_grad_share": 0.19279668950463155,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Refinement network (R)": {
+          "parameters": 2255,
+          "grad_norm": 0.2580374995497821,
+          "grad_mean_abs": 0.003397676355294272,
+          "grad_max_abs": 0.03728591278195381,
+          "relative_grad_share": 0.1777579564878342,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Correction network (C)": {
+          "parameters": 608,
+          "grad_norm": 0.12489558691239701,
+          "grad_mean_abs": 0.003266686034437857,
+          "grad_max_abs": 0.029242055490612984,
+          "relative_grad_share": 0.08603859649327132,
+          "zero_grad_parameter_tensors": 0
+        },
+        "Adaptive gate (G)": {
+          "parameters": 73,
+          "grad_norm": 0.020262280790389234,
+          "grad_mean_abs": 0.0019779627096571336,
+          "grad_max_abs": 0.005353006534278393,
+          "relative_grad_share": 0.013958365095641502,
+          "zero_grad_parameter_tensors": 0
+        }
+      },
+      "top_parameters_by_grad_norm": [
+        {
+          "name": "blocks.0.attention.v_proj.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.6843077064769235,
+          "grad_mean_abs": 0.020174713598357305
+        },
+        {
+          "name": "embed.embedding.weight",
+          "shape": [
+            19,
+            24
+          ],
+          "parameters": 456,
+          "grad_norm": 0.6287513210366176,
+          "grad_mean_abs": 0.018562438195211847
+        },
+        {
+          "name": "blocks.0.attention.o_proj.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.5970727902386896,
+          "grad_mean_abs": 0.015408780839708116
+        },
+        {
+          "name": "blocks.0.attention.k_proj.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.47788714183257036,
+          "grad_mean_abs": 0.01196183098687066
+        },
+        {
+          "name": "blocks.0.attention.q_proj.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.3485814438703396,
+          "grad_mean_abs": 0.010158852570586734
+        },
+        {
+          "name": "blocks.0.attn_norm.weight",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.30166322034154597,
+          "grad_mean_abs": 0.04143966734409332
+        },
+        {
+          "name": "blocks.0.cdfn.primary.fc2.weight",
+          "shape": [
+            24,
+            58
+          ],
+          "parameters": 1392,
+          "grad_norm": 0.26765449158134885,
+          "grad_mean_abs": 0.004455428356411813
+        },
+        {
+          "name": "blocks.0.attn_norm.bias",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.2557850941000388,
+          "grad_mean_abs": 0.042926097909609474
+        },
+        {
+          "name": "blocks.0.cdfn.primary.fc1.weight",
+          "shape": [
+            58,
+            24
+          ],
+          "parameters": 1392,
+          "grad_norm": 0.2473109283647978,
+          "grad_mean_abs": 0.004324431734523554
+        },
+        {
+          "name": "blocks.0.cdfn.secondary.fc1.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.19437462694739455,
+          "grad_mean_abs": 0.004891347140073776
+        },
+        {
+          "name": "blocks.0.cdfn.refinement.net.fc1.weight",
+          "shape": [
+            23,
+            72
+          ],
+          "parameters": 1656,
+          "grad_norm": 0.19325370020180052,
+          "grad_mean_abs": 0.003054768278978873
+        },
+        {
+          "name": "blocks.0.cdfn.secondary.fc2.weight",
+          "shape": [
+            24,
+            24
+          ],
+          "parameters": 576,
+          "grad_norm": 0.19156299712348393,
+          "grad_mean_abs": 0.004677177303367191
+        },
+        {
+          "name": "blocks.0.cdfn.refinement.net.fc2.weight",
+          "shape": [
+            24,
+            23
+          ],
+          "parameters": 552,
+          "grad_norm": 0.16502175437864613,
+          "grad_mean_abs": 0.004294177760248599
+        },
+        {
+          "name": "blocks.0.attention.v_proj.bias",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.15884955521961952,
+          "grad_mean_abs": 0.02544310688972473
+        },
+        {
+          "name": "blocks.0.attention.o_proj.bias",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.14609375050998627,
+          "grad_mean_abs": 0.021560368438561756
+        },
+        {
+          "name": "blocks.0.cdfn.norm.bias",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.09608869345472049,
+          "grad_mean_abs": 0.01438654214143753
+        },
+        {
+          "name": "blocks.0.cdfn.correction.net.fc1.weight",
+          "shape": [
+            8,
+            48
+          ],
+          "parameters": 384,
+          "grad_norm": 0.09181288315814459,
+          "grad_mean_abs": 0.0028814983864625296
+        },
+        {
+          "name": "blocks.0.cdfn.norm.weight",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.08566636967367859,
+          "grad_mean_abs": 0.012411380807558695
+        },
+        {
+          "name": "final_norm.bias",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.0849645000017796,
+          "grad_mean_abs": 0.01429812361796697
+        },
+        {
+          "name": "final_norm.weight",
+          "shape": [
+            24
+          ],
+          "parameters": 24,
+          "grad_norm": 0.07522904271196837,
+          "grad_mean_abs": 0.012858243038256964
+        }
+      ],
+      "batch_shape": [
+        32,
+        64
+      ]
+    },
+    "generated_examples": {
+      "dataset": "arithmetic",
+      "examples": [
+        {
+          "prompt": "1*910=",
+          "target": "910",
+          "task": "multiplication",
+          "generated_text": "10",
+          "hit_eos": true,
+          "greedy": true
+        },
+        {
+          "prompt": "910*1=",
+          "target": "910",
+          "task": "multiplication",
+          "generated_text": "111100",
+          "hit_eos": true,
+          "greedy": true
+        },
+        {
+          "prompt": "49*2=",
+          "target": "98",
+          "task": "multiplication",
+          "generated_text": "160",
+          "hit_eos": true,
+          "greedy": true
+        }
+      ]
+    },
+    "evaluation_seconds": 5.255,
+    "result_path": "/home/dell/Desktop/ultron/results/eval/primary_quick_A_arithmetic_ultron_seed42_eval.json"
+  },
+  "result_path": "/home/dell/Desktop/ultron/results/runs/primary_quick_A_arithmetic_ultron_seed42.json"
+}

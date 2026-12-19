@@ -1,0 +1,1065 @@
+{
+  "schema": "ultron-evaluation-v1",
+  "run_id": "primary_quick_A_patterns_nanogpt_seed42",
+  "checkpoint": "checkpoints/primary_quick_A_patterns_nanogpt_seed42_best.pt",
+  "model_name": "nanogpt",
+  "dataset": "patterns",
+  "seed": 42,
+  "model_config": {
+    "vocab_size": 42,
+    "block_size": 64,
+    "n_layer": 1,
+    "n_head": 4,
+    "n_embd": 24,
+    "dropout": 0.0,
+    "bias": true,
+    "target_parameters": 10000
+  },
+  "trainable_parameters": 9816,
+  "checkpoint_step": 500,
+  "ckpt_best_val_loss": 1.8360454862079922,
+  "eval_batch_size": 32,
+  "context_length": 64,
+  "splits": {
+    "validation": {
+      "perplexity": {
+        "dataset": "patterns",
+        "split": "validation",
+        "loss": 1.8509302241259282,
+        "perplexity": 6.365738332641449,
+        "bits_per_token": 2.670327855377974,
+        "next_token_accuracy": 0.37584158415841584,
+        "tokens_evaluated": 2525,
+        "batches_evaluated": 25,
+        "eval_seconds": 0.0585,
+        "batch_size": 32,
+        "max_batches": 25,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "patterns_validation",
+        "samples_evaluated": 2000,
+        "total_available": 2000,
+        "exact_match_accuracy": 0.0145,
+        "macro_task_accuracy": 0.016614731044353265,
+        "per_task": {
+          "fibonacci_like": {
+            "samples": 413,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "repeating_sequence": {
+            "samples": 223,
+            "correct": 19,
+            "accuracy": 0.08520179372197309
+          },
+          "alternating_two_streams": {
+            "samples": 770,
+            "correct": 7,
+            "accuracy": 0.00909090909090909
+          },
+          "arithmetic_progression": {
+            "samples": 556,
+            "correct": 3,
+            "accuracy": 0.00539568345323741
+          },
+          "geometric_progression": {
+            "samples": 13,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "alphabetical_progression": {
+            "samples": 25,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        },
+        "eos_hit_rate": 0.9915,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 2.389,
+        "max_new_tokens": 6,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "52,49,101,150,251,401,652=",
+            "target": "1053",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "6,6,9,6,6,9,6,6,9=",
+            "target": "6",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "62,46,67,42,72=",
+            "target": "38",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "59,71,83,95,107,119=",
+            "target": "131",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "92,115,138,161,184,207=",
+            "target": "230",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "27,29,31,33,35,37=",
+            "target": "39",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "41,27,68,95,163=",
+            "target": "258",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "70,78,64,74,58,70=",
+            "target": "52",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "75,67,59,51,43,35=",
+            "target": "27",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "29,51,25,44,21,37=",
+            "target": "17",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "87,84,81,78,75=",
+            "target": "72",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "2,16,18,34,52,86,138=",
+            "target": "224",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "54,63,61,66,68,69=",
+            "target": "75",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "70,60,70,59,70,58=",
+            "target": "70",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "5,8,5,5,8,5,5=",
+            "target": "8",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "80,51,89,57,98=",
+            "target": "63",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "42,56,33,65,24=",
+            "target": "74",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "42,60,47,68,52=",
+            "target": "76",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "16,23,20,19,24,15=",
+            "target": "28",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "19,26,45,71,116,187,303=",
+            "target": "490",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "46,54,50,47,54=",
+            "target": "40",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "18,54,162,486,1458=",
+            "target": "4374",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "geometric_progression"
+          },
+          {
+            "input": "42,59,76,93,110,127=",
+            "target": "144",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "0,7,7,0,7,7,0,7,7=",
+            "target": "0",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "48,52,100,152,252,404,656=",
+            "target": "1060",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          }
+        ]
+      }
+    },
+    "test": {
+      "perplexity": {
+        "dataset": "patterns",
+        "split": "test",
+        "loss": 1.863889654019244,
+        "perplexity": 6.448771541714689,
+        "bits_per_token": 2.6890243606178093,
+        "next_token_accuracy": 0.3763419483101392,
+        "tokens_evaluated": 5030,
+        "batches_evaluated": 50,
+        "eval_seconds": 0.1176,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "patterns_test",
+        "samples_evaluated": 2000,
+        "total_available": 2000,
+        "exact_match_accuracy": 0.0265,
+        "macro_task_accuracy": 0.027159447026147875,
+        "per_task": {
+          "fibonacci_like": {
+            "samples": 383,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "alternating_two_streams": {
+            "samples": 747,
+            "correct": 13,
+            "accuracy": 0.01740294511378849
+          },
+          "repeating_sequence": {
+            "samples": 260,
+            "correct": 36,
+            "accuracy": 0.13846153846153847
+          },
+          "arithmetic_progression": {
+            "samples": 564,
+            "correct": 4,
+            "accuracy": 0.0070921985815602835
+          },
+          "geometric_progression": {
+            "samples": 16,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "alphabetical_progression": {
+            "samples": 30,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        },
+        "eos_hit_rate": 0.993,
+        "empty_prediction_rate": 0.0,
+        "mean_generated_tokens": 2.355,
+        "max_new_tokens": 6,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "26,8,34,42,76,118,194=",
+            "target": "312",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "71,60,67,64,63,68=",
+            "target": "59",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "8,2,2,8,2,2,8,2=",
+            "target": "2",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "28,18,46,64,110,174=",
+            "target": "284",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "18,15,21,21,24,27=",
+            "target": "27",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "27,22,21,14,15,6=",
+            "target": "9",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "12,1,13,14,27=",
+            "target": "41",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "50,20,52,18,54=",
+            "target": "16",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "31,76,27,74,23=",
+            "target": "72",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "111,110,109,108,107,106=",
+            "target": "105",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "69,46,66,38,63=",
+            "target": "30",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "4,9,0,4,9,0,4=",
+            "target": "9",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "72,77,76,69,80=",
+            "target": "61",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "44,68,50,69,56=",
+            "target": "70",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "58,56,114,170,284,454=",
+            "target": "738",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "43,38,33,28,23=",
+            "target": "18",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "41,43,84,127,211,338,549=",
+            "target": "887",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "84,92,100,108,116,124=",
+            "target": "132",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "13,26,52,104,208=",
+            "target": "416",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "geometric_progression"
+          },
+          {
+            "input": "20,57,28,48,36,39=",
+            "target": "44",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "19,16,12,13,5=",
+            "target": "10",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "39,67,41,69,43,71=",
+            "target": "45",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "7,5,4,7,5,4,7=",
+            "target": "5",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "1,39,9,48,17=",
+            "target": "57",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "138,135,132,129=",
+            "target": "126",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          }
+        ]
+      }
+    },
+    "ood": {
+      "perplexity": {
+        "dataset": "patterns",
+        "split": "ood",
+        "loss": 2.2815195645374984,
+        "perplexity": 9.791547999644163,
+        "bits_per_token": 3.2915369614493963,
+        "next_token_accuracy": 0.2871129928552527,
+        "tokens_evaluated": 3779,
+        "batches_evaluated": 32,
+        "eval_seconds": 0.0634,
+        "batch_size": 32,
+        "max_batches": 50,
+        "context_length": 64,
+        "evaluation_windows": "deterministic fixed windows (evenly spaced across split); never cross split boundaries"
+      },
+      "accuracy": {
+        "split": "patterns_ood",
+        "samples_evaluated": 1000,
+        "total_available": 1000,
+        "exact_match_accuracy": 0.016,
+        "macro_task_accuracy": 0.015091070277240487,
+        "per_task": {
+          "alternating_two_streams": {
+            "samples": 288,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "fibonacci_like": {
+            "samples": 272,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "arithmetic_progression": {
+            "samples": 188,
+            "correct": 1,
+            "accuracy": 0.005319148936170213
+          },
+          "repeating_sequence": {
+            "samples": 176,
+            "correct": 15,
+            "accuracy": 0.08522727272727272
+          },
+          "alphabetical_progression": {
+            "samples": 55,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "geometric_progression": {
+            "samples": 21,
+            "correct": 0,
+            "accuracy": 0.0
+          }
+        },
+        "eos_hit_rate": 0.764,
+        "empty_prediction_rate": 0.055,
+        "mean_generated_tokens": 2.98,
+        "max_new_tokens": 6,
+        "decoding": "greedy, grouped by identical prompt length (no padding artifacts)",
+        "examples": [
+          {
+            "input": "257,125,248,158,239,191,230=",
+            "target": "224",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "131,101,232,333,565,898,1463,2361,3824=",
+            "target": "6185",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "89,57,146,203,349,552,901,1453=",
+            "target": "2354",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "218,121,203,112,188,103,173=",
+            "target": "94",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "63,91,154,245,399,644,1043=",
+            "target": "1687",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "72,224,78,245,84,266,90,287=",
+            "target": "96",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "587,541,495,449,403,357=",
+            "target": "311",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "489,446,403,360,317,274,231=",
+            "target": "188",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "84,66,150,216,366,582,948,1530,2478=",
+            "target": "4008",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "94,129,223,352,575,927,1502,2429,3931=",
+            "target": "6360",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "100,167,267,434,701,1135,1836,2971=",
+            "target": "4807",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "4,7,2,3,4,7,2,3,4=",
+            "target": "7",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "57,69,47,86,37,103,27,120=",
+            "target": "17",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "110,124,234,358,592,950,1542,2492,4034=",
+            "target": "6526",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "2,0,3,8,2,0,3,8,2,0,3=",
+            "target": "8",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "repeating_sequence"
+          },
+          {
+            "input": "672,721,770,819,868,917,966,1015=",
+            "target": "1064",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "440,481,522,563,604,645,686=",
+            "target": "727",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "116,73,126,94,136,115,146,136,156=",
+            "target": "157",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "alternating_two_streams"
+          },
+          {
+            "input": "q,o,m,k,i,g,e,c=",
+            "target": "a",
+            "prediction": "",
+            "correct": false,
+            "hit_eos": true,
+            "task": "alphabetical_progression"
+          },
+          {
+            "input": "154,98,252,350,602,952,1554,2506=",
+            "target": "4060",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "50,87,137,224,361,585,946=",
+            "target": "1531",
+            "prediction": "11",
+            "correct": false,
+            "hit_eos": true,
+            "task": "fibonacci_like"
+          },
+          {
+            "input": "579,588,597,606,615,624,633=",
+            "target": "642",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "326,367,408,449,490,531,572=",
+            "target": "613",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "685,662,639,616,593,570,547=",
+            "target": "524",
+            "prediction": "1",
+            "correct": false,
+            "hit_eos": true,
+            "task": "arithmetic_progression"
+          },
+          {
+            "input": "167,126,293,419,712,1131,1843=",
+            "target": "2974",
+            "prediction": "111111",
+            "correct": false,
+            "hit_eos": false,
+            "task": "fibonacci_like"
+          }
+        ]
+      }
+    }
+  },
+  "generalization": {
+    "test_loss": 1.863889654019244,
+    "ood_loss": 2.2815195645374984,
+    "loss_gap_ood_minus_test": 0.4176299105182544,
+    "loss_ratio_ood_over_test": 1.2240636454082396,
+    "test_exact_match": 0.0265,
+    "ood_exact_match": 0.016,
+    "accuracy_drop_ood_minus_test": -0.010499999999999999,
+    "accuracy_ratio_ood_over_test": 0.6037735849056604
+  },
+  "gate_analysis": {
+    "status": "not_applicable",
+    "reason": "gate analysis applies to ULTRON-CDFN models"
+  },
+  "gradient_analysis": {
+    "loss": 1.785231113433838,
+    "supervised_tokens": 105,
+    "total_grad_norm_l2": 1.065611289178587,
+    "trainable_parameters": 9816,
+    "parameter_tensors": 16,
+    "zero_grad_parameter_tensors": 0,
+    "zero_grad_fraction_tensors": 0.0,
+    "groups": {
+      "Token embeddings": {
+        "parameters": 1008,
+        "grad_norm": 0.7633347803904492,
+        "grad_mean_abs": 0.010239039148603166,
+        "grad_max_abs": 0.16095854341983795,
+        "relative_grad_share": 0.716335110318563,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Positional embeddings": {
+        "parameters": 1536,
+        "grad_norm": 0.5988679955952095,
+        "grad_mean_abs": 0.00540957289437453,
+        "grad_max_abs": 0.1519952416419983,
+        "relative_grad_share": 0.561994792732385,
+        "zero_grad_parameter_tensors": 0
+      },
+      "LayerNorm modules": {
+        "parameters": 144,
+        "grad_norm": 0.05291984810201906,
+        "grad_mean_abs": 0.0033777963577045333,
+        "grad_max_abs": 0.016928989440202713,
+        "relative_grad_share": 0.04966149349150726,
+        "zero_grad_parameter_tensors": 0
+      },
+      "Attention / recurrent input projections": {
+        "parameters": 2400,
+        "grad_norm": 0.371268241414911,
+        "grad_mean_abs": 0.004353072916467984,
+        "grad_max_abs": 0.1089114099740982,
+        "relative_grad_share": 0.34840869760407517,
+        "zero_grad_parameter_tensors": 0
+      },
+      "FFN": {
+        "parameters": 4728,
+        "grad_norm": 0.23143884530568662,
+        "grad_mean_abs": 0.0021235526503140954,
+        "grad_max_abs": 0.039330754429101944,
+        "relative_grad_share": 0.21718880764118814,
+        "zero_grad_parameter_tensors": 0
+      }
+    },
+    "top_parameters_by_grad_norm": [
+      {
+        "name": "gpt.transformer.wte.weight",
+        "shape": [
+          42,
+          24
+        ],
+        "parameters": 1008,
+        "grad_norm": 0.7633347803904492,
+        "grad_mean_abs": 0.010239039148603166
+      },
+      {
+        "name": "gpt.transformer.wpe.weight",
+        "shape": [
+          64,
+          24
+        ],
+        "parameters": 1536,
+        "grad_norm": 0.5988679955952095,
+        "grad_mean_abs": 0.00540957289437453
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_attn.weight",
+        "shape": [
+          72,
+          24
+        ],
+        "parameters": 1728,
+        "grad_norm": 0.2330794129274365,
+        "grad_mean_abs": 0.0037505828120090344
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.22910323764354468,
+        "grad_mean_abs": 0.038739497462908425
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.weight",
+        "shape": [
+          24,
+          96
+        ],
+        "parameters": 2304,
+        "grad_norm": 0.16086577048424894,
+        "grad_mean_abs": 0.001990384111801783
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_proj.weight",
+        "shape": [
+          24,
+          24
+        ],
+        "parameters": 576,
+        "grad_norm": 0.1590220308347036,
+        "grad_mean_abs": 0.004585987577835719
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_fc.weight",
+        "shape": [
+          96,
+          24
+        ],
+        "parameters": 2304,
+        "grad_norm": 0.13735733759200794,
+        "grad_mean_abs": 0.0021157250222232607
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_proj.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.0903192098642803,
+        "grad_mean_abs": 0.01525196929772695
+      },
+      {
+        "name": "gpt.transformer.h.0.attn.c_attn.bias",
+        "shape": [
+          72
+        ],
+        "parameters": 72,
+        "grad_norm": 0.07574823141944799,
+        "grad_mean_abs": 0.0054873766170607675
+      },
+      {
+        "name": "gpt.transformer.h.0.ln_1.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.02894680763867083,
+        "grad_mean_abs": 0.005014737447102864
+      },
+      {
+        "name": "gpt.transformer.ln_f.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.027386993036024265,
+        "grad_mean_abs": 0.003869242655734221
+      },
+      {
+        "name": "gpt.transformer.h.0.mlp.c_fc.bias",
+        "shape": [
+          96
+        ],
+        "parameters": 96,
+        "grad_norm": 0.025720519863831167,
+        "grad_mean_abs": 0.0022253564869364104
+      },
+      {
+        "name": "gpt.transformer.h.0.ln_1.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.019940100221010566,
+        "grad_mean_abs": 0.0031237599129478135
+      },
+      {
+        "name": "gpt.transformer.h.0.ln_2.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.017196056149055877,
+        "grad_mean_abs": 0.002844636949400107
+      },
+      {
+        "name": "gpt.transformer.ln_f.bias",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.01675680882915085,
+        "grad_mean_abs": 0.0028867985432346663
+      },
+      {
+        "name": "gpt.transformer.h.0.ln_2.weight",
+        "shape": [
+          24
+        ],
+        "parameters": 24,
+        "grad_norm": 0.015441589201671591,
+        "grad_mean_abs": 0.002527602637807528
+      }
+    ],
+    "batch_shape": [
+      32,
+      64
+    ]
+  },
+  "generated_examples": {
+    "dataset": "patterns",
+    "examples": [
+      {
+        "prompt": "26,8,34,42,76,118,194=",
+        "target": "312",
+        "task": "fibonacci_like",
+        "generated_text": "11",
+        "hit_eos": true,
+        "greedy": true
+      },
+      {
+        "prompt": "71,60,67,64,63,68=",
+        "target": "59",
+        "task": "alternating_two_streams",
+        "generated_text": "1",
+        "hit_eos": true,
+        "greedy": true
+      },
+      {
+        "prompt": "8,2,2,8,2,2,8,2=",
+        "target": "2",
+        "task": "repeating_sequence",
+        "generated_text": "1",
+        "hit_eos": true,
+        "greedy": true
+      }
+    ]
+  },
+  "evaluation_seconds": 2.938
+}

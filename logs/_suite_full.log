@@ -1,0 +1,1664 @@
+[suite] matrix stage profile=quick
+[runner] primary_quick_A_shakespeare_ultron_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10038 max_steps=500
+[primary_quick_A_shakespeare_ultron_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10038 device=cpu
+[primary_quick_A_shakespeare_ultron_seed42] step 25/500 loss=4.7352 ppl=113.88 lr=0.000500 grad=1.617 tok/s=199581
+[primary_quick_A_shakespeare_ultron_seed42] step 50/500 loss=4.0242 ppl=55.93 lr=0.001000 grad=0.989 tok/s=198778
+[primary_quick_A_shakespeare_ultron_seed42] step 75/500 loss=3.5205 ppl=33.80 lr=0.000994 grad=0.442 tok/s=174282
+[primary_quick_A_shakespeare_ultron_seed42] step 100/500 loss=3.3576 ppl=28.72 lr=0.000974 grad=0.228 tok/s=156806
+[primary_quick_A_shakespeare_ultron_seed42] eval step 100 val_loss=3.3384 val_ppl=28.17 acc=0.152 best=3.3384
+[primary_quick_A_shakespeare_ultron_seed42] step 125/500 loss=3.3095 ppl=27.37 lr=0.000941 grad=0.184 tok/s=144918
+[primary_quick_A_shakespeare_ultron_seed42] step 150/500 loss=3.2312 ppl=25.31 lr=0.000897 grad=0.231 tok/s=223961
+[primary_quick_A_shakespeare_ultron_seed42] step 175/500 loss=3.1383 ppl=23.06 lr=0.000842 grad=0.331 tok/s=256968
+[primary_quick_A_shakespeare_ultron_seed42] step 200/500 loss=3.0501 ppl=21.12 lr=0.000778 grad=0.378 tok/s=256444
+[primary_quick_A_shakespeare_ultron_seed42] eval step 200 val_loss=3.0081 val_ppl=20.25 acc=0.232 best=3.0081
+[primary_quick_A_shakespeare_ultron_seed42] step 225/500 loss=2.9643 ppl=19.38 lr=0.000707 grad=0.421 tok/s=152368
+[primary_quick_A_shakespeare_ultron_seed42] step 250/500 loss=2.9089 ppl=18.34 lr=0.000631 grad=0.436 tok/s=148168
+[primary_quick_A_shakespeare_ultron_seed42] step 275/500 loss=2.8660 ppl=17.57 lr=0.000553 grad=0.459 tok/s=127582
+[primary_quick_A_shakespeare_ultron_seed42] step 300/500 loss=2.8264 ppl=16.88 lr=0.000475 grad=0.482 tok/s=171959
+[primary_quick_A_shakespeare_ultron_seed42] eval step 300 val_loss=2.8193 val_ppl=16.76 acc=0.242 best=2.8193
+[primary_quick_A_shakespeare_ultron_seed42] step 325/500 loss=2.7904 ppl=16.29 lr=0.000399 grad=0.490 tok/s=110418
+[primary_quick_A_shakespeare_ultron_seed42] step 350/500 loss=2.7766 ppl=16.06 lr=0.000328 grad=0.461 tok/s=140566
+[primary_quick_A_shakespeare_ultron_seed42] step 375/500 loss=2.7634 ppl=15.85 lr=0.000263 grad=0.442 tok/s=145517
+[primary_quick_A_shakespeare_ultron_seed42] step 400/500 loss=2.7528 ppl=15.69 lr=0.000207 grad=0.413 tok/s=158901
+[primary_quick_A_shakespeare_ultron_seed42] eval step 400 val_loss=2.7442 val_ppl=15.55 acc=0.247 best=2.7442
+[primary_quick_A_shakespeare_ultron_seed42] step 425/500 loss=2.7299 ppl=15.33 lr=0.000162 grad=0.446 tok/s=106628
+[primary_quick_A_shakespeare_ultron_seed42] step 450/500 loss=2.7277 ppl=15.30 lr=0.000128 grad=0.434 tok/s=166803
+[primary_quick_A_shakespeare_ultron_seed42] step 475/500 loss=2.7324 ppl=15.37 lr=0.000107 grad=0.413 tok/s=187056
+[primary_quick_A_shakespeare_ultron_seed42] step 500/500 loss=2.7091 ppl=15.02 lr=0.000100 grad=0.403 tok/s=153437
+[primary_quick_A_shakespeare_ultron_seed42] eval step 500 val_loss=2.7195 val_ppl=15.17 acc=0.250 best=2.7195
+[primary_quick_A_shakespeare_ultron_seed42] completed: steps=500 best_val_loss=2.719542427062988 val_ppl=15.173377729251877 time=6.5695s tok/s=155871.6
+[runner] primary_quick_A_shakespeare_ultron_seed42 done in 9.85s test_loss=2.7206 test_ppl=15.19
+[runner] primary_quick_A_shakespeare_nanogpt_seed42: model=nanogpt dataset=shakespeare seed=42 profile=quick vocab=69 params=9958 max_steps=500
+[primary_quick_A_shakespeare_nanogpt_seed42] start nanogpt on shakespeare seed=42 steps=0->500 params=9958 device=cpu
+[primary_quick_A_shakespeare_nanogpt_seed42] step 25/500 loss=4.2223 ppl=68.19 lr=0.000500 grad=0.379 tok/s=116769
+[primary_quick_A_shakespeare_nanogpt_seed42] step 50/500 loss=4.0483 ppl=57.30 lr=0.001000 grad=0.679 tok/s=112787
+[primary_quick_A_shakespeare_nanogpt_seed42] step 75/500 loss=3.7807 ppl=43.85 lr=0.000994 grad=0.606 tok/s=167243
+[primary_quick_A_shakespeare_nanogpt_seed42] step 100/500 loss=3.5675 ppl=35.43 lr=0.000974 grad=0.517 tok/s=188732
+[primary_quick_A_shakespeare_nanogpt_seed42] eval step 100 val_loss=3.4921 val_ppl=32.85 acc=0.153 best=3.4921
+[primary_quick_A_shakespeare_nanogpt_seed42] step 125/500 loss=3.4228 ppl=30.66 lr=0.000941 grad=0.493 tok/s=103692
+[primary_quick_A_shakespeare_nanogpt_seed42] step 150/500 loss=3.3126 ppl=27.46 lr=0.000897 grad=0.455 tok/s=113473
+[primary_quick_A_shakespeare_nanogpt_seed42] step 175/500 loss=3.2430 ppl=25.61 lr=0.000842 grad=0.361 tok/s=113065
+[primary_quick_A_shakespeare_nanogpt_seed42] step 200/500 loss=3.1815 ppl=24.08 lr=0.000778 grad=0.375 tok/s=114165
+[primary_quick_A_shakespeare_nanogpt_seed42] eval step 200 val_loss=3.1490 val_ppl=23.31 acc=0.164 best=3.1490
+[primary_quick_A_shakespeare_nanogpt_seed42] step 225/500 loss=3.1139 ppl=22.51 lr=0.000707 grad=0.445 tok/s=101025
+[primary_quick_A_shakespeare_nanogpt_seed42] step 250/500 loss=3.0536 ppl=21.19 lr=0.000631 grad=0.558 tok/s=158173
+[primary_quick_A_shakespeare_nanogpt_seed42] step 275/500 loss=3.0097 ppl=20.28 lr=0.000553 grad=0.606 tok/s=148095
+[primary_quick_A_shakespeare_nanogpt_seed42] step 300/500 loss=2.9715 ppl=19.52 lr=0.000475 grad=0.479 tok/s=161820
+[primary_quick_A_shakespeare_nanogpt_seed42] eval step 300 val_loss=2.9598 val_ppl=19.29 acc=0.209 best=2.9598
+[primary_quick_A_shakespeare_nanogpt_seed42] step 325/500 loss=2.9380 ppl=18.88 lr=0.000399 grad=0.542 tok/s=91891
+[primary_quick_A_shakespeare_nanogpt_seed42] step 350/500 loss=2.9219 ppl=18.58 lr=0.000328 grad=0.537 tok/s=148939
+[primary_quick_A_shakespeare_nanogpt_seed42] step 375/500 loss=2.9046 ppl=18.26 lr=0.000263 grad=0.525 tok/s=161953
+[primary_quick_A_shakespeare_nanogpt_seed42] step 400/500 loss=2.8933 ppl=18.05 lr=0.000207 grad=0.552 tok/s=118221
+[primary_quick_A_shakespeare_nanogpt_seed42] eval step 400 val_loss=2.8867 val_ppl=17.93 acc=0.237 best=2.8867
+[primary_quick_A_shakespeare_nanogpt_seed42] step 425/500 loss=2.8766 ppl=17.75 lr=0.000162 grad=0.524 tok/s=85808
+[primary_quick_A_shakespeare_nanogpt_seed42] step 450/500 loss=2.8684 ppl=17.61 lr=0.000128 grad=0.601 tok/s=123528
+[primary_quick_A_shakespeare_nanogpt_seed42] step 475/500 loss=2.8766 ppl=17.75 lr=0.000107 grad=0.565 tok/s=133621
+[primary_quick_A_shakespeare_nanogpt_seed42] step 500/500 loss=2.8552 ppl=17.38 lr=0.000100 grad=0.527 tok/s=118048
+[primary_quick_A_shakespeare_nanogpt_seed42] eval step 500 val_loss=2.8607 val_ppl=17.47 acc=0.240 best=2.8607
+[primary_quick_A_shakespeare_nanogpt_seed42] completed: steps=500 best_val_loss=2.860736217498779 val_ppl=17.47438715164292 time=8.4775s tok/s=120790.43
+[runner] primary_quick_A_shakespeare_nanogpt_seed42 done in 10.232s test_loss=2.8697 test_ppl=17.63
+[runner] primary_quick_A_shakespeare_lstm_seed42: model=lstm dataset=shakespeare seed=42 profile=quick vocab=69 params=9979 max_steps=500
+[primary_quick_A_shakespeare_lstm_seed42] start lstm on shakespeare seed=42 steps=0->500 params=9979 device=cpu
+[primary_quick_A_shakespeare_lstm_seed42] step 25/500 loss=4.2312 ppl=68.80 lr=0.000500 grad=0.206 tok/s=369220
+[primary_quick_A_shakespeare_lstm_seed42] step 50/500 loss=4.2016 ppl=66.79 lr=0.001000 grad=0.227 tok/s=406948
+[primary_quick_A_shakespeare_lstm_seed42] step 75/500 loss=3.9329 ppl=51.06 lr=0.000994 grad=0.502 tok/s=395102
+[primary_quick_A_shakespeare_lstm_seed42] step 100/500 loss=3.4828 ppl=32.55 lr=0.000974 grad=0.390 tok/s=390029
+[primary_quick_A_shakespeare_lstm_seed42] eval step 100 val_loss=3.4103 val_ppl=30.28 acc=0.152 best=3.4103
+[primary_quick_A_shakespeare_lstm_seed42] step 125/500 loss=3.3717 ppl=29.13 lr=0.000941 grad=0.217 tok/s=189918
+[primary_quick_A_shakespeare_lstm_seed42] step 150/500 loss=3.3319 ppl=27.99 lr=0.000897 grad=0.098 tok/s=267662
+[primary_quick_A_shakespeare_lstm_seed42] step 175/500 loss=3.3168 ppl=27.57 lr=0.000842 grad=0.091 tok/s=330421
+[primary_quick_A_shakespeare_lstm_seed42] step 200/500 loss=3.2933 ppl=26.93 lr=0.000778 grad=0.111 tok/s=337437
+[primary_quick_A_shakespeare_lstm_seed42] eval step 200 val_loss=3.2729 val_ppl=26.39 acc=0.152 best=3.2729
+[primary_quick_A_shakespeare_lstm_seed42] step 225/500 loss=3.2495 ppl=25.78 lr=0.000707 grad=0.097 tok/s=197134
+[primary_quick_A_shakespeare_lstm_seed42] step 250/500 loss=3.2196 ppl=25.02 lr=0.000631 grad=0.089 tok/s=344843
+[primary_quick_A_shakespeare_lstm_seed42] step 275/500 loss=3.2036 ppl=24.62 lr=0.000553 grad=0.087 tok/s=278009
+[primary_quick_A_shakespeare_lstm_seed42] step 300/500 loss=3.1888 ppl=24.26 lr=0.000475 grad=0.088 tok/s=259274
+[primary_quick_A_shakespeare_lstm_seed42] eval step 300 val_loss=3.1846 val_ppl=24.16 acc=0.151 best=3.1846
+[primary_quick_A_shakespeare_lstm_seed42] step 325/500 loss=3.1708 ppl=23.83 lr=0.000399 grad=0.088 tok/s=172456
+[primary_quick_A_shakespeare_lstm_seed42] step 350/500 loss=3.1643 ppl=23.67 lr=0.000328 grad=0.089 tok/s=260971
+[primary_quick_A_shakespeare_lstm_seed42] step 375/500 loss=3.1577 ppl=23.52 lr=0.000263 grad=0.094 tok/s=270105
+[primary_quick_A_shakespeare_lstm_seed42] step 400/500 loss=3.1451 ppl=23.22 lr=0.000207 grad=0.093 tok/s=339637
+[primary_quick_A_shakespeare_lstm_seed42] eval step 400 val_loss=3.1458 val_ppl=23.24 acc=0.157 best=3.1458
+[primary_quick_A_shakespeare_lstm_seed42] step 425/500 loss=3.1380 ppl=23.06 lr=0.000162 grad=0.096 tok/s=200510
+[primary_quick_A_shakespeare_lstm_seed42] step 450/500 loss=3.1317 ppl=22.91 lr=0.000128 grad=0.100 tok/s=295104
+[primary_quick_A_shakespeare_lstm_seed42] step 475/500 loss=3.1377 ppl=23.05 lr=0.000107 grad=0.100 tok/s=297319
+[primary_quick_A_shakespeare_lstm_seed42] step 500/500 loss=3.1271 ppl=22.81 lr=0.000100 grad=0.098 tok/s=299331
+[primary_quick_A_shakespeare_lstm_seed42] eval step 500 val_loss=3.1295 val_ppl=22.86 acc=0.157 best=3.1295
+[primary_quick_A_shakespeare_lstm_seed42] completed: steps=500 best_val_loss=3.1294674015045167 val_ppl=22.861800139004668 time=3.8111s tok/s=268688.46
+[runner] primary_quick_A_shakespeare_lstm_seed42 done in 4.372s test_loss=3.1514 test_ppl=23.37
+[runner] primary_quick_A_shakespeare_gru_seed42: model=gru dataset=shakespeare seed=42 profile=quick vocab=69 params=9993 max_steps=500
+[primary_quick_A_shakespeare_gru_seed42] start gru on shakespeare seed=42 steps=0->500 params=9993 device=cpu
+[primary_quick_A_shakespeare_gru_seed42] step 25/500 loss=4.2308 ppl=68.77 lr=0.000500 grad=0.207 tok/s=178893
+[primary_quick_A_shakespeare_gru_seed42] step 50/500 loss=4.1867 ppl=65.80 lr=0.001000 grad=0.263 tok/s=186197
+[primary_quick_A_shakespeare_gru_seed42] step 75/500 loss=3.8662 ppl=47.76 lr=0.000994 grad=0.531 tok/s=218529
+[primary_quick_A_shakespeare_gru_seed42] step 100/500 loss=3.4712 ppl=32.17 lr=0.000974 grad=0.409 tok/s=222633
+[primary_quick_A_shakespeare_gru_seed42] eval step 100 val_loss=3.3972 val_ppl=29.88 acc=0.152 best=3.3972
+[primary_quick_A_shakespeare_gru_seed42] step 125/500 loss=3.3571 ppl=28.71 lr=0.000941 grad=0.240 tok/s=172171
+[primary_quick_A_shakespeare_gru_seed42] step 150/500 loss=3.2965 ppl=27.02 lr=0.000897 grad=0.134 tok/s=217064
+[primary_quick_A_shakespeare_gru_seed42] step 175/500 loss=3.2507 ppl=25.81 lr=0.000842 grad=0.102 tok/s=210675
+[primary_quick_A_shakespeare_gru_seed42] step 200/500 loss=3.2184 ppl=24.99 lr=0.000778 grad=0.098 tok/s=218677
+[primary_quick_A_shakespeare_gru_seed42] eval step 200 val_loss=3.2052 val_ppl=24.66 acc=0.151 best=3.2052
+[primary_quick_A_shakespeare_gru_seed42] step 225/500 loss=3.1882 ppl=24.24 lr=0.000707 grad=0.096 tok/s=144002
+[primary_quick_A_shakespeare_gru_seed42] step 250/500 loss=3.1626 ppl=23.63 lr=0.000631 grad=0.099 tok/s=214348
+[primary_quick_A_shakespeare_gru_seed42] step 275/500 loss=3.1435 ppl=23.18 lr=0.000553 grad=0.103 tok/s=180094
+[primary_quick_A_shakespeare_gru_seed42] step 300/500 loss=3.1243 ppl=22.74 lr=0.000475 grad=0.109 tok/s=217303
+[primary_quick_A_shakespeare_gru_seed42] eval step 300 val_loss=3.1174 val_ppl=22.59 acc=0.178 best=3.1174
+[primary_quick_A_shakespeare_gru_seed42] step 325/500 loss=3.1014 ppl=22.23 lr=0.000399 grad=0.109 tok/s=173697
+[primary_quick_A_shakespeare_gru_seed42] step 350/500 loss=3.0926 ppl=22.04 lr=0.000328 grad=0.108 tok/s=218375
+[primary_quick_A_shakespeare_gru_seed42] step 375/500 loss=3.0812 ppl=21.78 lr=0.000263 grad=0.110 tok/s=219004
+[primary_quick_A_shakespeare_gru_seed42] step 400/500 loss=3.0706 ppl=21.55 lr=0.000207 grad=0.109 tok/s=220384
+[primary_quick_A_shakespeare_gru_seed42] eval step 400 val_loss=3.0683 val_ppl=21.51 acc=0.186 best=3.0683
+[primary_quick_A_shakespeare_gru_seed42] step 425/500 loss=3.0585 ppl=21.30 lr=0.000162 grad=0.108 tok/s=92778
+[primary_quick_A_shakespeare_gru_seed42] step 450/500 loss=3.0518 ppl=21.15 lr=0.000128 grad=0.113 tok/s=104259
+[primary_quick_A_shakespeare_gru_seed42] step 475/500 loss=3.0594 ppl=21.31 lr=0.000107 grad=0.110 tok/s=102120
+[primary_quick_A_shakespeare_gru_seed42] step 500/500 loss=3.0455 ppl=21.02 lr=0.000100 grad=0.107 tok/s=101501
+[primary_quick_A_shakespeare_gru_seed42] eval step 500 val_loss=3.0493 val_ppl=21.10 acc=0.184 best=3.0493
+[primary_quick_A_shakespeare_gru_seed42] completed: steps=500 best_val_loss=3.049332847595215 val_ppl=21.101261967825348 time=6.3476s tok/s=161320.29
+[runner] primary_quick_A_shakespeare_gru_seed42 done in 6.996s test_loss=3.0566 test_ppl=21.26
+[runner] primary_quick_A_shakespeare_rnn_seed42: model=rnn dataset=shakespeare seed=42 profile=quick vocab=69 params=9993 max_steps=500
+[primary_quick_A_shakespeare_rnn_seed42] start rnn on shakespeare seed=42 steps=0->500 params=9993 device=cpu
+[primary_quick_A_shakespeare_rnn_seed42] step 25/500 loss=4.1852 ppl=65.71 lr=0.000500 grad=0.618 tok/s=314449
+[primary_quick_A_shakespeare_rnn_seed42] step 50/500 loss=3.7294 ppl=41.65 lr=0.001000 grad=0.833 tok/s=352751
+[primary_quick_A_shakespeare_rnn_seed42] step 75/500 loss=3.3700 ppl=29.08 lr=0.000994 grad=0.350 tok/s=347482
+[primary_quick_A_shakespeare_rnn_seed42] step 100/500 loss=3.3277 ppl=27.87 lr=0.000974 grad=0.184 tok/s=263498
+[primary_quick_A_shakespeare_rnn_seed42] eval step 100 val_loss=3.3365 val_ppl=28.12 acc=0.152 best=3.3365
+[primary_quick_A_shakespeare_rnn_seed42] step 125/500 loss=3.3284 ppl=27.89 lr=0.000941 grad=0.165 tok/s=224519
+[primary_quick_A_shakespeare_rnn_seed42] step 150/500 loss=3.3149 ppl=27.52 lr=0.000897 grad=0.155 tok/s=286029
+[primary_quick_A_shakespeare_rnn_seed42] step 175/500 loss=3.3081 ppl=27.33 lr=0.000842 grad=0.157 tok/s=297385
+[primary_quick_A_shakespeare_rnn_seed42] step 200/500 loss=3.3142 ppl=27.50 lr=0.000778 grad=0.220 tok/s=161970
+[primary_quick_A_shakespeare_rnn_seed42] eval step 200 val_loss=3.2867 val_ppl=26.75 acc=0.151 best=3.2867
+[primary_quick_A_shakespeare_rnn_seed42] step 225/500 loss=3.2495 ppl=25.78 lr=0.000707 grad=0.198 tok/s=126860
+[primary_quick_A_shakespeare_rnn_seed42] step 250/500 loss=3.1890 ppl=24.27 lr=0.000631 grad=0.245 tok/s=243665
+[primary_quick_A_shakespeare_rnn_seed42] step 275/500 loss=3.1413 ppl=23.13 lr=0.000553 grad=0.197 tok/s=161126
+[primary_quick_A_shakespeare_rnn_seed42] step 300/500 loss=3.0986 ppl=22.17 lr=0.000475 grad=0.185 tok/s=299585
+[primary_quick_A_shakespeare_rnn_seed42] eval step 300 val_loss=3.0810 val_ppl=21.78 acc=0.175 best=3.0810
+[primary_quick_A_shakespeare_rnn_seed42] step 325/500 loss=3.0576 ppl=21.28 lr=0.000399 grad=0.168 tok/s=245516
+[primary_quick_A_shakespeare_rnn_seed42] step 350/500 loss=3.0395 ppl=20.89 lr=0.000328 grad=0.173 tok/s=326794
+[primary_quick_A_shakespeare_rnn_seed42] step 375/500 loss=3.0137 ppl=20.36 lr=0.000263 grad=0.167 tok/s=344579
+[primary_quick_A_shakespeare_rnn_seed42] step 400/500 loss=3.0056 ppl=20.20 lr=0.000207 grad=0.162 tok/s=346640
+[primary_quick_A_shakespeare_rnn_seed42] eval step 400 val_loss=2.9960 val_ppl=20.00 acc=0.195 best=2.9960
+[primary_quick_A_shakespeare_rnn_seed42] step 425/500 loss=2.9867 ppl=19.82 lr=0.000162 grad=0.162 tok/s=235556
+[primary_quick_A_shakespeare_rnn_seed42] step 450/500 loss=2.9781 ppl=19.65 lr=0.000128 grad=0.169 tok/s=349064
+[primary_quick_A_shakespeare_rnn_seed42] step 475/500 loss=2.9853 ppl=19.79 lr=0.000107 grad=0.168 tok/s=344743
+[primary_quick_A_shakespeare_rnn_seed42] step 500/500 loss=2.9649 ppl=19.39 lr=0.000100 grad=0.164 tok/s=329249
+[primary_quick_A_shakespeare_rnn_seed42] eval step 500 val_loss=2.9689 val_ppl=19.47 acc=0.197 best=2.9689
+[primary_quick_A_shakespeare_rnn_seed42] completed: steps=500 best_val_loss=2.9688875102996826 val_ppl=19.47024709369415 time=4.074s tok/s=251347.5
+[runner] primary_quick_A_shakespeare_rnn_seed42 done in 4.566s test_loss=2.9670 test_ppl=19.43
+[runner] primary_quick_B_shakespeare_nanogpt_seed42: model=nanogpt dataset=shakespeare seed=42 profile=quick vocab=69 params=9958 max_steps=504
+[primary_quick_B_shakespeare_nanogpt_seed42] start nanogpt on shakespeare seed=42 steps=0->504 params=9958 device=cpu
+[primary_quick_B_shakespeare_nanogpt_seed42] step 25/504 loss=4.2223 ppl=68.19 lr=0.000500 grad=0.379 tok/s=131624
+[primary_quick_B_shakespeare_nanogpt_seed42] step 50/504 loss=4.0483 ppl=57.30 lr=0.001000 grad=0.679 tok/s=131733
+[primary_quick_B_shakespeare_nanogpt_seed42] step 75/504 loss=3.7807 ppl=43.85 lr=0.000994 grad=0.606 tok/s=153721
+[primary_quick_B_shakespeare_nanogpt_seed42] step 100/504 loss=3.5674 ppl=35.43 lr=0.000974 grad=0.517 tok/s=188479
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 100 val_loss=3.4921 val_ppl=32.85 acc=0.153 best=3.4921
+[primary_quick_B_shakespeare_nanogpt_seed42] step 125/504 loss=3.4227 ppl=30.65 lr=0.000942 grad=0.493 tok/s=128783
+[primary_quick_B_shakespeare_nanogpt_seed42] step 150/504 loss=3.3125 ppl=27.45 lr=0.000898 grad=0.455 tok/s=184830
+[primary_quick_B_shakespeare_nanogpt_seed42] step 175/504 loss=3.2428 ppl=25.60 lr=0.000844 grad=0.361 tok/s=184949
+[primary_quick_B_shakespeare_nanogpt_seed42] step 200/504 loss=3.1810 ppl=24.07 lr=0.000781 grad=0.376 tok/s=185505
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 200 val_loss=3.1483 val_ppl=23.30 acc=0.164 best=3.1483
+[primary_quick_B_shakespeare_nanogpt_seed42] step 225/504 loss=3.1131 ppl=22.49 lr=0.000711 grad=0.441 tok/s=139813
+[primary_quick_B_shakespeare_nanogpt_seed42] step 250/504 loss=3.0525 ppl=21.17 lr=0.000637 grad=0.555 tok/s=192184
+[primary_quick_B_shakespeare_nanogpt_seed42] step 275/504 loss=3.0084 ppl=20.25 lr=0.000559 grad=0.598 tok/s=161169
+[primary_quick_B_shakespeare_nanogpt_seed42] step 300/504 loss=2.9699 ppl=19.49 lr=0.000482 grad=0.474 tok/s=186485
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 300 val_loss=2.9580 val_ppl=19.26 acc=0.210 best=2.9580
+[primary_quick_B_shakespeare_nanogpt_seed42] step 325/504 loss=2.9362 ppl=18.84 lr=0.000406 grad=0.551 tok/s=143001
+[primary_quick_B_shakespeare_nanogpt_seed42] step 350/504 loss=2.9198 ppl=18.54 lr=0.000335 grad=0.541 tok/s=192645
+[primary_quick_B_shakespeare_nanogpt_seed42] step 375/504 loss=2.9022 ppl=18.21 lr=0.000270 grad=0.530 tok/s=195556
+[primary_quick_B_shakespeare_nanogpt_seed42] step 400/504 loss=2.8908 ppl=18.01 lr=0.000214 grad=0.558 tok/s=192716
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 400 val_loss=2.8840 val_ppl=17.88 acc=0.237 best=2.8840
+[primary_quick_B_shakespeare_nanogpt_seed42] step 425/504 loss=2.8738 ppl=17.70 lr=0.000167 grad=0.527 tok/s=99746
+[primary_quick_B_shakespeare_nanogpt_seed42] step 450/504 loss=2.8655 ppl=17.56 lr=0.000132 grad=0.606 tok/s=132511
+[primary_quick_B_shakespeare_nanogpt_seed42] step 475/504 loss=2.8735 ppl=17.70 lr=0.000110 grad=0.568 tok/s=136646
+[primary_quick_B_shakespeare_nanogpt_seed42] step 500/504 loss=2.8520 ppl=17.32 lr=0.000100 grad=0.529 tok/s=135575
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 500 val_loss=2.8576 val_ppl=17.42 acc=0.240 best=2.8576
+[primary_quick_B_shakespeare_nanogpt_seed42] eval step 504 val_loss=2.8571 val_ppl=17.41 acc=0.241 best=2.8571
+[primary_quick_B_shakespeare_nanogpt_seed42] completed: steps=504 best_val_loss=2.8571400451660156 val_ppl=17.411659102076644 time=6.9907s tok/s=147651.5
+[runner] primary_quick_B_shakespeare_nanogpt_seed42 done in 7.632s test_loss=2.8649 test_ppl=17.55
+[runner] primary_quick_B_shakespeare_lstm_seed42: model=lstm dataset=shakespeare seed=42 profile=quick vocab=69 params=9979 max_steps=503
+[primary_quick_B_shakespeare_lstm_seed42] start lstm on shakespeare seed=42 steps=0->503 params=9979 device=cpu
+[primary_quick_B_shakespeare_lstm_seed42] step 25/503 loss=4.2312 ppl=68.80 lr=0.000500 grad=0.206 tok/s=330109
+[primary_quick_B_shakespeare_lstm_seed42] step 50/503 loss=4.2016 ppl=66.79 lr=0.001000 grad=0.227 tok/s=400169
+[primary_quick_B_shakespeare_lstm_seed42] step 75/503 loss=3.9329 ppl=51.06 lr=0.000994 grad=0.502 tok/s=405224
+[primary_quick_B_shakespeare_lstm_seed42] step 100/503 loss=3.4828 ppl=32.55 lr=0.000974 grad=0.390 tok/s=389021
+[primary_quick_B_shakespeare_lstm_seed42] eval step 100 val_loss=3.4103 val_ppl=30.27 acc=0.152 best=3.4103
+[primary_quick_B_shakespeare_lstm_seed42] step 125/503 loss=3.3717 ppl=29.13 lr=0.000942 grad=0.217 tok/s=203187
+[primary_quick_B_shakespeare_lstm_seed42] step 150/503 loss=3.3319 ppl=27.99 lr=0.000898 grad=0.098 tok/s=374135
+[primary_quick_B_shakespeare_lstm_seed42] step 175/503 loss=3.3167 ppl=27.57 lr=0.000844 grad=0.091 tok/s=369195
+[primary_quick_B_shakespeare_lstm_seed42] step 200/503 loss=3.2932 ppl=26.93 lr=0.000780 grad=0.111 tok/s=373980
+[primary_quick_B_shakespeare_lstm_seed42] eval step 200 val_loss=3.2727 val_ppl=26.38 acc=0.152 best=3.2727
+[primary_quick_B_shakespeare_lstm_seed42] step 225/503 loss=3.2493 ppl=25.77 lr=0.000710 grad=0.097 tok/s=208084
+[primary_quick_B_shakespeare_lstm_seed42] step 250/503 loss=3.2194 ppl=25.01 lr=0.000635 grad=0.089 tok/s=303105
+[primary_quick_B_shakespeare_lstm_seed42] step 275/503 loss=3.2033 ppl=24.61 lr=0.000558 grad=0.087 tok/s=236113
+[primary_quick_B_shakespeare_lstm_seed42] step 300/503 loss=3.1883 ppl=24.25 lr=0.000480 grad=0.088 tok/s=304738
+[primary_quick_B_shakespeare_lstm_seed42] eval step 300 val_loss=3.1840 val_ppl=24.14 acc=0.152 best=3.1840
+[primary_quick_B_shakespeare_lstm_seed42] step 325/503 loss=3.1702 ppl=23.81 lr=0.000404 grad=0.088 tok/s=150748
+[primary_quick_B_shakespeare_lstm_seed42] step 350/503 loss=3.1635 ppl=23.65 lr=0.000333 grad=0.089 tok/s=303213
+[primary_quick_B_shakespeare_lstm_seed42] step 375/503 loss=3.1568 ppl=23.50 lr=0.000268 grad=0.094 tok/s=302836
+[primary_quick_B_shakespeare_lstm_seed42] step 400/503 loss=3.1441 ppl=23.20 lr=0.000212 grad=0.094 tok/s=298345
+[primary_quick_B_shakespeare_lstm_seed42] eval step 400 val_loss=3.1447 val_ppl=23.21 acc=0.157 best=3.1447
+[primary_quick_B_shakespeare_lstm_seed42] step 425/503 loss=3.1368 ppl=23.03 lr=0.000166 grad=0.096 tok/s=206560
+[primary_quick_B_shakespeare_lstm_seed42] step 450/503 loss=3.1304 ppl=22.88 lr=0.000131 grad=0.101 tok/s=298072
+[primary_quick_B_shakespeare_lstm_seed42] step 475/503 loss=3.1363 ppl=23.02 lr=0.000109 grad=0.101 tok/s=293680
+[primary_quick_B_shakespeare_lstm_seed42] step 500/503 loss=3.1256 ppl=22.77 lr=0.000100 grad=0.099 tok/s=288523
+[primary_quick_B_shakespeare_lstm_seed42] eval step 500 val_loss=3.1280 val_ppl=22.83 acc=0.157 best=3.1280
+[primary_quick_B_shakespeare_lstm_seed42] eval step 503 val_loss=3.1276 val_ppl=22.82 acc=0.157 best=3.1276
+[primary_quick_B_shakespeare_lstm_seed42] completed: steps=503 best_val_loss=3.1276293563842774 val_ppl=22.819817713434997 time=3.854s tok/s=267294.35
+[runner] primary_quick_B_shakespeare_lstm_seed42 done in 4.382s test_loss=3.1494 test_ppl=23.32
+[runner] primary_quick_B_shakespeare_gru_seed42: model=gru dataset=shakespeare seed=42 profile=quick vocab=69 params=9993 max_steps=502
+[primary_quick_B_shakespeare_gru_seed42] start gru on shakespeare seed=42 steps=0->502 params=9993 device=cpu
+[primary_quick_B_shakespeare_gru_seed42] step 25/502 loss=4.2308 ppl=68.77 lr=0.000500 grad=0.207 tok/s=204877
+[primary_quick_B_shakespeare_gru_seed42] step 50/502 loss=4.1867 ppl=65.80 lr=0.001000 grad=0.263 tok/s=143908
+[primary_quick_B_shakespeare_gru_seed42] step 75/502 loss=3.8662 ppl=47.76 lr=0.000994 grad=0.531 tok/s=109062
+[primary_quick_B_shakespeare_gru_seed42] step 100/502 loss=3.4712 ppl=32.17 lr=0.000974 grad=0.409 tok/s=103652
+[primary_quick_B_shakespeare_gru_seed42] eval step 100 val_loss=3.3972 val_ppl=29.88 acc=0.152 best=3.3972
+[primary_quick_B_shakespeare_gru_seed42] step 125/502 loss=3.3571 ppl=28.71 lr=0.000942 grad=0.240 tok/s=84181
+[primary_quick_B_shakespeare_gru_seed42] step 150/502 loss=3.2964 ppl=27.02 lr=0.000898 grad=0.134 tok/s=102680
+[primary_quick_B_shakespeare_gru_seed42] step 175/502 loss=3.2507 ppl=25.81 lr=0.000843 grad=0.102 tok/s=103161
+[primary_quick_B_shakespeare_gru_seed42] step 200/502 loss=3.2183 ppl=24.99 lr=0.000779 grad=0.098 tok/s=103714
+[primary_quick_B_shakespeare_gru_seed42] eval step 200 val_loss=3.2051 val_ppl=24.66 acc=0.151 best=3.2051
+[primary_quick_B_shakespeare_gru_seed42] step 225/502 loss=3.1881 ppl=24.24 lr=0.000709 grad=0.096 tok/s=88242
+[primary_quick_B_shakespeare_gru_seed42] step 250/502 loss=3.1624 ppl=23.63 lr=0.000634 grad=0.099 tok/s=193172
+[primary_quick_B_shakespeare_gru_seed42] step 275/502 loss=3.1432 ppl=23.18 lr=0.000556 grad=0.103 tok/s=168906
+[primary_quick_B_shakespeare_gru_seed42] step 300/502 loss=3.1239 ppl=22.73 lr=0.000478 grad=0.109 tok/s=211118
+[primary_quick_B_shakespeare_gru_seed42] eval step 300 val_loss=3.1169 val_ppl=22.58 acc=0.178 best=3.1169
+[primary_quick_B_shakespeare_gru_seed42] step 325/502 loss=3.1009 ppl=22.22 lr=0.000403 grad=0.109 tok/s=100198
+[primary_quick_B_shakespeare_gru_seed42] step 350/502 loss=3.0920 ppl=22.02 lr=0.000331 grad=0.108 tok/s=153330
+[primary_quick_B_shakespeare_gru_seed42] step 375/502 loss=3.0804 ppl=21.77 lr=0.000267 grad=0.110 tok/s=102762
+[primary_quick_B_shakespeare_gru_seed42] step 400/502 loss=3.0697 ppl=21.54 lr=0.000210 grad=0.109 tok/s=104031
+[primary_quick_B_shakespeare_gru_seed42] eval step 400 val_loss=3.0674 val_ppl=21.49 acc=0.186 best=3.0674
+[primary_quick_B_shakespeare_gru_seed42] step 425/502 loss=3.0575 ppl=21.27 lr=0.000165 grad=0.108 tok/s=83682
+[primary_quick_B_shakespeare_gru_seed42] step 450/502 loss=3.0507 ppl=21.13 lr=0.000130 grad=0.112 tok/s=103149
+[primary_quick_B_shakespeare_gru_seed42] step 475/502 loss=3.0583 ppl=21.29 lr=0.000108 grad=0.110 tok/s=103091
+[primary_quick_B_shakespeare_gru_seed42] step 500/502 loss=3.0444 ppl=21.00 lr=0.000100 grad=0.107 tok/s=102149
+[primary_quick_B_shakespeare_gru_seed42] eval step 500 val_loss=3.0482 val_ppl=21.08 acc=0.183 best=3.0482
+[primary_quick_B_shakespeare_gru_seed42] eval step 502 val_loss=3.0479 val_ppl=21.07 acc=0.183 best=3.0479
+[primary_quick_B_shakespeare_gru_seed42] completed: steps=502 best_val_loss=3.047893419265747 val_ppl=21.070910063497454 time=9.2338s tok/s=111340.73
+[runner] primary_quick_B_shakespeare_gru_seed42 done in 9.708s test_loss=3.0550 test_ppl=21.22
+[runner] primary_quick_B_shakespeare_rnn_seed42: model=rnn dataset=shakespeare seed=42 profile=quick vocab=69 params=9993 max_steps=502
+[primary_quick_B_shakespeare_rnn_seed42] start rnn on shakespeare seed=42 steps=0->502 params=9993 device=cpu
+[primary_quick_B_shakespeare_rnn_seed42] step 25/502 loss=4.1852 ppl=65.71 lr=0.000500 grad=0.618 tok/s=376393
+[primary_quick_B_shakespeare_rnn_seed42] step 50/502 loss=3.7294 ppl=41.65 lr=0.001000 grad=0.833 tok/s=372195
+[primary_quick_B_shakespeare_rnn_seed42] step 75/502 loss=3.3700 ppl=29.08 lr=0.000994 grad=0.350 tok/s=368310
+[primary_quick_B_shakespeare_rnn_seed42] step 100/502 loss=3.3277 ppl=27.87 lr=0.000974 grad=0.184 tok/s=380339
+[primary_quick_B_shakespeare_rnn_seed42] eval step 100 val_loss=3.3365 val_ppl=28.12 acc=0.152 best=3.3365
+[primary_quick_B_shakespeare_rnn_seed42] step 125/502 loss=3.3284 ppl=27.89 lr=0.000942 grad=0.165 tok/s=262885
+[primary_quick_B_shakespeare_rnn_seed42] step 150/502 loss=3.3149 ppl=27.52 lr=0.000898 grad=0.156 tok/s=373905
+[primary_quick_B_shakespeare_rnn_seed42] step 175/502 loss=3.3081 ppl=27.33 lr=0.000843 grad=0.157 tok/s=369431
+[primary_quick_B_shakespeare_rnn_seed42] step 200/502 loss=3.3141 ppl=27.50 lr=0.000779 grad=0.263 tok/s=372190
+[primary_quick_B_shakespeare_rnn_seed42] eval step 200 val_loss=3.2862 val_ppl=26.74 acc=0.151 best=3.2862
+[primary_quick_B_shakespeare_rnn_seed42] step 225/502 loss=3.2501 ppl=25.79 lr=0.000709 grad=0.198 tok/s=264174
+[primary_quick_B_shakespeare_rnn_seed42] step 250/502 loss=3.1900 ppl=24.29 lr=0.000634 grad=0.245 tok/s=381695
+[primary_quick_B_shakespeare_rnn_seed42] step 275/502 loss=3.1415 ppl=23.14 lr=0.000556 grad=0.183 tok/s=195951
+[primary_quick_B_shakespeare_rnn_seed42] step 300/502 loss=3.0977 ppl=22.15 lr=0.000478 grad=0.184 tok/s=180342
+[primary_quick_B_shakespeare_rnn_seed42] eval step 300 val_loss=3.0796 val_ppl=21.75 acc=0.176 best=3.0796
+[primary_quick_B_shakespeare_rnn_seed42] step 325/502 loss=3.0563 ppl=21.25 lr=0.000403 grad=0.167 tok/s=141612
+[primary_quick_B_shakespeare_rnn_seed42] step 350/502 loss=3.0380 ppl=20.86 lr=0.000331 grad=0.188 tok/s=193653
+[primary_quick_B_shakespeare_rnn_seed42] step 375/502 loss=3.0128 ppl=20.34 lr=0.000267 grad=0.166 tok/s=341500
+[primary_quick_B_shakespeare_rnn_seed42] step 400/502 loss=3.0050 ppl=20.19 lr=0.000210 grad=0.162 tok/s=357003
+[primary_quick_B_shakespeare_rnn_seed42] eval step 400 val_loss=2.9955 val_ppl=20.00 acc=0.194 best=2.9955
+[primary_quick_B_shakespeare_rnn_seed42] step 425/502 loss=2.9862 ppl=19.81 lr=0.000165 grad=0.162 tok/s=181741
+[primary_quick_B_shakespeare_rnn_seed42] step 450/502 loss=2.9775 ppl=19.64 lr=0.000130 grad=0.169 tok/s=195470
+[primary_quick_B_shakespeare_rnn_seed42] step 475/502 loss=2.9848 ppl=19.78 lr=0.000108 grad=0.168 tok/s=196034
+[primary_quick_B_shakespeare_rnn_seed42] step 500/502 loss=2.9644 ppl=19.38 lr=0.000100 grad=0.163 tok/s=346543
+[primary_quick_B_shakespeare_rnn_seed42] eval step 500 val_loss=2.9683 val_ppl=19.46 acc=0.197 best=2.9683
+[primary_quick_B_shakespeare_rnn_seed42] eval step 502 val_loss=2.9679 val_ppl=19.45 acc=0.197 best=2.9679
+[primary_quick_B_shakespeare_rnn_seed42] completed: steps=502 best_val_loss=2.967879409790039 val_ppl=19.450629017833684 time=4.0993s tok/s=250797.91
+[runner] primary_quick_B_shakespeare_rnn_seed42 done in 4.626s test_loss=2.9662 test_ppl=19.42
+[matrix] finished dataset=shakespeare rows=10
+[runner] primary_quick_A_names_ultron_seed42: model=ultron dataset=names seed=42 profile=quick vocab=30 params=9975 max_steps=500
+[primary_quick_A_names_ultron_seed42] start ultron on names seed=42 steps=0->500 params=9975 device=cpu
+[primary_quick_A_names_ultron_seed42] step 25/500 loss=3.6979 ppl=40.36 lr=0.000500 grad=1.800 tok/s=255599
+[primary_quick_A_names_ultron_seed42] step 50/500 loss=3.0934 ppl=22.05 lr=0.001000 grad=0.686 tok/s=256052
+[primary_quick_A_names_ultron_seed42] step 75/500 loss=2.8158 ppl=16.71 lr=0.000994 grad=0.319 tok/s=246895
+[primary_quick_A_names_ultron_seed42] step 100/500 loss=2.6059 ppl=13.54 lr=0.000974 grad=0.321 tok/s=257300
+[primary_quick_A_names_ultron_seed42] eval step 100 val_loss=2.5063 val_ppl=12.26 acc=0.274 best=2.5063
+[primary_quick_A_names_ultron_seed42] step 125/500 loss=2.4686 ppl=11.81 lr=0.000941 grad=0.232 tok/s=163399
+[primary_quick_A_names_ultron_seed42] step 150/500 loss=2.4121 ppl=11.16 lr=0.000897 grad=0.230 tok/s=256196
+[primary_quick_A_names_ultron_seed42] step 175/500 loss=2.3596 ppl=10.59 lr=0.000842 grad=0.293 tok/s=256094
+[primary_quick_A_names_ultron_seed42] step 200/500 loss=2.3155 ppl=10.13 lr=0.000778 grad=0.381 tok/s=248949
+[primary_quick_A_names_ultron_seed42] eval step 200 val_loss=2.3084 val_ppl=10.06 acc=0.319 best=2.3084
+[primary_quick_A_names_ultron_seed42] step 225/500 loss=2.2917 ppl=9.89 lr=0.000707 grad=0.354 tok/s=178630
+[primary_quick_A_names_ultron_seed42] step 250/500 loss=2.2625 ppl=9.61 lr=0.000631 grad=0.419 tok/s=164446
+[primary_quick_A_names_ultron_seed42] step 275/500 loss=2.2362 ppl=9.36 lr=0.000553 grad=0.436 tok/s=147889
+[primary_quick_A_names_ultron_seed42] step 300/500 loss=2.2188 ppl=9.20 lr=0.000475 grad=0.440 tok/s=212395
+[primary_quick_A_names_ultron_seed42] eval step 300 val_loss=2.2116 val_ppl=9.13 acc=0.338 best=2.2116
+[primary_quick_A_names_ultron_seed42] step 325/500 loss=2.2088 ppl=9.10 lr=0.000399 grad=0.490 tok/s=129849
+[primary_quick_A_names_ultron_seed42] step 350/500 loss=2.1932 ppl=8.96 lr=0.000328 grad=0.397 tok/s=160939
+[primary_quick_A_names_ultron_seed42] step 375/500 loss=2.1921 ppl=8.95 lr=0.000263 grad=0.443 tok/s=162754
+[primary_quick_A_names_ultron_seed42] step 400/500 loss=2.1855 ppl=8.90 lr=0.000207 grad=0.556 tok/s=161939
+[primary_quick_A_names_ultron_seed42] eval step 400 val_loss=2.1775 val_ppl=8.82 acc=0.348 best=2.1775
+[primary_quick_A_names_ultron_seed42] step 425/500 loss=2.1757 ppl=8.81 lr=0.000162 grad=0.465 tok/s=114809
+[primary_quick_A_names_ultron_seed42] step 450/500 loss=2.1711 ppl=8.77 lr=0.000128 grad=0.428 tok/s=161002
+[primary_quick_A_names_ultron_seed42] step 475/500 loss=2.1700 ppl=8.76 lr=0.000107 grad=0.479 tok/s=162256
+[primary_quick_A_names_ultron_seed42] step 500/500 loss=2.1668 ppl=8.73 lr=0.000100 grad=0.412 tok/s=163038
+[primary_quick_A_names_ultron_seed42] eval step 500 val_loss=2.1654 val_ppl=8.72 acc=0.351 best=2.1654
+[primary_quick_A_names_ultron_seed42] completed: steps=500 best_val_loss=2.165372076034546 val_ppl=8.717845014677183 time=5.8023s tok/s=176481.01
+[runner] primary_quick_A_names_ultron_seed42 done in 6.489s test_loss=2.1767 test_ppl=8.82
+[runner] primary_quick_A_names_nanogpt_seed42: model=nanogpt dataset=names seed=42 profile=quick vocab=30 params=9972 max_steps=500
+[primary_quick_A_names_nanogpt_seed42] start nanogpt on names seed=42 steps=0->500 params=9972 device=cpu
+[primary_quick_A_names_nanogpt_seed42] step 25/500 loss=3.3508 ppl=28.53 lr=0.000500 grad=1.140 tok/s=227162
+[primary_quick_A_names_nanogpt_seed42] step 50/500 loss=3.1618 ppl=23.61 lr=0.001000 grad=0.703 tok/s=225497
+[primary_quick_A_names_nanogpt_seed42] step 75/500 loss=2.9382 ppl=18.88 lr=0.000994 grad=0.638 tok/s=227169
+[primary_quick_A_names_nanogpt_seed42] step 100/500 loss=2.7802 ppl=16.12 lr=0.000974 grad=0.628 tok/s=225330
+[primary_quick_A_names_nanogpt_seed42] eval step 100 val_loss=2.7087 val_ppl=15.01 acc=0.294 best=2.7087
+[primary_quick_A_names_nanogpt_seed42] step 125/500 loss=2.6492 ppl=14.14 lr=0.000941 grad=0.551 tok/s=166737
+[primary_quick_A_names_nanogpt_seed42] step 150/500 loss=2.5334 ppl=12.60 lr=0.000897 grad=0.510 tok/s=202099
+[primary_quick_A_names_nanogpt_seed42] step 175/500 loss=2.4246 ppl=11.30 lr=0.000842 grad=0.549 tok/s=218377
+[primary_quick_A_names_nanogpt_seed42] step 200/500 loss=2.3558 ppl=10.55 lr=0.000778 grad=0.513 tok/s=228133
+[primary_quick_A_names_nanogpt_seed42] eval step 200 val_loss=2.3322 val_ppl=10.30 acc=0.313 best=2.3322
+[primary_quick_A_names_nanogpt_seed42] step 225/500 loss=2.3130 ppl=10.10 lr=0.000707 grad=0.497 tok/s=128837
+[primary_quick_A_names_nanogpt_seed42] step 250/500 loss=2.2838 ppl=9.81 lr=0.000631 grad=0.758 tok/s=166186
+[primary_quick_A_names_nanogpt_seed42] step 275/500 loss=2.2575 ppl=9.56 lr=0.000553 grad=0.862 tok/s=183017
+[primary_quick_A_names_nanogpt_seed42] step 300/500 loss=2.2413 ppl=9.41 lr=0.000475 grad=1.109 tok/s=214438
+[primary_quick_A_names_nanogpt_seed42] eval step 300 val_loss=2.2342 val_ppl=9.34 acc=0.334 best=2.2342
+[primary_quick_A_names_nanogpt_seed42] step 325/500 loss=2.2335 ppl=9.33 lr=0.000399 grad=1.209 tok/s=159262
+[primary_quick_A_names_nanogpt_seed42] step 350/500 loss=2.2201 ppl=9.21 lr=0.000328 grad=1.251 tok/s=215694
+[primary_quick_A_names_nanogpt_seed42] step 375/500 loss=2.2176 ppl=9.19 lr=0.000263 grad=1.122 tok/s=217136
+[primary_quick_A_names_nanogpt_seed42] step 400/500 loss=2.2133 ppl=9.15 lr=0.000207 grad=1.115 tok/s=213576
+[primary_quick_A_names_nanogpt_seed42] eval step 400 val_loss=2.2055 val_ppl=9.07 acc=0.340 best=2.2055
+[primary_quick_A_names_nanogpt_seed42] step 425/500 loss=2.2035 ppl=9.06 lr=0.000162 grad=1.506 tok/s=143389
+[primary_quick_A_names_nanogpt_seed42] step 450/500 loss=2.1999 ppl=9.02 lr=0.000128 grad=1.554 tok/s=162191
+[primary_quick_A_names_nanogpt_seed42] step 475/500 loss=2.1976 ppl=9.00 lr=0.000107 grad=1.225 tok/s=161581
+[primary_quick_A_names_nanogpt_seed42] step 500/500 loss=2.1943 ppl=8.97 lr=0.000100 grad=1.359 tok/s=162009
+[primary_quick_A_names_nanogpt_seed42] eval step 500 val_loss=2.1930 val_ppl=8.96 acc=0.341 best=2.1930
+[primary_quick_A_names_nanogpt_seed42] completed: steps=500 best_val_loss=2.1929779720306395 val_ppl=8.961861588953695 time=5.6376s tok/s=181636.89
+[runner] primary_quick_A_names_nanogpt_seed42 done in 6.218s test_loss=2.2034 test_ppl=9.06
+[runner] primary_quick_B_names_nanogpt_seed42: model=nanogpt dataset=names seed=42 profile=quick vocab=30 params=9972 max_steps=500
+[primary_quick_B_names_nanogpt_seed42] start nanogpt on names seed=42 steps=0->500 params=9972 device=cpu
+[primary_quick_B_names_nanogpt_seed42] step 25/500 loss=3.3508 ppl=28.53 lr=0.000500 grad=1.140 tok/s=227410
+[primary_quick_B_names_nanogpt_seed42] step 50/500 loss=3.1618 ppl=23.61 lr=0.001000 grad=0.703 tok/s=225133
+[primary_quick_B_names_nanogpt_seed42] step 75/500 loss=2.9382 ppl=18.88 lr=0.000994 grad=0.638 tok/s=194090
+[primary_quick_B_names_nanogpt_seed42] step 100/500 loss=2.7802 ppl=16.12 lr=0.000974 grad=0.628 tok/s=222737
+[primary_quick_B_names_nanogpt_seed42] eval step 100 val_loss=2.7087 val_ppl=15.01 acc=0.294 best=2.7087
+[primary_quick_B_names_nanogpt_seed42] step 125/500 loss=2.6492 ppl=14.14 lr=0.000941 grad=0.551 tok/s=119985
+[primary_quick_B_names_nanogpt_seed42] step 150/500 loss=2.5334 ppl=12.60 lr=0.000897 grad=0.510 tok/s=155947
+[primary_quick_B_names_nanogpt_seed42] step 175/500 loss=2.4246 ppl=11.30 lr=0.000842 grad=0.549 tok/s=155339
+[primary_quick_B_names_nanogpt_seed42] step 200/500 loss=2.3558 ppl=10.55 lr=0.000778 grad=0.513 tok/s=148281
+[primary_quick_B_names_nanogpt_seed42] eval step 200 val_loss=2.3322 val_ppl=10.30 acc=0.313 best=2.3322
+[primary_quick_B_names_nanogpt_seed42] step 225/500 loss=2.3130 ppl=10.10 lr=0.000707 grad=0.497 tok/s=111767
+[primary_quick_B_names_nanogpt_seed42] step 250/500 loss=2.2838 ppl=9.81 lr=0.000631 grad=0.758 tok/s=140165
+[primary_quick_B_names_nanogpt_seed42] step 275/500 loss=2.2575 ppl=9.56 lr=0.000553 grad=0.862 tok/s=127864
+[primary_quick_B_names_nanogpt_seed42] step 300/500 loss=2.2413 ppl=9.41 lr=0.000475 grad=1.109 tok/s=136980
+[primary_quick_B_names_nanogpt_seed42] eval step 300 val_loss=2.2342 val_ppl=9.34 acc=0.334 best=2.2342
+[primary_quick_B_names_nanogpt_seed42] step 325/500 loss=2.2335 ppl=9.33 lr=0.000399 grad=1.209 tok/s=108233
+[primary_quick_B_names_nanogpt_seed42] step 350/500 loss=2.2201 ppl=9.21 lr=0.000328 grad=1.251 tok/s=187852
+[primary_quick_B_names_nanogpt_seed42] step 375/500 loss=2.2176 ppl=9.19 lr=0.000263 grad=1.122 tok/s=187577
+[primary_quick_B_names_nanogpt_seed42] step 400/500 loss=2.2133 ppl=9.15 lr=0.000207 grad=1.115 tok/s=185949
+[primary_quick_B_names_nanogpt_seed42] eval step 400 val_loss=2.2055 val_ppl=9.07 acc=0.340 best=2.2055
+[primary_quick_B_names_nanogpt_seed42] step 425/500 loss=2.2035 ppl=9.06 lr=0.000162 grad=1.506 tok/s=137297
+[primary_quick_B_names_nanogpt_seed42] step 450/500 loss=2.1999 ppl=9.02 lr=0.000128 grad=1.554 tok/s=183319
+[primary_quick_B_names_nanogpt_seed42] step 475/500 loss=2.1976 ppl=9.00 lr=0.000107 grad=1.225 tok/s=167415
+[primary_quick_B_names_nanogpt_seed42] step 500/500 loss=2.1943 ppl=8.97 lr=0.000100 grad=1.359 tok/s=175965
+[primary_quick_B_names_nanogpt_seed42] eval step 500 val_loss=2.1930 val_ppl=8.96 acc=0.341 best=2.1930
+[primary_quick_B_names_nanogpt_seed42] completed: steps=500 best_val_loss=2.1929779720306395 val_ppl=8.961861588953695 time=6.6695s tok/s=153535.25
+[runner] primary_quick_B_names_nanogpt_seed42 done in 7.422s test_loss=2.2034 test_ppl=9.06
+[matrix] finished dataset=names rows=4
+[runner] primary_quick_A_tinystories_ultron_seed42: model=ultron dataset=tinystories seed=42 profile=quick vocab=94 params=10007 max_steps=500
+[primary_quick_A_tinystories_ultron_seed42] start ultron on tinystories seed=42 steps=0->500 params=10007 device=cpu
+[primary_quick_A_tinystories_ultron_seed42] step 25/500 loss=4.8554 ppl=128.43 lr=0.000500 grad=1.858 tok/s=223626
+[primary_quick_A_tinystories_ultron_seed42] step 50/500 loss=4.0822 ppl=59.28 lr=0.001000 grad=1.121 tok/s=211282
+[primary_quick_A_tinystories_ultron_seed42] step 75/500 loss=3.5007 ppl=33.14 lr=0.000994 grad=0.553 tok/s=206201
+[primary_quick_A_tinystories_ultron_seed42] step 100/500 loss=3.2496 ppl=25.78 lr=0.000974 grad=0.347 tok/s=203738
+[primary_quick_A_tinystories_ultron_seed42] eval step 100 val_loss=3.1739 val_ppl=23.90 acc=0.190 best=3.1739
+[primary_quick_A_tinystories_ultron_seed42] step 125/500 loss=3.1314 ppl=22.91 lr=0.000941 grad=0.231 tok/s=141061
+[primary_quick_A_tinystories_ultron_seed42] step 150/500 loss=3.0407 ppl=20.92 lr=0.000897 grad=0.241 tok/s=202046
+[primary_quick_A_tinystories_ultron_seed42] step 175/500 loss=2.9669 ppl=19.43 lr=0.000842 grad=0.297 tok/s=201268
+[primary_quick_A_tinystories_ultron_seed42] step 200/500 loss=2.8975 ppl=18.13 lr=0.000778 grad=0.289 tok/s=202749
+[primary_quick_A_tinystories_ultron_seed42] eval step 200 val_loss=2.8670 val_ppl=17.58 acc=0.247 best=2.8670
+[primary_quick_A_tinystories_ultron_seed42] step 225/500 loss=2.8372 ppl=17.07 lr=0.000707 grad=0.352 tok/s=142280
+[primary_quick_A_tinystories_ultron_seed42] step 250/500 loss=2.7940 ppl=16.35 lr=0.000631 grad=0.349 tok/s=209474
+[primary_quick_A_tinystories_ultron_seed42] step 275/500 loss=2.7378 ppl=15.45 lr=0.000553 grad=0.367 tok/s=174647
+[primary_quick_A_tinystories_ultron_seed42] step 300/500 loss=2.7015 ppl=14.90 lr=0.000475 grad=0.434 tok/s=204047
+[primary_quick_A_tinystories_ultron_seed42] eval step 300 val_loss=2.6765 val_ppl=14.53 acc=0.283 best=2.6765
+[primary_quick_A_tinystories_ultron_seed42] step 325/500 loss=2.6603 ppl=14.30 lr=0.000399 grad=0.438 tok/s=133314
+[primary_quick_A_tinystories_ultron_seed42] step 350/500 loss=2.6406 ppl=14.02 lr=0.000328 grad=0.446 tok/s=195231
+[primary_quick_A_tinystories_ultron_seed42] step 375/500 loss=2.6351 ppl=13.94 lr=0.000263 grad=0.404 tok/s=199023
+[primary_quick_A_tinystories_ultron_seed42] step 400/500 loss=2.6042 ppl=13.52 lr=0.000207 grad=0.430 tok/s=202104
+[primary_quick_A_tinystories_ultron_seed42] eval step 400 val_loss=2.5960 val_ppl=13.41 acc=0.296 best=2.5960
+[primary_quick_A_tinystories_ultron_seed42] step 425/500 loss=2.5951 ppl=13.40 lr=0.000162 grad=0.404 tok/s=102662
+[primary_quick_A_tinystories_ultron_seed42] step 450/500 loss=2.5844 ppl=13.26 lr=0.000128 grad=0.421 tok/s=136213
+[primary_quick_A_tinystories_ultron_seed42] step 475/500 loss=2.5773 ppl=13.16 lr=0.000107 grad=0.374 tok/s=136657
+[primary_quick_A_tinystories_ultron_seed42] step 500/500 loss=2.5742 ppl=13.12 lr=0.000100 grad=0.383 tok/s=125363
+[primary_quick_A_tinystories_ultron_seed42] eval step 500 val_loss=2.5681 val_ppl=13.04 acc=0.301 best=2.5681
+[primary_quick_A_tinystories_ultron_seed42] completed: steps=500 best_val_loss=2.5681048965454103 val_ppl=13.041086799497952 time=6.2499s tok/s=163843.13
+[runner] primary_quick_A_tinystories_ultron_seed42 done in 10.312s test_loss=2.5500 test_ppl=12.81
+[runner] primary_quick_A_tinystories_nanogpt_seed42: model=nanogpt dataset=tinystories seed=42 profile=quick vocab=94 params=10051 max_steps=500
+[primary_quick_A_tinystories_nanogpt_seed42] start nanogpt on tinystories seed=42 steps=0->500 params=10051 device=cpu
+[primary_quick_A_tinystories_nanogpt_seed42] step 25/500 loss=4.4763 ppl=87.91 lr=0.000500 grad=0.829 tok/s=345278
+[primary_quick_A_tinystories_nanogpt_seed42] step 50/500 loss=4.0851 ppl=59.45 lr=0.001000 grad=1.063 tok/s=325770
+[primary_quick_A_tinystories_nanogpt_seed42] step 75/500 loss=3.5854 ppl=36.07 lr=0.000994 grad=0.883 tok/s=319946
+[primary_quick_A_tinystories_nanogpt_seed42] step 100/500 loss=3.2919 ppl=26.89 lr=0.000974 grad=0.651 tok/s=311991
+[primary_quick_A_tinystories_nanogpt_seed42] eval step 100 val_loss=3.1991 val_ppl=24.51 acc=0.192 best=3.1991
+[primary_quick_A_tinystories_nanogpt_seed42] step 125/500 loss=3.1488 ppl=23.31 lr=0.000941 grad=0.409 tok/s=182920
+[primary_quick_A_tinystories_nanogpt_seed42] step 150/500 loss=3.0636 ppl=21.41 lr=0.000897 grad=0.311 tok/s=232918
+[primary_quick_A_tinystories_nanogpt_seed42] step 175/500 loss=2.9626 ppl=19.35 lr=0.000842 grad=0.385 tok/s=305033
+[primary_quick_A_tinystories_nanogpt_seed42] step 200/500 loss=2.8478 ppl=17.25 lr=0.000778 grad=0.422 tok/s=310009
+[primary_quick_A_tinystories_nanogpt_seed42] eval step 200 val_loss=2.7961 val_ppl=16.38 acc=0.248 best=2.7961
+[primary_quick_A_tinystories_nanogpt_seed42] step 225/500 loss=2.7547 ppl=15.72 lr=0.000707 grad=0.465 tok/s=203481
+[primary_quick_A_tinystories_nanogpt_seed42] step 250/500 loss=2.6979 ppl=14.85 lr=0.000631 grad=0.445 tok/s=313191
+[primary_quick_A_tinystories_nanogpt_seed42] step 275/500 loss=2.6435 ppl=14.06 lr=0.000553 grad=0.522 tok/s=254884
+[primary_quick_A_tinystories_nanogpt_seed42] step 300/500 loss=2.6110 ppl=13.61 lr=0.000475 grad=0.508 tok/s=295619
+[primary_quick_A_tinystories_nanogpt_seed42] eval step 300 val_loss=2.5839 val_ppl=13.25 acc=0.303 best=2.5839
+[primary_quick_A_tinystories_nanogpt_seed42] step 325/500 loss=2.5687 ppl=13.05 lr=0.000399 grad=0.473 tok/s=222678
+[primary_quick_A_tinystories_nanogpt_seed42] step 350/500 loss=2.5508 ppl=12.82 lr=0.000328 grad=0.591 tok/s=309966
+[primary_quick_A_tinystories_nanogpt_seed42] step 375/500 loss=2.5466 ppl=12.76 lr=0.000263 grad=0.528 tok/s=310453
+[primary_quick_A_tinystories_nanogpt_seed42] step 400/500 loss=2.5251 ppl=12.49 lr=0.000207 grad=0.596 tok/s=299804
+[primary_quick_A_tinystories_nanogpt_seed42] eval step 400 val_loss=2.5174 val_ppl=12.40 acc=0.310 best=2.5174
+[primary_quick_A_tinystories_nanogpt_seed42] step 425/500 loss=2.5204 ppl=12.43 lr=0.000162 grad=0.519 tok/s=215341
+[primary_quick_A_tinystories_nanogpt_seed42] step 450/500 loss=2.5109 ppl=12.32 lr=0.000128 grad=0.608 tok/s=303922
+[primary_quick_A_tinystories_nanogpt_seed42] step 475/500 loss=2.5032 ppl=12.22 lr=0.000107 grad=0.503 tok/s=295548
+[primary_quick_A_tinystories_nanogpt_seed42] step 500/500 loss=2.5025 ppl=12.21 lr=0.000100 grad=0.520 tok/s=291159
+[primary_quick_A_tinystories_nanogpt_seed42] eval step 500 val_loss=2.4964 val_ppl=12.14 acc=0.316 best=2.4964
+[primary_quick_A_tinystories_nanogpt_seed42] completed: steps=500 best_val_loss=2.496353645324707 val_ppl=12.138153157170507 time=3.8468s tok/s=266192.28
+[runner] primary_quick_A_tinystories_nanogpt_seed42 done in 7.285s test_loss=2.4813 test_ppl=11.96
+[runner] primary_quick_B_tinystories_nanogpt_seed42: model=nanogpt dataset=tinystories seed=42 profile=quick vocab=94 params=10051 max_steps=498
+[primary_quick_B_tinystories_nanogpt_seed42] start nanogpt on tinystories seed=42 steps=0->498 params=10051 device=cpu
+[primary_quick_B_tinystories_nanogpt_seed42] step 25/498 loss=4.4763 ppl=87.91 lr=0.000500 grad=0.829 tok/s=284290
+[primary_quick_B_tinystories_nanogpt_seed42] step 50/498 loss=4.0851 ppl=59.45 lr=0.001000 grad=1.063 tok/s=329259
+[primary_quick_B_tinystories_nanogpt_seed42] step 75/498 loss=3.5854 ppl=36.07 lr=0.000994 grad=0.883 tok/s=317259
+[primary_quick_B_tinystories_nanogpt_seed42] step 100/498 loss=3.2919 ppl=26.89 lr=0.000974 grad=0.651 tok/s=230841
+[primary_quick_B_tinystories_nanogpt_seed42] eval step 100 val_loss=3.1991 val_ppl=24.51 acc=0.192 best=3.1991
+[primary_quick_B_tinystories_nanogpt_seed42] step 125/498 loss=3.1489 ppl=23.31 lr=0.000941 grad=0.409 tok/s=171471
+[primary_quick_B_tinystories_nanogpt_seed42] step 150/498 loss=3.0637 ppl=21.41 lr=0.000896 grad=0.311 tok/s=235713
+[primary_quick_B_tinystories_nanogpt_seed42] step 175/498 loss=2.9628 ppl=19.35 lr=0.000840 grad=0.385 tok/s=237860
+[primary_quick_B_tinystories_nanogpt_seed42] step 200/498 loss=2.8481 ppl=17.26 lr=0.000776 grad=0.422 tok/s=230241
+[primary_quick_B_tinystories_nanogpt_seed42] eval step 200 val_loss=2.7965 val_ppl=16.39 acc=0.248 best=2.7965
+[primary_quick_B_tinystories_nanogpt_seed42] step 225/498 loss=2.7551 ppl=15.72 lr=0.000705 grad=0.465 tok/s=168172
+[primary_quick_B_tinystories_nanogpt_seed42] step 250/498 loss=2.6985 ppl=14.86 lr=0.000628 grad=0.445 tok/s=237426
+[primary_quick_B_tinystories_nanogpt_seed42] step 275/498 loss=2.6441 ppl=14.07 lr=0.000550 grad=0.521 tok/s=205394
+[primary_quick_B_tinystories_nanogpt_seed42] step 300/498 loss=2.6117 ppl=13.62 lr=0.000472 grad=0.507 tok/s=239993
+[primary_quick_B_tinystories_nanogpt_seed42] eval step 300 val_loss=2.5846 val_ppl=13.26 acc=0.303 best=2.5846
+[primary_quick_B_tinystories_nanogpt_seed42] step 325/498 loss=2.5695 ppl=13.06 lr=0.000395 grad=0.472 tok/s=170180
+[primary_quick_B_tinystories_nanogpt_seed42] step 350/498 loss=2.5517 ppl=12.83 lr=0.000324 grad=0.592 tok/s=221917
+[primary_quick_B_tinystories_nanogpt_seed42] step 375/498 loss=2.5476 ppl=12.78 lr=0.000260 grad=0.528 tok/s=229730
+[primary_quick_B_tinystories_nanogpt_seed42] step 400/498 loss=2.5261 ppl=12.50 lr=0.000204 grad=0.590 tok/s=231785
+[primary_quick_B_tinystories_nanogpt_seed42] eval step 400 val_loss=2.5184 val_ppl=12.41 acc=0.310 best=2.5184
+[primary_quick_B_tinystories_nanogpt_seed42] step 425/498 loss=2.5215 ppl=12.45 lr=0.000159 grad=0.518 tok/s=169995
+[primary_quick_B_tinystories_nanogpt_seed42] step 450/498 loss=2.5120 ppl=12.33 lr=0.000126 grad=0.605 tok/s=237720
+[primary_quick_B_tinystories_nanogpt_seed42] step 475/498 loss=2.5043 ppl=12.24 lr=0.000106 grad=0.502 tok/s=240122
+[primary_quick_B_tinystories_nanogpt_seed42] eval step 498 val_loss=2.4977 val_ppl=12.15 acc=0.316 best=2.4977
+[primary_quick_B_tinystories_nanogpt_seed42] completed: steps=498 best_val_loss=2.497717847824097 val_ppl=12.154723356029017 time=4.6502s tok/s=219324.64
+[runner] primary_quick_B_tinystories_nanogpt_seed42 done in 7.553s test_loss=2.4826 test_ppl=11.97
+[matrix] finished dataset=tinystories rows=4
+[runner] primary_quick_A_arithmetic_ultron_seed42: model=ultron dataset=arithmetic seed=42 profile=quick vocab=19 params=10002 max_steps=500
+[primary_quick_A_arithmetic_ultron_seed42] start ultron on arithmetic seed=42 steps=0->500 params=10002 device=cpu
+[primary_quick_A_arithmetic_ultron_seed42] step 25/500 loss=3.0051 ppl=20.19 lr=0.000500 grad=2.100 tok/s=198443
+[primary_quick_A_arithmetic_ultron_seed42] step 50/500 loss=2.5358 ppl=12.63 lr=0.001000 grad=0.942 tok/s=140628
+[primary_quick_A_arithmetic_ultron_seed42] step 75/500 loss=2.3125 ppl=10.10 lr=0.000994 grad=0.649 tok/s=141419
+[primary_quick_A_arithmetic_ultron_seed42] step 100/500 loss=2.2413 ppl=9.41 lr=0.000974 grad=0.682 tok/s=141881
+[primary_quick_A_arithmetic_ultron_seed42] eval step 100 val_loss=2.2248 val_ppl=9.25 acc=0.284 best=2.2248
+[primary_quick_A_arithmetic_ultron_seed42] step 125/500 loss=2.2057 ppl=9.08 lr=0.000941 grad=0.647 tok/s=99910
+[primary_quick_A_arithmetic_ultron_seed42] step 150/500 loss=2.1820 ppl=8.86 lr=0.000897 grad=0.640 tok/s=139202
+[primary_quick_A_arithmetic_ultron_seed42] step 175/500 loss=2.1581 ppl=8.65 lr=0.000842 grad=0.669 tok/s=141900
+[primary_quick_A_arithmetic_ultron_seed42] step 200/500 loss=2.1210 ppl=8.34 lr=0.000778 grad=0.688 tok/s=141205
+[primary_quick_A_arithmetic_ultron_seed42] eval step 200 val_loss=2.2101 val_ppl=9.12 acc=0.250 best=2.2101
+[primary_quick_A_arithmetic_ultron_seed42] step 225/500 loss=2.1169 ppl=8.31 lr=0.000707 grad=0.753 tok/s=111936
+[primary_quick_A_arithmetic_ultron_seed42] step 250/500 loss=2.0963 ppl=8.14 lr=0.000631 grad=0.762 tok/s=141726
+[primary_quick_A_arithmetic_ultron_seed42] step 275/500 loss=2.0848 ppl=8.04 lr=0.000553 grad=0.806 tok/s=163628
+[primary_quick_A_arithmetic_ultron_seed42] step 300/500 loss=2.0901 ppl=8.09 lr=0.000475 grad=0.876 tok/s=139525
+[primary_quick_A_arithmetic_ultron_seed42] eval step 300 val_loss=2.1172 val_ppl=8.31 acc=0.300 best=2.1172
+[primary_quick_A_arithmetic_ultron_seed42] step 325/500 loss=2.0624 ppl=7.87 lr=0.000399 grad=0.735 tok/s=103231
+[primary_quick_A_arithmetic_ultron_seed42] step 350/500 loss=2.0620 ppl=7.86 lr=0.000328 grad=0.794 tok/s=140742
+[primary_quick_A_arithmetic_ultron_seed42] step 375/500 loss=2.0510 ppl=7.78 lr=0.000263 grad=0.819 tok/s=141516
+[primary_quick_A_arithmetic_ultron_seed42] step 400/500 loss=2.0536 ppl=7.80 lr=0.000207 grad=0.865 tok/s=140765
+[primary_quick_A_arithmetic_ultron_seed42] eval step 400 val_loss=2.0983 val_ppl=8.15 acc=0.301 best=2.0983
+[primary_quick_A_arithmetic_ultron_seed42] step 425/500 loss=2.0454 ppl=7.73 lr=0.000162 grad=0.748 tok/s=94000
+[primary_quick_A_arithmetic_ultron_seed42] step 450/500 loss=2.0287 ppl=7.60 lr=0.000128 grad=0.904 tok/s=143365
+[primary_quick_A_arithmetic_ultron_seed42] step 475/500 loss=2.0349 ppl=7.65 lr=0.000107 grad=0.888 tok/s=141328
+[primary_quick_A_arithmetic_ultron_seed42] step 500/500 loss=2.0529 ppl=7.79 lr=0.000100 grad=0.886 tok/s=141364
+[primary_quick_A_arithmetic_ultron_seed42] eval step 500 val_loss=2.0702 val_ppl=7.93 acc=0.309 best=2.0702
+[primary_quick_A_arithmetic_ultron_seed42] completed: steps=500 best_val_loss=2.070219128402238 val_ppl=7.926559861955352 time=7.8507s tok/s=130434.49
+[runner] primary_quick_A_arithmetic_ultron_seed42 done in 13.615s test_loss=2.0428 test_ppl=7.71 test_acc=0.0018
+[runner] primary_quick_A_arithmetic_nanogpt_seed42: model=nanogpt dataset=arithmetic seed=42 profile=quick vocab=19 params=9960 max_steps=500
+[primary_quick_A_arithmetic_nanogpt_seed42] start nanogpt on arithmetic seed=42 steps=0->500 params=9960 device=cpu
+[primary_quick_A_arithmetic_nanogpt_seed42] step 25/500 loss=2.9027 ppl=18.22 lr=0.000500 grad=1.375 tok/s=152199
+[primary_quick_A_arithmetic_nanogpt_seed42] step 50/500 loss=2.7619 ppl=15.83 lr=0.001000 grad=0.900 tok/s=143575
+[primary_quick_A_arithmetic_nanogpt_seed42] step 75/500 loss=2.5762 ppl=13.15 lr=0.000994 grad=0.800 tok/s=102266
+[primary_quick_A_arithmetic_nanogpt_seed42] step 100/500 loss=2.4364 ppl=11.43 lr=0.000974 grad=0.680 tok/s=101764
+[primary_quick_A_arithmetic_nanogpt_seed42] eval step 100 val_loss=2.3589 val_ppl=10.58 acc=0.308 best=2.3589
+[primary_quick_A_arithmetic_nanogpt_seed42] step 125/500 loss=2.3304 ppl=10.28 lr=0.000941 grad=0.608 tok/s=64869
+[primary_quick_A_arithmetic_nanogpt_seed42] step 150/500 loss=2.2529 ppl=9.52 lr=0.000897 grad=0.807 tok/s=103563
+[primary_quick_A_arithmetic_nanogpt_seed42] step 175/500 loss=2.1843 ppl=8.88 lr=0.000842 grad=1.977 tok/s=103845
+[primary_quick_A_arithmetic_nanogpt_seed42] step 200/500 loss=2.1086 ppl=8.24 lr=0.000778 grad=3.629 tok/s=103853
+[primary_quick_A_arithmetic_nanogpt_seed42] eval step 200 val_loss=2.1140 val_ppl=8.28 acc=0.297 best=2.1140
+[primary_quick_A_arithmetic_nanogpt_seed42] step 225/500 loss=2.0592 ppl=7.84 lr=0.000707 grad=4.300 tok/s=79423
+[primary_quick_A_arithmetic_nanogpt_seed42] step 250/500 loss=2.0183 ppl=7.53 lr=0.000631 grad=11.272 tok/s=103304
+[primary_quick_A_arithmetic_nanogpt_seed42] step 275/500 loss=2.0077 ppl=7.45 lr=0.000553 grad=12.273 tok/s=95818
+[primary_quick_A_arithmetic_nanogpt_seed42] step 300/500 loss=1.9690 ppl=7.16 lr=0.000475 grad=6.229 tok/s=98859
+[primary_quick_A_arithmetic_nanogpt_seed42] eval step 300 val_loss=1.9196 val_ppl=6.82 acc=0.340 best=1.9196
+[primary_quick_A_arithmetic_nanogpt_seed42] step 325/500 loss=1.9361 ppl=6.93 lr=0.000399 grad=7.908 tok/s=78871
+[primary_quick_A_arithmetic_nanogpt_seed42] step 350/500 loss=1.9254 ppl=6.86 lr=0.000328 grad=6.693 tok/s=103964
+[primary_quick_A_arithmetic_nanogpt_seed42] step 375/500 loss=1.9139 ppl=6.78 lr=0.000263 grad=6.837 tok/s=121620
+[primary_quick_A_arithmetic_nanogpt_seed42] step 400/500 loss=1.8966 ppl=6.66 lr=0.000207 grad=8.769 tok/s=139991
+[primary_quick_A_arithmetic_nanogpt_seed42] eval step 400 val_loss=1.8449 val_ppl=6.33 acc=0.341 best=1.8449
+[primary_quick_A_arithmetic_nanogpt_seed42] step 425/500 loss=1.8871 ppl=6.60 lr=0.000162 grad=7.014 tok/s=107396
+[primary_quick_A_arithmetic_nanogpt_seed42] step 450/500 loss=1.8748 ppl=6.52 lr=0.000128 grad=7.665 tok/s=143303
+[primary_quick_A_arithmetic_nanogpt_seed42] step 475/500 loss=1.8765 ppl=6.53 lr=0.000107 grad=8.317 tok/s=143758
+[primary_quick_A_arithmetic_nanogpt_seed42] step 500/500 loss=1.8824 ppl=6.57 lr=0.000100 grad=7.712 tok/s=143420
+[primary_quick_A_arithmetic_nanogpt_seed42] eval step 500 val_loss=1.8266 val_ppl=6.21 acc=0.342 best=1.8266
+[primary_quick_A_arithmetic_nanogpt_seed42] completed: steps=500 best_val_loss=1.826597965869707 val_ppl=6.212714797464968 time=9.7985s tok/s=104506.08
+[runner] primary_quick_A_arithmetic_nanogpt_seed42 done in 15.971s test_loss=1.8639 test_ppl=6.45 test_acc=0.0046
+[runner] primary_quick_B_arithmetic_nanogpt_seed42: model=nanogpt dataset=arithmetic seed=42 profile=quick vocab=19 params=9960 max_steps=502
+[primary_quick_B_arithmetic_nanogpt_seed42] start nanogpt on arithmetic seed=42 steps=0->502 params=9960 device=cpu
+[primary_quick_B_arithmetic_nanogpt_seed42] step 25/502 loss=2.9027 ppl=18.22 lr=0.000500 grad=1.375 tok/s=157841
+[primary_quick_B_arithmetic_nanogpt_seed42] step 50/502 loss=2.7619 ppl=15.83 lr=0.001000 grad=0.900 tok/s=147321
+[primary_quick_B_arithmetic_nanogpt_seed42] step 75/502 loss=2.5762 ppl=13.15 lr=0.000994 grad=0.800 tok/s=141012
+[primary_quick_B_arithmetic_nanogpt_seed42] step 100/502 loss=2.4364 ppl=11.43 lr=0.000974 grad=0.680 tok/s=135551
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 100 val_loss=2.3588 val_ppl=10.58 acc=0.308 best=2.3588
+[primary_quick_B_arithmetic_nanogpt_seed42] step 125/502 loss=2.3303 ppl=10.28 lr=0.000942 grad=0.608 tok/s=104684
+[primary_quick_B_arithmetic_nanogpt_seed42] step 150/502 loss=2.2528 ppl=9.51 lr=0.000898 grad=0.807 tok/s=142518
+[primary_quick_B_arithmetic_nanogpt_seed42] step 175/502 loss=2.1842 ppl=8.88 lr=0.000843 grad=1.981 tok/s=144709
+[primary_quick_B_arithmetic_nanogpt_seed42] step 200/502 loss=2.1083 ppl=8.23 lr=0.000779 grad=3.617 tok/s=145282
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 200 val_loss=2.1149 val_ppl=8.29 acc=0.296 best=2.1149
+[primary_quick_B_arithmetic_nanogpt_seed42] step 225/502 loss=2.0741 ppl=7.96 lr=0.000709 grad=8.357 tok/s=107932
+[primary_quick_B_arithmetic_nanogpt_seed42] step 250/502 loss=2.0203 ppl=7.54 lr=0.000634 grad=8.873 tok/s=143977
+[primary_quick_B_arithmetic_nanogpt_seed42] step 275/502 loss=1.9966 ppl=7.36 lr=0.000556 grad=8.909 tok/s=129259
+[primary_quick_B_arithmetic_nanogpt_seed42] step 300/502 loss=1.9642 ppl=7.13 lr=0.000478 grad=6.021 tok/s=143265
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 300 val_loss=1.9097 val_ppl=6.75 acc=0.341 best=1.9097
+[primary_quick_B_arithmetic_nanogpt_seed42] step 325/502 loss=1.9319 ppl=6.90 lr=0.000403 grad=8.335 tok/s=108946
+[primary_quick_B_arithmetic_nanogpt_seed42] step 350/502 loss=1.9420 ppl=6.97 lr=0.000331 grad=14.380 tok/s=141986
+[primary_quick_B_arithmetic_nanogpt_seed42] step 375/502 loss=1.9309 ppl=6.90 lr=0.000267 grad=11.668 tok/s=118960
+[primary_quick_B_arithmetic_nanogpt_seed42] step 400/502 loss=1.9049 ppl=6.72 lr=0.000210 grad=12.193 tok/s=91178
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 400 val_loss=1.8564 val_ppl=6.40 acc=0.341 best=1.8564
+[primary_quick_B_arithmetic_nanogpt_seed42] step 425/502 loss=1.8916 ppl=6.63 lr=0.000165 grad=9.596 tok/s=66003
+[primary_quick_B_arithmetic_nanogpt_seed42] step 450/502 loss=1.8774 ppl=6.54 lr=0.000130 grad=6.897 tok/s=94257
+[primary_quick_B_arithmetic_nanogpt_seed42] step 475/502 loss=1.8797 ppl=6.55 lr=0.000108 grad=7.983 tok/s=95364
+[primary_quick_B_arithmetic_nanogpt_seed42] step 500/502 loss=1.8840 ppl=6.58 lr=0.000100 grad=6.702 tok/s=83416
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 500 val_loss=1.8351 val_ppl=6.27 acc=0.342 best=1.8351
+[primary_quick_B_arithmetic_nanogpt_seed42] eval step 502 val_loss=1.8331 val_ppl=6.25 acc=0.343 best=1.8331
+[primary_quick_B_arithmetic_nanogpt_seed42] completed: steps=502 best_val_loss=1.8330703617371236 val_ppl=6.253056359493211 time=9.274s tok/s=110857.5
+[runner] primary_quick_B_arithmetic_nanogpt_seed42 done in 15.99s test_loss=1.8616 test_ppl=6.43 test_acc=0.0052
+[matrix] finished dataset=arithmetic rows=4
+[runner] primary_quick_A_sequences_ultron_seed42: model=ultron dataset=sequences seed=42 profile=quick vocab=42 params=9972 max_steps=500
+[primary_quick_A_sequences_ultron_seed42] start ultron on sequences seed=42 steps=0->500 params=9972 device=cpu
+[primary_quick_A_sequences_ultron_seed42] step 25/500 loss=3.9696 ppl=52.97 lr=0.000500 grad=1.542 tok/s=124000
+[primary_quick_A_sequences_ultron_seed42] step 50/500 loss=3.6635 ppl=39.00 lr=0.001000 grad=0.715 tok/s=126035
+[primary_quick_A_sequences_ultron_seed42] step 75/500 loss=3.5110 ppl=33.48 lr=0.000994 grad=0.537 tok/s=122250
+[primary_quick_A_sequences_ultron_seed42] step 100/500 loss=3.4550 ppl=31.66 lr=0.000974 grad=0.464 tok/s=117062
+[primary_quick_A_sequences_ultron_seed42] eval step 100 val_loss=3.4461 val_ppl=31.38 acc=0.166 best=3.4461
+[primary_quick_A_sequences_ultron_seed42] step 125/500 loss=3.4412 ppl=31.23 lr=0.000941 grad=0.457 tok/s=90373
+[primary_quick_A_sequences_ultron_seed42] step 150/500 loss=3.4192 ppl=30.54 lr=0.000897 grad=0.479 tok/s=120613
+[primary_quick_A_sequences_ultron_seed42] step 175/500 loss=3.4000 ppl=29.96 lr=0.000842 grad=0.499 tok/s=124905
+[primary_quick_A_sequences_ultron_seed42] step 200/500 loss=3.3986 ppl=29.92 lr=0.000778 grad=0.555 tok/s=124807
+[primary_quick_A_sequences_ultron_seed42] eval step 200 val_loss=3.3807 val_ppl=29.39 acc=0.170 best=3.3807
+[primary_quick_A_sequences_ultron_seed42] step 225/500 loss=3.3821 ppl=29.43 lr=0.000707 grad=0.564 tok/s=87911
+[primary_quick_A_sequences_ultron_seed42] step 250/500 loss=3.3651 ppl=28.94 lr=0.000631 grad=0.544 tok/s=125670
+[primary_quick_A_sequences_ultron_seed42] step 275/500 loss=3.3530 ppl=28.59 lr=0.000553 grad=0.578 tok/s=115378
+[primary_quick_A_sequences_ultron_seed42] step 300/500 loss=3.3162 ppl=27.56 lr=0.000475 grad=0.606 tok/s=131620
+[primary_quick_A_sequences_ultron_seed42] eval step 300 val_loss=3.3385 val_ppl=28.18 acc=0.172 best=3.3385
+[primary_quick_A_sequences_ultron_seed42] step 325/500 loss=3.3302 ppl=27.94 lr=0.000399 grad=0.623 tok/s=97574
+[primary_quick_A_sequences_ultron_seed42] step 350/500 loss=3.3382 ppl=28.17 lr=0.000328 grad=0.627 tok/s=125438
+[primary_quick_A_sequences_ultron_seed42] step 375/500 loss=3.3176 ppl=27.59 lr=0.000263 grad=0.595 tok/s=114492
+[primary_quick_A_sequences_ultron_seed42] step 400/500 loss=3.3207 ppl=27.68 lr=0.000207 grad=0.655 tok/s=110109
+[primary_quick_A_sequences_ultron_seed42] eval step 400 val_loss=3.3188 val_ppl=27.63 acc=0.171 best=3.3188
+[primary_quick_A_sequences_ultron_seed42] step 425/500 loss=3.3251 ppl=27.80 lr=0.000162 grad=0.603 tok/s=90813
+[primary_quick_A_sequences_ultron_seed42] step 450/500 loss=3.2924 ppl=26.91 lr=0.000128 grad=0.661 tok/s=137962
+[primary_quick_A_sequences_ultron_seed42] step 475/500 loss=3.2913 ppl=26.88 lr=0.000107 grad=0.579 tok/s=139895
+[primary_quick_A_sequences_ultron_seed42] step 500/500 loss=3.3169 ppl=27.57 lr=0.000100 grad=0.611 tok/s=140788
+[primary_quick_A_sequences_ultron_seed42] eval step 500 val_loss=3.3110 val_ppl=27.41 acc=0.171 best=3.3110
+[primary_quick_A_sequences_ultron_seed42] completed: steps=500 best_val_loss=3.3110340287844737 val_ppl=27.413457125255743 time=8.997s tok/s=113815.59
+[runner] primary_quick_A_sequences_ultron_seed42 done in 12.351s test_loss=3.3036 test_ppl=27.21 test_acc=0.0095
+[runner] primary_quick_A_sequences_nanogpt_seed42: model=nanogpt dataset=sequences seed=42 profile=quick vocab=42 params=9816 max_steps=500
+[primary_quick_A_sequences_nanogpt_seed42] start nanogpt on sequences seed=42 steps=0->500 params=9816 device=cpu
+[primary_quick_A_sequences_nanogpt_seed42] step 25/500 loss=3.7359 ppl=41.92 lr=0.000500 grad=0.918 tok/s=315353
+[primary_quick_A_sequences_nanogpt_seed42] step 50/500 loss=3.6464 ppl=38.34 lr=0.001000 grad=0.756 tok/s=206301
+[primary_quick_A_sequences_nanogpt_seed42] step 75/500 loss=3.5392 ppl=34.44 lr=0.000994 grad=0.616 tok/s=210319
+[primary_quick_A_sequences_nanogpt_seed42] step 100/500 loss=3.4735 ppl=32.25 lr=0.000974 grad=0.423 tok/s=214548
+[primary_quick_A_sequences_nanogpt_seed42] eval step 100 val_loss=3.4625 val_ppl=31.90 acc=0.166 best=3.4625
+[primary_quick_A_sequences_nanogpt_seed42] step 125/500 loss=3.4551 ppl=31.66 lr=0.000941 grad=0.409 tok/s=156011
+[primary_quick_A_sequences_nanogpt_seed42] step 150/500 loss=3.4232 ppl=30.67 lr=0.000897 grad=0.464 tok/s=213450
+[primary_quick_A_sequences_nanogpt_seed42] step 175/500 loss=3.3976 ppl=29.89 lr=0.000842 grad=0.616 tok/s=284025
+[primary_quick_A_sequences_nanogpt_seed42] step 200/500 loss=3.3783 ppl=29.32 lr=0.000778 grad=0.676 tok/s=299880
+[primary_quick_A_sequences_nanogpt_seed42] eval step 200 val_loss=3.3541 val_ppl=28.62 acc=0.170 best=3.3541
+[primary_quick_A_sequences_nanogpt_seed42] step 225/500 loss=3.3510 ppl=28.53 lr=0.000707 grad=0.800 tok/s=205802
+[primary_quick_A_sequences_nanogpt_seed42] step 250/500 loss=3.3333 ppl=28.03 lr=0.000631 grad=0.801 tok/s=283355
+[primary_quick_A_sequences_nanogpt_seed42] step 275/500 loss=3.3156 ppl=27.54 lr=0.000553 grad=0.921 tok/s=184142
+[primary_quick_A_sequences_nanogpt_seed42] step 300/500 loss=3.2807 ppl=26.60 lr=0.000475 grad=1.182 tok/s=214460
+[primary_quick_A_sequences_nanogpt_seed42] eval step 300 val_loss=3.3031 val_ppl=27.20 acc=0.173 best=3.3031
+[primary_quick_A_sequences_nanogpt_seed42] step 325/500 loss=3.2852 ppl=26.71 lr=0.000399 grad=1.152 tok/s=156732
+[primary_quick_A_sequences_nanogpt_seed42] step 350/500 loss=3.3040 ppl=27.22 lr=0.000328 grad=1.305 tok/s=211474
+[primary_quick_A_sequences_nanogpt_seed42] step 375/500 loss=3.2809 ppl=26.60 lr=0.000263 grad=1.320 tok/s=212195
+[primary_quick_A_sequences_nanogpt_seed42] step 400/500 loss=3.2913 ppl=26.88 lr=0.000207 grad=1.363 tok/s=214410
+[primary_quick_A_sequences_nanogpt_seed42] eval step 400 val_loss=3.2812 val_ppl=26.61 acc=0.176 best=3.2812
+[primary_quick_A_sequences_nanogpt_seed42] step 425/500 loss=3.2863 ppl=26.74 lr=0.000162 grad=1.421 tok/s=147496
+[primary_quick_A_sequences_nanogpt_seed42] step 450/500 loss=3.2530 ppl=25.87 lr=0.000128 grad=1.766 tok/s=204696
+[primary_quick_A_sequences_nanogpt_seed42] step 475/500 loss=3.2512 ppl=25.82 lr=0.000107 grad=1.697 tok/s=213458
+[primary_quick_A_sequences_nanogpt_seed42] step 500/500 loss=3.2764 ppl=26.48 lr=0.000100 grad=1.551 tok/s=214691
+[primary_quick_A_sequences_nanogpt_seed42] eval step 500 val_loss=3.2682 val_ppl=26.26 acc=0.178 best=3.2682
+[primary_quick_A_sequences_nanogpt_seed42] completed: steps=500 best_val_loss=3.2681504594384014 val_ppl=26.26272042910707 time=5.0113s tok/s=204338.25
+[runner] primary_quick_A_sequences_nanogpt_seed42 done in 7.852s test_loss=3.2638 test_ppl=26.15 test_acc=0.0075
+[runner] primary_quick_B_sequences_nanogpt_seed42: model=nanogpt dataset=sequences seed=42 profile=quick vocab=42 params=9816 max_steps=508
+[primary_quick_B_sequences_nanogpt_seed42] start nanogpt on sequences seed=42 steps=0->508 params=9816 device=cpu
+[primary_quick_B_sequences_nanogpt_seed42] step 25/508 loss=3.7359 ppl=41.92 lr=0.000500 grad=0.918 tok/s=285596
+[primary_quick_B_sequences_nanogpt_seed42] step 50/508 loss=3.6464 ppl=38.34 lr=0.001000 grad=0.756 tok/s=218270
+[primary_quick_B_sequences_nanogpt_seed42] step 75/508 loss=3.5392 ppl=34.44 lr=0.000994 grad=0.616 tok/s=212350
+[primary_quick_B_sequences_nanogpt_seed42] step 100/508 loss=3.4735 ppl=32.25 lr=0.000975 grad=0.423 tok/s=213757
+[primary_quick_B_sequences_nanogpt_seed42] eval step 100 val_loss=3.4625 val_ppl=31.90 acc=0.166 best=3.4625
+[primary_quick_B_sequences_nanogpt_seed42] step 125/508 loss=3.4551 ppl=31.66 lr=0.000943 grad=0.409 tok/s=154095
+[primary_quick_B_sequences_nanogpt_seed42] step 150/508 loss=3.4231 ppl=30.66 lr=0.000900 grad=0.465 tok/s=212793
+[primary_quick_B_sequences_nanogpt_seed42] step 175/508 loss=3.3974 ppl=29.89 lr=0.000847 grad=0.618 tok/s=201502
+[primary_quick_B_sequences_nanogpt_seed42] step 200/508 loss=3.3781 ppl=29.32 lr=0.000785 grad=0.677 tok/s=210194
+[primary_quick_B_sequences_nanogpt_seed42] eval step 200 val_loss=3.3538 val_ppl=28.61 acc=0.170 best=3.3538
+[primary_quick_B_sequences_nanogpt_seed42] step 225/508 loss=3.3508 ppl=28.52 lr=0.000716 grad=0.801 tok/s=157346
+[primary_quick_B_sequences_nanogpt_seed42] step 250/508 loss=3.3330 ppl=28.02 lr=0.000642 grad=0.802 tok/s=212926
+[primary_quick_B_sequences_nanogpt_seed42] step 275/508 loss=3.3152 ppl=27.53 lr=0.000565 grad=0.925 tok/s=174812
+[primary_quick_B_sequences_nanogpt_seed42] step 300/508 loss=3.2803 ppl=26.58 lr=0.000488 grad=1.192 tok/s=207987
+[primary_quick_B_sequences_nanogpt_seed42] eval step 300 val_loss=3.3028 val_ppl=27.19 acc=0.173 best=3.3028
+[primary_quick_B_sequences_nanogpt_seed42] step 325/508 loss=3.2845 ppl=26.70 lr=0.000413 grad=1.160 tok/s=154419
+[primary_quick_B_sequences_nanogpt_seed42] step 350/508 loss=3.3033 ppl=27.20 lr=0.000342 grad=1.317 tok/s=213193
+[primary_quick_B_sequences_nanogpt_seed42] step 375/508 loss=3.2797 ppl=26.57 lr=0.000277 grad=1.321 tok/s=213298
+[primary_quick_B_sequences_nanogpt_seed42] step 400/508 loss=3.2902 ppl=26.85 lr=0.000220 grad=1.386 tok/s=212297
+[primary_quick_B_sequences_nanogpt_seed42] eval step 400 val_loss=3.2798 val_ppl=26.57 acc=0.176 best=3.2798
+[primary_quick_B_sequences_nanogpt_seed42] step 425/508 loss=3.2849 ppl=26.71 lr=0.000173 grad=1.418 tok/s=151320
+[primary_quick_B_sequences_nanogpt_seed42] step 450/508 loss=3.2519 ppl=25.84 lr=0.000136 grad=1.833 tok/s=206544
+[primary_quick_B_sequences_nanogpt_seed42] step 475/508 loss=3.2494 ppl=25.77 lr=0.000112 grad=1.724 tok/s=213737
+[primary_quick_B_sequences_nanogpt_seed42] step 500/508 loss=3.2746 ppl=26.43 lr=0.000101 grad=1.583 tok/s=212119
+[primary_quick_B_sequences_nanogpt_seed42] eval step 500 val_loss=3.2663 val_ppl=26.21 acc=0.179 best=3.2663
+[primary_quick_B_sequences_nanogpt_seed42] eval step 508 val_loss=3.2650 val_ppl=26.18 acc=0.179 best=3.2650
+[primary_quick_B_sequences_nanogpt_seed42] completed: steps=508 best_val_loss=3.264960188052129 val_ppl=26.179068730356278 time=5.5554s tok/s=187275.93
+[runner] primary_quick_B_sequences_nanogpt_seed42 done in 8.174s test_loss=3.2609 test_ppl=26.07 test_acc=0.0075
+[matrix] finished dataset=sequences rows=4
+[runner] primary_quick_A_logic_ultron_seed42: model=ultron dataset=logic seed=42 profile=quick vocab=17 params=9954 max_steps=500
+[primary_quick_A_logic_ultron_seed42] start ultron on logic seed=42 steps=0->500 params=9954 device=cpu
+[primary_quick_A_logic_ultron_seed42] step 25/500 loss=1.8757 ppl=6.53 lr=0.000500 grad=2.801 tok/s=143449
+[primary_quick_A_logic_ultron_seed42] step 50/500 loss=1.1877 ppl=3.28 lr=0.001000 grad=1.188 tok/s=140881
+[primary_quick_A_logic_ultron_seed42] step 75/500 loss=0.6004 ppl=1.82 lr=0.000994 grad=0.958 tok/s=189363
+[primary_quick_A_logic_ultron_seed42] step 100/500 loss=0.4379 ppl=1.55 lr=0.000974 grad=0.838 tok/s=216002
+[primary_quick_A_logic_ultron_seed42] eval step 100 val_loss=0.3993 val_ppl=1.49 acc=0.757 best=0.3993
+[primary_quick_A_logic_ultron_seed42] step 125/500 loss=0.3865 ppl=1.47 lr=0.000941 grad=0.384 tok/s=148886
+[primary_quick_A_logic_ultron_seed42] step 150/500 loss=0.3746 ppl=1.45 lr=0.000897 grad=0.509 tok/s=207180
+[primary_quick_A_logic_ultron_seed42] step 175/500 loss=0.3629 ppl=1.44 lr=0.000842 grad=0.535 tok/s=212776
+[primary_quick_A_logic_ultron_seed42] step 200/500 loss=0.3588 ppl=1.43 lr=0.000778 grad=0.461 tok/s=215725
+[primary_quick_A_logic_ultron_seed42] eval step 200 val_loss=0.3581 val_ppl=1.43 acc=0.751 best=0.3581
+[primary_quick_A_logic_ultron_seed42] step 225/500 loss=0.3584 ppl=1.43 lr=0.000707 grad=0.504 tok/s=151595
+[primary_quick_A_logic_ultron_seed42] step 250/500 loss=0.3553 ppl=1.43 lr=0.000631 grad=0.465 tok/s=215473
+[primary_quick_A_logic_ultron_seed42] step 275/500 loss=0.3539 ppl=1.42 lr=0.000553 grad=0.423 tok/s=180240
+[primary_quick_A_logic_ultron_seed42] step 300/500 loss=0.3541 ppl=1.42 lr=0.000475 grad=0.576 tok/s=217997
+[primary_quick_A_logic_ultron_seed42] eval step 300 val_loss=0.3543 val_ppl=1.43 acc=0.756 best=0.3543
+[primary_quick_A_logic_ultron_seed42] step 325/500 loss=0.3499 ppl=1.42 lr=0.000399 grad=0.448 tok/s=145608
+[primary_quick_A_logic_ultron_seed42] step 350/500 loss=0.3507 ppl=1.42 lr=0.000328 grad=0.432 tok/s=218410
+[primary_quick_A_logic_ultron_seed42] step 375/500 loss=0.3498 ppl=1.42 lr=0.000263 grad=0.471 tok/s=214277
+[primary_quick_A_logic_ultron_seed42] step 400/500 loss=0.3481 ppl=1.42 lr=0.000207 grad=0.378 tok/s=210283
+[primary_quick_A_logic_ultron_seed42] eval step 400 val_loss=0.3478 val_ppl=1.42 acc=0.763 best=0.3478
+[primary_quick_A_logic_ultron_seed42] step 425/500 loss=0.3484 ppl=1.42 lr=0.000162 grad=0.379 tok/s=148336
+[primary_quick_A_logic_ultron_seed42] step 450/500 loss=0.3468 ppl=1.41 lr=0.000128 grad=0.448 tok/s=195935
+[primary_quick_A_logic_ultron_seed42] step 475/500 loss=0.3494 ppl=1.42 lr=0.000107 grad=0.579 tok/s=206859
+[primary_quick_A_logic_ultron_seed42] step 500/500 loss=0.3476 ppl=1.42 lr=0.000100 grad=0.583 tok/s=211580
+[primary_quick_A_logic_ultron_seed42] eval step 500 val_loss=0.3472 val_ppl=1.42 acc=0.766 best=0.3472
+[primary_quick_A_logic_ultron_seed42] completed: steps=500 best_val_loss=0.3472454869747162 val_ppl=1.4151640870827613 time=5.6964s tok/s=179762.21
+[runner] primary_quick_A_logic_ultron_seed42 done in 7.545s test_loss=0.3471 test_ppl=1.41 test_acc=0.5390
+[runner] primary_quick_A_logic_nanogpt_seed42: model=nanogpt dataset=logic seed=42 profile=quick vocab=17 params=9930 max_steps=500
+[primary_quick_A_logic_nanogpt_seed42] start nanogpt on logic seed=42 steps=0->500 params=9930 device=cpu
+[primary_quick_A_logic_nanogpt_seed42] step 25/500 loss=2.7199 ppl=15.18 lr=0.000500 grad=3.276 tok/s=151264
+[primary_quick_A_logic_nanogpt_seed42] step 50/500 loss=2.3778 ppl=10.78 lr=0.001000 grad=2.047 tok/s=142495
+[primary_quick_A_logic_nanogpt_seed42] step 75/500 loss=1.8861 ppl=6.59 lr=0.000994 grad=1.813 tok/s=132557
+[primary_quick_A_logic_nanogpt_seed42] step 100/500 loss=1.4629 ppl=4.32 lr=0.000974 grad=1.563 tok/s=131673
+[primary_quick_A_logic_nanogpt_seed42] eval step 100 val_loss=1.2871 val_ppl=3.62 acc=0.748 best=1.2871
+[primary_quick_A_logic_nanogpt_seed42] step 125/500 loss=1.1523 ppl=3.17 lr=0.000941 grad=1.418 tok/s=80223
+[primary_quick_A_logic_nanogpt_seed42] step 150/500 loss=0.9161 ppl=2.50 lr=0.000897 grad=1.289 tok/s=102453
+[primary_quick_A_logic_nanogpt_seed42] step 175/500 loss=0.7351 ppl=2.09 lr=0.000842 grad=1.082 tok/s=98067
+[primary_quick_A_logic_nanogpt_seed42] step 200/500 loss=0.6051 ppl=1.83 lr=0.000778 grad=0.833 tok/s=103031
+[primary_quick_A_logic_nanogpt_seed42] eval step 200 val_loss=0.5540 val_ppl=1.74 acc=0.748 best=0.5540
+[primary_quick_A_logic_nanogpt_seed42] step 225/500 loss=0.5200 ppl=1.68 lr=0.000707 grad=0.662 tok/s=78180
+[primary_quick_A_logic_nanogpt_seed42] step 250/500 loss=0.4665 ppl=1.59 lr=0.000631 grad=0.508 tok/s=102433
+[primary_quick_A_logic_nanogpt_seed42] step 275/500 loss=0.4328 ppl=1.54 lr=0.000553 grad=0.392 tok/s=93871
+[primary_quick_A_logic_nanogpt_seed42] step 300/500 loss=0.4111 ppl=1.51 lr=0.000475 grad=0.423 tok/s=102964
+[primary_quick_A_logic_nanogpt_seed42] eval step 300 val_loss=0.4025 val_ppl=1.50 acc=0.752 best=0.4025
+[primary_quick_A_logic_nanogpt_seed42] step 325/500 loss=0.3963 ppl=1.49 lr=0.000399 grad=0.382 tok/s=78398
+[primary_quick_A_logic_nanogpt_seed42] step 350/500 loss=0.3867 ppl=1.47 lr=0.000328 grad=0.330 tok/s=111451
+[primary_quick_A_logic_nanogpt_seed42] step 375/500 loss=0.3801 ppl=1.46 lr=0.000263 grad=0.344 tok/s=141680
+[primary_quick_A_logic_nanogpt_seed42] step 400/500 loss=0.3755 ppl=1.46 lr=0.000207 grad=0.281 tok/s=136766
+[primary_quick_A_logic_nanogpt_seed42] eval step 400 val_loss=0.3736 val_ppl=1.45 acc=0.758 best=0.3736
+[primary_quick_A_logic_nanogpt_seed42] step 425/500 loss=0.3725 ppl=1.45 lr=0.000162 grad=0.276 tok/s=95575
+[primary_quick_A_logic_nanogpt_seed42] step 450/500 loss=0.3700 ppl=1.45 lr=0.000128 grad=0.327 tok/s=138871
+[primary_quick_A_logic_nanogpt_seed42] step 475/500 loss=0.3687 ppl=1.45 lr=0.000107 grad=0.400 tok/s=140575
+[primary_quick_A_logic_nanogpt_seed42] step 500/500 loss=0.3671 ppl=1.44 lr=0.000100 grad=0.418 tok/s=141315
+[primary_quick_A_logic_nanogpt_seed42] eval step 500 val_loss=0.3666 val_ppl=1.44 acc=0.756 best=0.3666
+[primary_quick_A_logic_nanogpt_seed42] completed: steps=500 best_val_loss=0.3665594184398651 val_ppl=1.4427621246780158 time=9.471s tok/s=108119.09
+[runner] primary_quick_A_logic_nanogpt_seed42 done in 11.491s test_loss=0.3667 test_ppl=1.44 test_acc=0.4950
+[runner] primary_quick_B_logic_nanogpt_seed42: model=nanogpt dataset=logic seed=42 profile=quick vocab=17 params=9930 max_steps=501
+[primary_quick_B_logic_nanogpt_seed42] start nanogpt on logic seed=42 steps=0->501 params=9930 device=cpu
+[primary_quick_B_logic_nanogpt_seed42] step 25/501 loss=2.7199 ppl=15.18 lr=0.000500 grad=3.276 tok/s=151563
+[primary_quick_B_logic_nanogpt_seed42] step 50/501 loss=2.3778 ppl=10.78 lr=0.001000 grad=2.047 tok/s=142723
+[primary_quick_B_logic_nanogpt_seed42] step 75/501 loss=1.8861 ppl=6.59 lr=0.000994 grad=1.813 tok/s=139296
+[primary_quick_B_logic_nanogpt_seed42] step 100/501 loss=1.4629 ppl=4.32 lr=0.000974 grad=1.563 tok/s=140907
+[primary_quick_B_logic_nanogpt_seed42] eval step 100 val_loss=1.2871 val_ppl=3.62 acc=0.748 best=1.2871
+[primary_quick_B_logic_nanogpt_seed42] step 125/501 loss=1.1522 ppl=3.17 lr=0.000942 grad=1.418 tok/s=106251
+[primary_quick_B_logic_nanogpt_seed42] step 150/501 loss=0.9160 ppl=2.50 lr=0.000897 grad=1.289 tok/s=130281
+[primary_quick_B_logic_nanogpt_seed42] step 175/501 loss=0.7349 ppl=2.09 lr=0.000842 grad=1.082 tok/s=132676
+[primary_quick_B_logic_nanogpt_seed42] step 200/501 loss=0.6049 ppl=1.83 lr=0.000779 grad=0.832 tok/s=138694
+[primary_quick_B_logic_nanogpt_seed42] eval step 200 val_loss=0.5538 val_ppl=1.74 acc=0.748 best=0.5538
+[primary_quick_B_logic_nanogpt_seed42] step 225/501 loss=0.5198 ppl=1.68 lr=0.000708 grad=0.661 tok/s=106304
+[primary_quick_B_logic_nanogpt_seed42] step 250/501 loss=0.4663 ppl=1.59 lr=0.000633 grad=0.508 tok/s=141186
+[primary_quick_B_logic_nanogpt_seed42] step 275/501 loss=0.4326 ppl=1.54 lr=0.000555 grad=0.392 tok/s=128023
+[primary_quick_B_logic_nanogpt_seed42] step 300/501 loss=0.4109 ppl=1.51 lr=0.000477 grad=0.423 tok/s=141612
+[primary_quick_B_logic_nanogpt_seed42] eval step 300 val_loss=0.4023 val_ppl=1.50 acc=0.752 best=0.4023
+[primary_quick_B_logic_nanogpt_seed42] step 325/501 loss=0.3961 ppl=1.49 lr=0.000401 grad=0.382 tok/s=105465
+[primary_quick_B_logic_nanogpt_seed42] step 350/501 loss=0.3865 ppl=1.47 lr=0.000330 grad=0.330 tok/s=136143
+[primary_quick_B_logic_nanogpt_seed42] step 375/501 loss=0.3799 ppl=1.46 lr=0.000265 grad=0.344 tok/s=135441
+[primary_quick_B_logic_nanogpt_seed42] step 400/501 loss=0.3753 ppl=1.46 lr=0.000209 grad=0.281 tok/s=128580
+[primary_quick_B_logic_nanogpt_seed42] eval step 400 val_loss=0.3734 val_ppl=1.45 acc=0.758 best=0.3734
+[primary_quick_B_logic_nanogpt_seed42] step 425/501 loss=0.3723 ppl=1.45 lr=0.000163 grad=0.276 tok/s=82521
+[primary_quick_B_logic_nanogpt_seed42] step 450/501 loss=0.3698 ppl=1.45 lr=0.000129 grad=0.327 tok/s=102215
+[primary_quick_B_logic_nanogpt_seed42] step 475/501 loss=0.3685 ppl=1.45 lr=0.000108 grad=0.400 tok/s=102059
+[primary_quick_B_logic_nanogpt_seed42] step 500/501 loss=0.3669 ppl=1.44 lr=0.000100 grad=0.418 tok/s=100626
+[primary_quick_B_logic_nanogpt_seed42] eval step 500 val_loss=0.3664 val_ppl=1.44 acc=0.756 best=0.3664
+[primary_quick_B_logic_nanogpt_seed42] eval step 501 val_loss=0.3663 val_ppl=1.44 acc=0.755 best=0.3663
+[primary_quick_B_logic_nanogpt_seed42] completed: steps=501 best_val_loss=0.3663404750823975 val_ppl=1.4424462760721506 time=8.7629s tok/s=117089.94
+[runner] primary_quick_B_logic_nanogpt_seed42 done in 10.496s test_loss=0.3665 test_ppl=1.44 test_acc=0.4950
+[matrix] finished dataset=logic rows=4
+[runner] primary_quick_A_patterns_ultron_seed42: model=ultron dataset=patterns seed=42 profile=quick vocab=42 params=9972 max_steps=500
+[primary_quick_A_patterns_ultron_seed42] start ultron on patterns seed=42 steps=0->500 params=9972 device=cpu
+[primary_quick_A_patterns_ultron_seed42] step 25/500 loss=3.7821 ppl=43.91 lr=0.000500 grad=2.914 tok/s=207506
+[primary_quick_A_patterns_ultron_seed42] step 50/500 loss=2.9939 ppl=19.96 lr=0.001000 grad=1.345 tok/s=203925
+[primary_quick_A_patterns_ultron_seed42] step 75/500 loss=2.4982 ppl=12.16 lr=0.000994 grad=0.820 tok/s=202417
+[primary_quick_A_patterns_ultron_seed42] step 100/500 loss=2.3005 ppl=9.98 lr=0.000974 grad=0.690 tok/s=199603
+[primary_quick_A_patterns_ultron_seed42] eval step 100 val_loss=2.2147 val_ppl=9.16 acc=0.336 best=2.2147
+[primary_quick_A_patterns_ultron_seed42] step 125/500 loss=2.1805 ppl=8.85 lr=0.000941 grad=0.772 tok/s=100630
+[primary_quick_A_patterns_ultron_seed42] step 150/500 loss=2.1059 ppl=8.21 lr=0.000897 grad=0.740 tok/s=134801
+[primary_quick_A_patterns_ultron_seed42] step 175/500 loss=2.0664 ppl=7.90 lr=0.000842 grad=0.738 tok/s=209612
+[primary_quick_A_patterns_ultron_seed42] step 200/500 loss=2.0374 ppl=7.67 lr=0.000778 grad=0.722 tok/s=205151
+[primary_quick_A_patterns_ultron_seed42] eval step 200 val_loss=2.0203 val_ppl=7.54 acc=0.390 best=2.0203
+[primary_quick_A_patterns_ultron_seed42] step 225/500 loss=2.0130 ppl=7.49 lr=0.000707 grad=0.766 tok/s=105501
+[primary_quick_A_patterns_ultron_seed42] step 250/500 loss=2.0109 ppl=7.47 lr=0.000631 grad=0.805 tok/s=134237
+[primary_quick_A_patterns_ultron_seed42] step 275/500 loss=2.0019 ppl=7.40 lr=0.000553 grad=0.800 tok/s=171747
+[primary_quick_A_patterns_ultron_seed42] step 300/500 loss=1.9827 ppl=7.26 lr=0.000475 grad=0.861 tok/s=205160
+[primary_quick_A_patterns_ultron_seed42] eval step 300 val_loss=1.9711 val_ppl=7.18 acc=0.382 best=1.9711
+[primary_quick_A_patterns_ultron_seed42] step 325/500 loss=1.9738 ppl=7.20 lr=0.000399 grad=0.859 tok/s=149999
+[primary_quick_A_patterns_ultron_seed42] step 350/500 loss=1.9694 ppl=7.17 lr=0.000328 grad=0.897 tok/s=193729
+[primary_quick_A_patterns_ultron_seed42] step 375/500 loss=1.9666 ppl=7.15 lr=0.000263 grad=0.892 tok/s=213270
+[primary_quick_A_patterns_ultron_seed42] step 400/500 loss=1.9433 ppl=6.98 lr=0.000207 grad=0.909 tok/s=212812
+[primary_quick_A_patterns_ultron_seed42] eval step 400 val_loss=1.9415 val_ppl=6.97 acc=0.389 best=1.9415
+[primary_quick_A_patterns_ultron_seed42] step 425/500 loss=1.9448 ppl=6.99 lr=0.000162 grad=0.822 tok/s=148145
+[primary_quick_A_patterns_ultron_seed42] step 450/500 loss=1.9506 ppl=7.03 lr=0.000128 grad=1.032 tok/s=207233
+[primary_quick_A_patterns_ultron_seed42] step 475/500 loss=1.9334 ppl=6.91 lr=0.000107 grad=0.969 tok/s=205117
+[primary_quick_A_patterns_ultron_seed42] step 500/500 loss=1.9432 ppl=6.98 lr=0.000100 grad=0.945 tok/s=206221
+[primary_quick_A_patterns_ultron_seed42] eval step 500 val_loss=1.9294 val_ppl=6.89 acc=0.380 best=1.9294
+[primary_quick_A_patterns_ultron_seed42] completed: steps=500 best_val_loss=1.9293519822378007 val_ppl=6.885047162805235 time=6.1248s tok/s=167189.39
+[runner] primary_quick_A_patterns_ultron_seed42 done in 9.545s test_loss=1.9354 test_ppl=6.93 test_acc=0.0250
+[runner] primary_quick_A_patterns_nanogpt_seed42: model=nanogpt dataset=patterns seed=42 profile=quick vocab=42 params=9816 max_steps=500
+[primary_quick_A_patterns_nanogpt_seed42] start nanogpt on patterns seed=42 steps=0->500 params=9816 device=cpu
+[primary_quick_A_patterns_nanogpt_seed42] step 25/500 loss=3.6390 ppl=38.05 lr=0.000500 grad=2.060 tok/s=322446
+[primary_quick_A_patterns_nanogpt_seed42] step 50/500 loss=3.2361 ppl=25.44 lr=0.001000 grad=1.600 tok/s=304171
+[primary_quick_A_patterns_nanogpt_seed42] step 75/500 loss=2.7306 ppl=15.34 lr=0.000994 grad=1.334 tok/s=301009
+[primary_quick_A_patterns_nanogpt_seed42] step 100/500 loss=2.4066 ppl=11.10 lr=0.000974 grad=0.992 tok/s=292684
+[primary_quick_A_patterns_nanogpt_seed42] eval step 100 val_loss=2.2926 val_ppl=9.90 acc=0.317 best=2.2926
+[primary_quick_A_patterns_nanogpt_seed42] step 125/500 loss=2.2301 ppl=9.30 lr=0.000941 grad=0.865 tok/s=192679
+[primary_quick_A_patterns_nanogpt_seed42] step 150/500 loss=2.1296 ppl=8.41 lr=0.000897 grad=0.747 tok/s=288116
+[primary_quick_A_patterns_nanogpt_seed42] step 175/500 loss=2.0602 ppl=7.85 lr=0.000842 grad=0.815 tok/s=280235
+[primary_quick_A_patterns_nanogpt_seed42] step 200/500 loss=2.0078 ppl=7.45 lr=0.000778 grad=0.742 tok/s=294207
+[primary_quick_A_patterns_nanogpt_seed42] eval step 200 val_loss=1.9647 val_ppl=7.13 acc=0.390 best=1.9647
+[primary_quick_A_patterns_nanogpt_seed42] step 225/500 loss=1.9734 ppl=7.19 lr=0.000707 grad=0.802 tok/s=196429
+[primary_quick_A_patterns_nanogpt_seed42] step 250/500 loss=1.9370 ppl=6.94 lr=0.000631 grad=0.903 tok/s=288654
+[primary_quick_A_patterns_nanogpt_seed42] step 275/500 loss=1.9386 ppl=6.95 lr=0.000553 grad=0.883 tok/s=246512
+[primary_quick_A_patterns_nanogpt_seed42] step 300/500 loss=1.9034 ppl=6.71 lr=0.000475 grad=0.931 tok/s=293150
+[primary_quick_A_patterns_nanogpt_seed42] eval step 300 val_loss=1.8891 val_ppl=6.61 acc=0.390 best=1.8891
+[primary_quick_A_patterns_nanogpt_seed42] step 325/500 loss=1.9201 ppl=6.82 lr=0.000399 grad=1.053 tok/s=208991
+[primary_quick_A_patterns_nanogpt_seed42] step 350/500 loss=1.9101 ppl=6.75 lr=0.000328 grad=1.148 tok/s=293502
+[primary_quick_A_patterns_nanogpt_seed42] step 375/500 loss=1.8986 ppl=6.68 lr=0.000263 grad=1.218 tok/s=293893
+[primary_quick_A_patterns_nanogpt_seed42] step 400/500 loss=1.8662 ppl=6.46 lr=0.000207 grad=1.365 tok/s=294701
+[primary_quick_A_patterns_nanogpt_seed42] eval step 400 val_loss=1.8540 val_ppl=6.39 acc=0.382 best=1.8540
+[primary_quick_A_patterns_nanogpt_seed42] step 425/500 loss=1.8720 ppl=6.50 lr=0.000162 grad=1.498 tok/s=209059
+[primary_quick_A_patterns_nanogpt_seed42] step 450/500 loss=1.8734 ppl=6.51 lr=0.000128 grad=1.442 tok/s=287969
+[primary_quick_A_patterns_nanogpt_seed42] step 475/500 loss=1.8634 ppl=6.45 lr=0.000107 grad=1.359 tok/s=281802
+[primary_quick_A_patterns_nanogpt_seed42] step 500/500 loss=1.8499 ppl=6.36 lr=0.000100 grad=1.438 tok/s=254748
+[primary_quick_A_patterns_nanogpt_seed42] eval step 500 val_loss=1.8360 val_ppl=6.27 acc=0.381 best=1.8360
+[primary_quick_A_patterns_nanogpt_seed42] completed: steps=500 best_val_loss=1.8360454862079922 val_ppl=6.2716876819950915 time=3.9871s tok/s=256830.05
+[runner] primary_quick_A_patterns_nanogpt_seed42 done in 7.292s test_loss=1.8639 test_ppl=6.45 test_acc=0.0265
+[runner] primary_quick_B_patterns_nanogpt_seed42: model=nanogpt dataset=patterns seed=42 profile=quick vocab=42 params=9816 max_steps=508
+[primary_quick_B_patterns_nanogpt_seed42] start nanogpt on patterns seed=42 steps=0->508 params=9816 device=cpu
+[primary_quick_B_patterns_nanogpt_seed42] step 25/508 loss=3.6390 ppl=38.05 lr=0.000500 grad=2.060 tok/s=317332
+[primary_quick_B_patterns_nanogpt_seed42] step 50/508 loss=3.2361 ppl=25.44 lr=0.001000 grad=1.600 tok/s=302911
+[primary_quick_B_patterns_nanogpt_seed42] step 75/508 loss=2.7306 ppl=15.34 lr=0.000994 grad=1.334 tok/s=299854
+[primary_quick_B_patterns_nanogpt_seed42] step 100/508 loss=2.4065 ppl=11.10 lr=0.000975 grad=0.992 tok/s=257863
+[primary_quick_B_patterns_nanogpt_seed42] eval step 100 val_loss=2.2925 val_ppl=9.90 acc=0.317 best=2.2925
+[primary_quick_B_patterns_nanogpt_seed42] step 125/508 loss=2.2299 ppl=9.30 lr=0.000943 grad=0.865 tok/s=161832
+[primary_quick_B_patterns_nanogpt_seed42] step 150/508 loss=2.1293 ppl=8.41 lr=0.000900 grad=0.750 tok/s=216903
+[primary_quick_B_patterns_nanogpt_seed42] step 175/508 loss=2.0597 ppl=7.84 lr=0.000847 grad=0.814 tok/s=236625
+[primary_quick_B_patterns_nanogpt_seed42] step 200/508 loss=2.0073 ppl=7.44 lr=0.000785 grad=0.740 tok/s=300770
+[primary_quick_B_patterns_nanogpt_seed42] eval step 200 val_loss=1.9642 val_ppl=7.13 acc=0.391 best=1.9642
+[primary_quick_B_patterns_nanogpt_seed42] step 225/508 loss=1.9728 ppl=7.19 lr=0.000716 grad=0.803 tok/s=158390
+[primary_quick_B_patterns_nanogpt_seed42] step 250/508 loss=1.9364 ppl=6.93 lr=0.000642 grad=0.904 tok/s=230392
+[primary_quick_B_patterns_nanogpt_seed42] step 275/508 loss=1.9379 ppl=6.94 lr=0.000565 grad=0.885 tok/s=243843
+[primary_quick_B_patterns_nanogpt_seed42] step 300/508 loss=1.9026 ppl=6.70 lr=0.000488 grad=0.937 tok/s=291690
+[primary_quick_B_patterns_nanogpt_seed42] eval step 300 val_loss=1.8882 val_ppl=6.61 acc=0.390 best=1.8882
+[primary_quick_B_patterns_nanogpt_seed42] step 325/508 loss=1.9192 ppl=6.82 lr=0.000413 grad=1.070 tok/s=205296
+[primary_quick_B_patterns_nanogpt_seed42] step 350/508 loss=1.9091 ppl=6.75 lr=0.000342 grad=1.175 tok/s=287582
+[primary_quick_B_patterns_nanogpt_seed42] step 375/508 loss=1.8972 ppl=6.67 lr=0.000277 grad=1.234 tok/s=289061
+[primary_quick_B_patterns_nanogpt_seed42] step 400/508 loss=1.8647 ppl=6.45 lr=0.000220 grad=1.396 tok/s=284793
+[primary_quick_B_patterns_nanogpt_seed42] eval step 400 val_loss=1.8522 val_ppl=6.37 acc=0.382 best=1.8522
+[primary_quick_B_patterns_nanogpt_seed42] step 425/508 loss=1.8702 ppl=6.49 lr=0.000173 grad=1.544 tok/s=156000
+[primary_quick_B_patterns_nanogpt_seed42] step 450/508 loss=1.8712 ppl=6.50 lr=0.000136 grad=1.461 tok/s=213028
+[primary_quick_B_patterns_nanogpt_seed42] step 475/508 loss=1.8610 ppl=6.43 lr=0.000112 grad=1.387 tok/s=215623
+[primary_quick_B_patterns_nanogpt_seed42] step 500/508 loss=1.8476 ppl=6.34 lr=0.000101 grad=1.510 tok/s=216619
+[primary_quick_B_patterns_nanogpt_seed42] eval step 500 val_loss=1.8332 val_ppl=6.25 acc=0.381 best=1.8332
+[primary_quick_B_patterns_nanogpt_seed42] eval step 508 val_loss=1.8320 val_ppl=6.25 acc=0.382 best=1.8320
+[primary_quick_B_patterns_nanogpt_seed42] completed: steps=508 best_val_loss=1.8320276472303603 val_ppl=6.246539605063196 time=4.6972s tok/s=221491.95
+[runner] primary_quick_B_patterns_nanogpt_seed42 done in 7.472s test_loss=1.8596 test_ppl=6.42 test_acc=0.0265
+[matrix] finished dataset=patterns rows=4
+[suite] stage=matrix done in 235.87s
+[suite] research stage base_profile=quick
+[runner] primary_research_A_shakespeare_ultron_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10038 max_steps=500
+[primary_research_A_shakespeare_ultron_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10038 device=cpu
+[primary_research_A_shakespeare_ultron_seed42] step 25/500 loss=4.7352 ppl=113.88 lr=0.000500 grad=1.617 tok/s=153184
+[primary_research_A_shakespeare_ultron_seed42] step 50/500 loss=4.0242 ppl=55.93 lr=0.001000 grad=0.989 tok/s=135683
+[primary_research_A_shakespeare_ultron_seed42] step 75/500 loss=3.5205 ppl=33.80 lr=0.000994 grad=0.442 tok/s=139515
+[primary_research_A_shakespeare_ultron_seed42] step 100/500 loss=3.3576 ppl=28.72 lr=0.000974 grad=0.228 tok/s=138193
+[primary_research_A_shakespeare_ultron_seed42] eval step 100 val_loss=3.3384 val_ppl=28.17 acc=0.152 best=3.3384
+[primary_research_A_shakespeare_ultron_seed42] step 125/500 loss=3.3095 ppl=27.37 lr=0.000941 grad=0.184 tok/s=102358
+[primary_research_A_shakespeare_ultron_seed42] step 150/500 loss=3.2312 ppl=25.31 lr=0.000897 grad=0.231 tok/s=138176
+[primary_research_A_shakespeare_ultron_seed42] step 175/500 loss=3.1383 ppl=23.06 lr=0.000842 grad=0.331 tok/s=138878
+[primary_research_A_shakespeare_ultron_seed42] step 200/500 loss=3.0501 ppl=21.12 lr=0.000778 grad=0.378 tok/s=138991
+[primary_research_A_shakespeare_ultron_seed42] eval step 200 val_loss=3.0081 val_ppl=20.25 acc=0.232 best=3.0081
+[primary_research_A_shakespeare_ultron_seed42] step 225/500 loss=2.9643 ppl=19.38 lr=0.000707 grad=0.421 tok/s=102027
+[primary_research_A_shakespeare_ultron_seed42] step 250/500 loss=2.9089 ppl=18.34 lr=0.000631 grad=0.436 tok/s=138467
+[primary_research_A_shakespeare_ultron_seed42] step 275/500 loss=2.8660 ppl=17.57 lr=0.000553 grad=0.459 tok/s=126728
+[primary_research_A_shakespeare_ultron_seed42] step 300/500 loss=2.8264 ppl=16.88 lr=0.000475 grad=0.482 tok/s=138836
+[primary_research_A_shakespeare_ultron_seed42] eval step 300 val_loss=2.8193 val_ppl=16.76 acc=0.242 best=2.8193
+[primary_research_A_shakespeare_ultron_seed42] step 325/500 loss=2.7904 ppl=16.29 lr=0.000399 grad=0.490 tok/s=100565
+[primary_research_A_shakespeare_ultron_seed42] step 350/500 loss=2.7766 ppl=16.06 lr=0.000328 grad=0.461 tok/s=131382
+[primary_research_A_shakespeare_ultron_seed42] step 375/500 loss=2.7634 ppl=15.85 lr=0.000263 grad=0.442 tok/s=130845
+[primary_research_A_shakespeare_ultron_seed42] step 400/500 loss=2.7528 ppl=15.69 lr=0.000207 grad=0.413 tok/s=135725
+[primary_research_A_shakespeare_ultron_seed42] eval step 400 val_loss=2.7442 val_ppl=15.55 acc=0.247 best=2.7442
+[primary_research_A_shakespeare_ultron_seed42] step 425/500 loss=2.7299 ppl=15.33 lr=0.000162 grad=0.446 tok/s=99919
+[primary_research_A_shakespeare_ultron_seed42] step 450/500 loss=2.7277 ppl=15.30 lr=0.000128 grad=0.434 tok/s=136024
+[primary_research_A_shakespeare_ultron_seed42] step 475/500 loss=2.7324 ppl=15.37 lr=0.000107 grad=0.413 tok/s=131636
+[primary_research_A_shakespeare_ultron_seed42] step 500/500 loss=2.7091 ppl=15.02 lr=0.000100 grad=0.403 tok/s=126757
+[primary_research_A_shakespeare_ultron_seed42] eval step 500 val_loss=2.7195 val_ppl=15.17 acc=0.250 best=2.7195
+[primary_research_A_shakespeare_ultron_seed42] completed: steps=500 best_val_loss=2.719542427062988 val_ppl=15.173377729251877 time=8.2455s tok/s=124189.34
+[runner] primary_research_A_shakespeare_ultron_seed42 done in 10.176s test_loss=2.7206 test_ppl=15.19
+[runner] primary_research_A_shakespeare_ultron_seed123: model=ultron dataset=shakespeare seed=123 profile=quick vocab=69 params=10038 max_steps=500
+[primary_research_A_shakespeare_ultron_seed123] start ultron on shakespeare seed=123 steps=0->500 params=10038 device=cpu
+[primary_research_A_shakespeare_ultron_seed123] step 25/500 loss=4.5997 ppl=99.45 lr=0.000500 grad=1.498 tok/s=141831
+[primary_research_A_shakespeare_ultron_seed123] step 50/500 loss=4.0257 ppl=56.02 lr=0.001000 grad=0.983 tok/s=137833
+[primary_research_A_shakespeare_ultron_seed123] step 75/500 loss=3.5717 ppl=35.58 lr=0.000994 grad=0.572 tok/s=137624
+[primary_research_A_shakespeare_ultron_seed123] step 100/500 loss=3.3868 ppl=29.57 lr=0.000974 grad=0.325 tok/s=215181
+[primary_research_A_shakespeare_ultron_seed123] eval step 100 val_loss=3.3409 val_ppl=28.24 acc=0.152 best=3.3409
+[primary_research_A_shakespeare_ultron_seed123] step 125/500 loss=3.3108 ppl=27.41 lr=0.000941 grad=0.218 tok/s=97506
+[primary_research_A_shakespeare_ultron_seed123] step 150/500 loss=3.2027 ppl=24.60 lr=0.000897 grad=0.335 tok/s=135207
+[primary_research_A_shakespeare_ultron_seed123] step 175/500 loss=3.1297 ppl=22.87 lr=0.000842 grad=0.426 tok/s=136746
+[primary_research_A_shakespeare_ultron_seed123] step 200/500 loss=3.0029 ppl=20.14 lr=0.000778 grad=0.487 tok/s=184932
+[primary_research_A_shakespeare_ultron_seed123] eval step 200 val_loss=2.9812 val_ppl=19.71 acc=0.223 best=2.9812
+[primary_research_A_shakespeare_ultron_seed123] step 225/500 loss=2.9393 ppl=18.90 lr=0.000707 grad=0.476 tok/s=131987
+[primary_research_A_shakespeare_ultron_seed123] step 250/500 loss=2.8789 ppl=17.80 lr=0.000631 grad=0.549 tok/s=176332
+[primary_research_A_shakespeare_ultron_seed123] step 275/500 loss=2.8376 ppl=17.07 lr=0.000553 grad=0.606 tok/s=171314
+[primary_research_A_shakespeare_ultron_seed123] step 300/500 loss=2.8169 ppl=16.72 lr=0.000475 grad=0.577 tok/s=204005
+[primary_research_A_shakespeare_ultron_seed123] eval step 300 val_loss=2.7989 val_ppl=16.43 acc=0.239 best=2.7989
+[primary_research_A_shakespeare_ultron_seed123] step 325/500 loss=2.7805 ppl=16.13 lr=0.000399 grad=0.514 tok/s=144675
+[primary_research_A_shakespeare_ultron_seed123] step 350/500 loss=2.7593 ppl=15.79 lr=0.000328 grad=0.543 tok/s=207377
+[primary_research_A_shakespeare_ultron_seed123] step 375/500 loss=2.7490 ppl=15.63 lr=0.000263 grad=0.503 tok/s=206959
+[primary_research_A_shakespeare_ultron_seed123] step 400/500 loss=2.7471 ppl=15.60 lr=0.000207 grad=0.556 tok/s=206401
+[primary_research_A_shakespeare_ultron_seed123] eval step 400 val_loss=2.7376 val_ppl=15.45 acc=0.244 best=2.7376
+[primary_research_A_shakespeare_ultron_seed123] step 425/500 loss=2.7298 ppl=15.33 lr=0.000162 grad=0.507 tok/s=145462
+[primary_research_A_shakespeare_ultron_seed123] step 450/500 loss=2.7169 ppl=15.13 lr=0.000128 grad=0.527 tok/s=195664
+[primary_research_A_shakespeare_ultron_seed123] step 475/500 loss=2.7174 ppl=15.14 lr=0.000107 grad=0.495 tok/s=196903
+[primary_research_A_shakespeare_ultron_seed123] step 500/500 loss=2.7129 ppl=15.07 lr=0.000100 grad=0.495 tok/s=202266
+[primary_research_A_shakespeare_ultron_seed123] eval step 500 val_loss=2.7164 val_ppl=15.13 acc=0.247 best=2.7164
+[primary_research_A_shakespeare_ultron_seed123] completed: steps=500 best_val_loss=2.716423168182373 val_ppl=15.12612177611254 time=6.4956s tok/s=157645.74
+[runner] primary_research_A_shakespeare_ultron_seed123 done in 7.154s test_loss=2.7100 test_ppl=15.03
+[runner] primary_research_A_shakespeare_ultron_seed456: model=ultron dataset=shakespeare seed=456 profile=quick vocab=69 params=10038 max_steps=500
+[primary_research_A_shakespeare_ultron_seed456] start ultron on shakespeare seed=456 steps=0->500 params=10038 device=cpu
+[primary_research_A_shakespeare_ultron_seed456] step 25/500 loss=4.4452 ppl=85.22 lr=0.000500 grad=1.650 tok/s=142129
+[primary_research_A_shakespeare_ultron_seed456] step 50/500 loss=3.8388 ppl=46.47 lr=0.001000 grad=0.768 tok/s=137001
+[primary_research_A_shakespeare_ultron_seed456] step 75/500 loss=3.5088 ppl=33.41 lr=0.000994 grad=0.371 tok/s=136740
+[primary_research_A_shakespeare_ultron_seed456] step 100/500 loss=3.3649 ppl=28.93 lr=0.000974 grad=0.210 tok/s=136674
+[primary_research_A_shakespeare_ultron_seed456] eval step 100 val_loss=3.3520 val_ppl=28.56 acc=0.152 best=3.3520
+[primary_research_A_shakespeare_ultron_seed456] step 125/500 loss=3.3292 ppl=27.91 lr=0.000941 grad=0.165 tok/s=100084
+[primary_research_A_shakespeare_ultron_seed456] step 150/500 loss=3.2745 ppl=26.43 lr=0.000897 grad=0.195 tok/s=135532
+[primary_research_A_shakespeare_ultron_seed456] step 175/500 loss=3.1943 ppl=24.39 lr=0.000842 grad=0.366 tok/s=159432
+[primary_research_A_shakespeare_ultron_seed456] step 200/500 loss=3.0590 ppl=21.31 lr=0.000778 grad=0.525 tok/s=215322
+[primary_research_A_shakespeare_ultron_seed456] eval step 200 val_loss=3.0376 val_ppl=20.86 acc=0.207 best=3.0376
+[primary_research_A_shakespeare_ultron_seed456] step 225/500 loss=2.9836 ppl=19.76 lr=0.000707 grad=0.507 tok/s=146169
+[primary_research_A_shakespeare_ultron_seed456] step 250/500 loss=2.9045 ppl=18.26 lr=0.000631 grad=0.585 tok/s=209977
+[primary_research_A_shakespeare_ultron_seed456] step 275/500 loss=2.8597 ppl=17.46 lr=0.000553 grad=0.627 tok/s=173788
+[primary_research_A_shakespeare_ultron_seed456] step 300/500 loss=2.8112 ppl=16.63 lr=0.000475 grad=0.673 tok/s=209531
+[primary_research_A_shakespeare_ultron_seed456] eval step 300 val_loss=2.8134 val_ppl=16.67 acc=0.235 best=2.8134
+[primary_research_A_shakespeare_ultron_seed456] step 325/500 loss=2.7792 ppl=16.11 lr=0.000399 grad=0.513 tok/s=145123
+[primary_research_A_shakespeare_ultron_seed456] step 350/500 loss=2.7655 ppl=15.89 lr=0.000328 grad=0.581 tok/s=200363
+[primary_research_A_shakespeare_ultron_seed456] step 375/500 loss=2.7542 ppl=15.71 lr=0.000263 grad=0.533 tok/s=206092
+[primary_research_A_shakespeare_ultron_seed456] step 400/500 loss=2.7411 ppl=15.50 lr=0.000207 grad=0.534 tok/s=180593
+[primary_research_A_shakespeare_ultron_seed456] eval step 400 val_loss=2.7413 val_ppl=15.51 acc=0.244 best=2.7413
+[primary_research_A_shakespeare_ultron_seed456] step 425/500 loss=2.7291 ppl=15.32 lr=0.000162 grad=0.500 tok/s=142758
+[primary_research_A_shakespeare_ultron_seed456] step 450/500 loss=2.7185 ppl=15.16 lr=0.000128 grad=0.468 tok/s=205730
+[primary_research_A_shakespeare_ultron_seed456] step 475/500 loss=2.7196 ppl=15.17 lr=0.000107 grad=0.504 tok/s=200607
+[primary_research_A_shakespeare_ultron_seed456] step 500/500 loss=2.7091 ppl=15.02 lr=0.000100 grad=0.446 tok/s=202532
+[primary_research_A_shakespeare_ultron_seed456] eval step 500 val_loss=2.7175 val_ppl=15.14 acc=0.247 best=2.7175
+[primary_research_A_shakespeare_ultron_seed456] completed: steps=500 best_val_loss=2.7174982738494875 val_ppl=15.142392700269653 time=6.466s tok/s=158365.84
+[runner] primary_research_A_shakespeare_ultron_seed456 done in 7.147s test_loss=2.7185 test_ppl=15.16
+[runner] primary_research_A_shakespeare_ultron_seed789: model=ultron dataset=shakespeare seed=789 profile=quick vocab=69 params=10038 max_steps=500
+[primary_research_A_shakespeare_ultron_seed789] start ultron on shakespeare seed=789 steps=0->500 params=10038 device=cpu
+[primary_research_A_shakespeare_ultron_seed789] step 25/500 loss=4.7855 ppl=119.76 lr=0.000500 grad=1.976 tok/s=149304
+[primary_research_A_shakespeare_ultron_seed789] step 50/500 loss=4.0441 ppl=57.06 lr=0.001000 grad=0.959 tok/s=137964
+[primary_research_A_shakespeare_ultron_seed789] step 75/500 loss=3.5835 ppl=36.00 lr=0.000994 grad=0.475 tok/s=138834
+[primary_research_A_shakespeare_ultron_seed789] step 100/500 loss=3.4012 ppl=30.00 lr=0.000974 grad=0.261 tok/s=138557
+[primary_research_A_shakespeare_ultron_seed789] eval step 100 val_loss=3.3531 val_ppl=28.59 acc=0.154 best=3.3531
+[primary_research_A_shakespeare_ultron_seed789] step 125/500 loss=3.3025 ppl=27.18 lr=0.000941 grad=0.212 tok/s=97947
+[primary_research_A_shakespeare_ultron_seed789] step 150/500 loss=3.2480 ppl=25.74 lr=0.000897 grad=0.247 tok/s=218860
+[primary_research_A_shakespeare_ultron_seed789] step 175/500 loss=3.1793 ppl=24.03 lr=0.000842 grad=0.296 tok/s=209707
+[primary_research_A_shakespeare_ultron_seed789] step 200/500 loss=3.1352 ppl=22.99 lr=0.000778 grad=0.379 tok/s=204681
+[primary_research_A_shakespeare_ultron_seed789] eval step 200 val_loss=3.1064 val_ppl=22.34 acc=0.201 best=3.1064
+[primary_research_A_shakespeare_ultron_seed789] step 225/500 loss=3.0758 ppl=21.67 lr=0.000707 grad=0.368 tok/s=146753
+[primary_research_A_shakespeare_ultron_seed789] step 250/500 loss=2.9761 ppl=19.61 lr=0.000631 grad=0.460 tok/s=187060
+[primary_research_A_shakespeare_ultron_seed789] step 275/500 loss=2.9106 ppl=18.37 lr=0.000553 grad=0.459 tok/s=168882
+[primary_research_A_shakespeare_ultron_seed789] step 300/500 loss=2.8553 ppl=17.38 lr=0.000475 grad=0.455 tok/s=209388
+[primary_research_A_shakespeare_ultron_seed789] eval step 300 val_loss=2.8443 val_ppl=17.19 acc=0.238 best=2.8443
+[primary_research_A_shakespeare_ultron_seed789] step 325/500 loss=2.8188 ppl=16.76 lr=0.000399 grad=0.463 tok/s=121772
+[primary_research_A_shakespeare_ultron_seed789] step 350/500 loss=2.7856 ppl=16.21 lr=0.000328 grad=0.456 tok/s=199060
+[primary_research_A_shakespeare_ultron_seed789] step 375/500 loss=2.7724 ppl=16.00 lr=0.000263 grad=0.427 tok/s=201347
+[primary_research_A_shakespeare_ultron_seed789] step 400/500 loss=2.7494 ppl=15.63 lr=0.000207 grad=0.445 tok/s=210073
+[primary_research_A_shakespeare_ultron_seed789] eval step 400 val_loss=2.7572 val_ppl=15.75 acc=0.248 best=2.7572
+[primary_research_A_shakespeare_ultron_seed789] step 425/500 loss=2.7468 ppl=15.59 lr=0.000162 grad=0.464 tok/s=106598
+[primary_research_A_shakespeare_ultron_seed789] step 450/500 loss=2.7483 ppl=15.62 lr=0.000128 grad=0.467 tok/s=137824
+[primary_research_A_shakespeare_ultron_seed789] step 475/500 loss=2.7221 ppl=15.21 lr=0.000107 grad=0.426 tok/s=137192
+[primary_research_A_shakespeare_ultron_seed789] step 500/500 loss=2.7187 ppl=15.16 lr=0.000100 grad=0.452 tok/s=137269
+[primary_research_A_shakespeare_ultron_seed789] eval step 500 val_loss=2.7294 val_ppl=15.32 acc=0.251 best=2.7294
+[primary_research_A_shakespeare_ultron_seed789] completed: steps=500 best_val_loss=2.7294347190856936 val_ppl=15.32422208080671 time=7.0546s tok/s=145154.06
+[runner] primary_research_A_shakespeare_ultron_seed789 done in 7.682s test_loss=2.7268 test_ppl=15.28
+[runner] primary_research_A_shakespeare_ultron_seed2026: model=ultron dataset=shakespeare seed=2026 profile=quick vocab=69 params=10038 max_steps=500
+[primary_research_A_shakespeare_ultron_seed2026] start ultron on shakespeare seed=2026 steps=0->500 params=10038 device=cpu
+[primary_research_A_shakespeare_ultron_seed2026] step 25/500 loss=4.4508 ppl=85.69 lr=0.000500 grad=1.265 tok/s=237633
+[primary_research_A_shakespeare_ultron_seed2026] step 50/500 loss=3.9010 ppl=49.45 lr=0.001000 grad=0.823 tok/s=164051
+[primary_research_A_shakespeare_ultron_seed2026] step 75/500 loss=3.4905 ppl=32.80 lr=0.000994 grad=0.449 tok/s=130338
+[primary_research_A_shakespeare_ultron_seed2026] step 100/500 loss=3.3590 ppl=28.76 lr=0.000974 grad=0.223 tok/s=200926
+[primary_research_A_shakespeare_ultron_seed2026] eval step 100 val_loss=3.3381 val_ppl=28.16 acc=0.152 best=3.3381
+[primary_research_A_shakespeare_ultron_seed2026] step 125/500 loss=3.3072 ppl=27.31 lr=0.000941 grad=0.182 tok/s=129087
+[primary_research_A_shakespeare_ultron_seed2026] step 150/500 loss=3.2507 ppl=25.81 lr=0.000897 grad=0.229 tok/s=214446
+[primary_research_A_shakespeare_ultron_seed2026] step 175/500 loss=3.1782 ppl=24.00 lr=0.000842 grad=0.346 tok/s=206949
+[primary_research_A_shakespeare_ultron_seed2026] step 200/500 loss=3.1021 ppl=22.25 lr=0.000778 grad=0.400 tok/s=207535
+[primary_research_A_shakespeare_ultron_seed2026] eval step 200 val_loss=3.0649 val_ppl=21.43 acc=0.213 best=3.0649
+[primary_research_A_shakespeare_ultron_seed2026] step 225/500 loss=3.0233 ppl=20.56 lr=0.000707 grad=0.473 tok/s=122543
+[primary_research_A_shakespeare_ultron_seed2026] step 250/500 loss=2.9511 ppl=19.13 lr=0.000631 grad=0.463 tok/s=207384
+[primary_research_A_shakespeare_ultron_seed2026] step 275/500 loss=2.9090 ppl=18.34 lr=0.000553 grad=0.509 tok/s=168301
+[primary_research_A_shakespeare_ultron_seed2026] step 300/500 loss=2.8497 ppl=17.28 lr=0.000475 grad=0.501 tok/s=207663
+[primary_research_A_shakespeare_ultron_seed2026] eval step 300 val_loss=2.8490 val_ppl=17.27 acc=0.237 best=2.8490
+[primary_research_A_shakespeare_ultron_seed2026] step 325/500 loss=2.8191 ppl=16.76 lr=0.000399 grad=0.563 tok/s=92990
+[primary_research_A_shakespeare_ultron_seed2026] step 350/500 loss=2.8076 ppl=16.57 lr=0.000328 grad=0.486 tok/s=207045
+[primary_research_A_shakespeare_ultron_seed2026] step 375/500 loss=2.7694 ppl=15.95 lr=0.000263 grad=0.444 tok/s=183679
+[primary_research_A_shakespeare_ultron_seed2026] step 400/500 loss=2.7588 ppl=15.78 lr=0.000207 grad=0.483 tok/s=202982
+[primary_research_A_shakespeare_ultron_seed2026] eval step 400 val_loss=2.7672 val_ppl=15.91 acc=0.240 best=2.7672
+[primary_research_A_shakespeare_ultron_seed2026] step 425/500 loss=2.7508 ppl=15.65 lr=0.000162 grad=0.495 tok/s=123475
+[primary_research_A_shakespeare_ultron_seed2026] step 450/500 loss=2.7446 ppl=15.56 lr=0.000128 grad=0.486 tok/s=212289
+[primary_research_A_shakespeare_ultron_seed2026] step 475/500 loss=2.7332 ppl=15.38 lr=0.000107 grad=0.447 tok/s=184427
+[primary_research_A_shakespeare_ultron_seed2026] step 500/500 loss=2.7270 ppl=15.29 lr=0.000100 grad=0.434 tok/s=200353
+[primary_research_A_shakespeare_ultron_seed2026] eval step 500 val_loss=2.7407 val_ppl=15.50 acc=0.244 best=2.7407
+[primary_research_A_shakespeare_ultron_seed2026] completed: steps=500 best_val_loss=2.740729990005493 val_ppl=15.498294568073929 time=6.4272s tok/s=159322.32
+[runner] primary_research_A_shakespeare_ultron_seed2026 done in 7.195s test_loss=2.7311 test_ppl=15.35
+[runner] primary_research_A_shakespeare_nanogpt_seed42: model=nanogpt dataset=shakespeare seed=42 profile=quick vocab=69 params=9958 max_steps=500
+[primary_research_A_shakespeare_nanogpt_seed42] start nanogpt on shakespeare seed=42 steps=0->500 params=9958 device=cpu
+[primary_research_A_shakespeare_nanogpt_seed42] step 25/500 loss=4.2223 ppl=68.19 lr=0.000500 grad=0.379 tok/s=132845
+[primary_research_A_shakespeare_nanogpt_seed42] step 50/500 loss=4.0483 ppl=57.30 lr=0.001000 grad=0.679 tok/s=116154
+[primary_research_A_shakespeare_nanogpt_seed42] step 75/500 loss=3.7807 ppl=43.85 lr=0.000994 grad=0.606 tok/s=114454
+[primary_research_A_shakespeare_nanogpt_seed42] step 100/500 loss=3.5675 ppl=35.43 lr=0.000974 grad=0.517 tok/s=113795
+[primary_research_A_shakespeare_nanogpt_seed42] eval step 100 val_loss=3.4921 val_ppl=32.85 acc=0.153 best=3.4921
+[primary_research_A_shakespeare_nanogpt_seed42] step 125/500 loss=3.4228 ppl=30.66 lr=0.000941 grad=0.493 tok/s=80612
+[primary_research_A_shakespeare_nanogpt_seed42] step 150/500 loss=3.3126 ppl=27.46 lr=0.000897 grad=0.455 tok/s=113817
+[primary_research_A_shakespeare_nanogpt_seed42] step 175/500 loss=3.2430 ppl=25.61 lr=0.000842 grad=0.361 tok/s=113472
+[primary_research_A_shakespeare_nanogpt_seed42] step 200/500 loss=3.1815 ppl=24.08 lr=0.000778 grad=0.375 tok/s=112914
+[primary_research_A_shakespeare_nanogpt_seed42] eval step 200 val_loss=3.1490 val_ppl=23.31 acc=0.164 best=3.1490
+[primary_research_A_shakespeare_nanogpt_seed42] step 225/500 loss=3.1139 ppl=22.51 lr=0.000707 grad=0.445 tok/s=81380
+[primary_research_A_shakespeare_nanogpt_seed42] step 250/500 loss=3.0536 ppl=21.19 lr=0.000631 grad=0.558 tok/s=113936
+[primary_research_A_shakespeare_nanogpt_seed42] step 275/500 loss=3.0097 ppl=20.28 lr=0.000553 grad=0.606 tok/s=86154
+[primary_research_A_shakespeare_nanogpt_seed42] step 300/500 loss=2.9715 ppl=19.52 lr=0.000475 grad=0.479 tok/s=115988
+[primary_research_A_shakespeare_nanogpt_seed42] eval step 300 val_loss=2.9598 val_ppl=19.29 acc=0.209 best=2.9598
+[primary_research_A_shakespeare_nanogpt_seed42] step 325/500 loss=2.9380 ppl=18.88 lr=0.000399 grad=0.542 tok/s=82961
+[primary_research_A_shakespeare_nanogpt_seed42] step 350/500 loss=2.9219 ppl=18.58 lr=0.000328 grad=0.537 tok/s=115161
+[primary_research_A_shakespeare_nanogpt_seed42] step 375/500 loss=2.9046 ppl=18.26 lr=0.000263 grad=0.525 tok/s=115574
+[primary_research_A_shakespeare_nanogpt_seed42] step 400/500 loss=2.8933 ppl=18.05 lr=0.000207 grad=0.552 tok/s=115562
+[primary_research_A_shakespeare_nanogpt_seed42] eval step 400 val_loss=2.8867 val_ppl=17.93 acc=0.237 best=2.8867
+[primary_research_A_shakespeare_nanogpt_seed42] step 425/500 loss=2.8766 ppl=17.75 lr=0.000162 grad=0.524 tok/s=83558
+[primary_research_A_shakespeare_nanogpt_seed42] step 450/500 loss=2.8684 ppl=17.61 lr=0.000128 grad=0.601 tok/s=161487
+[primary_research_A_shakespeare_nanogpt_seed42] step 475/500 loss=2.8766 ppl=17.75 lr=0.000107 grad=0.565 tok/s=161003
+[primary_research_A_shakespeare_nanogpt_seed42] step 500/500 loss=2.8552 ppl=17.38 lr=0.000100 grad=0.527 tok/s=144641
+[primary_research_A_shakespeare_nanogpt_seed42] eval step 500 val_loss=2.8607 val_ppl=17.47 acc=0.240 best=2.8607
+[primary_research_A_shakespeare_nanogpt_seed42] completed: steps=500 best_val_loss=2.860736217498779 val_ppl=17.47438715164292 time=9.5374s tok/s=107367.33
+[runner] primary_research_A_shakespeare_nanogpt_seed42 done in 11.415s test_loss=2.8697 test_ppl=17.63
+[runner] primary_research_A_shakespeare_nanogpt_seed123: model=nanogpt dataset=shakespeare seed=123 profile=quick vocab=69 params=9958 max_steps=500
+[primary_research_A_shakespeare_nanogpt_seed123] start nanogpt on shakespeare seed=123 steps=0->500 params=9958 device=cpu
+[primary_research_A_shakespeare_nanogpt_seed123] step 25/500 loss=4.2064 ppl=67.11 lr=0.000500 grad=0.498 tok/s=151057
+[primary_research_A_shakespeare_nanogpt_seed123] step 50/500 loss=4.0225 ppl=55.84 lr=0.001000 grad=0.712 tok/s=155948
+[primary_research_A_shakespeare_nanogpt_seed123] step 75/500 loss=3.7720 ppl=43.47 lr=0.000994 grad=0.598 tok/s=153726
+[primary_research_A_shakespeare_nanogpt_seed123] step 100/500 loss=3.5603 ppl=35.17 lr=0.000974 grad=0.546 tok/s=153405
+[primary_research_A_shakespeare_nanogpt_seed123] eval step 100 val_loss=3.4678 val_ppl=32.07 acc=0.164 best=3.4678
+[primary_research_A_shakespeare_nanogpt_seed123] step 125/500 loss=3.4084 ppl=30.22 lr=0.000941 grad=0.502 tok/s=109760
+[primary_research_A_shakespeare_nanogpt_seed123] step 150/500 loss=3.2916 ppl=26.89 lr=0.000897 grad=0.419 tok/s=162178
+[primary_research_A_shakespeare_nanogpt_seed123] step 175/500 loss=3.2274 ppl=25.22 lr=0.000842 grad=0.418 tok/s=160192
+[primary_research_A_shakespeare_nanogpt_seed123] step 200/500 loss=3.1432 ppl=23.18 lr=0.000778 grad=0.501 tok/s=158813
+[primary_research_A_shakespeare_nanogpt_seed123] eval step 200 val_loss=3.1236 val_ppl=22.73 acc=0.169 best=3.1236
+[primary_research_A_shakespeare_nanogpt_seed123] step 225/500 loss=3.0923 ppl=22.03 lr=0.000707 grad=0.515 tok/s=87277
+[primary_research_A_shakespeare_nanogpt_seed123] step 250/500 loss=3.0476 ppl=21.07 lr=0.000631 grad=0.499 tok/s=140182
+[primary_research_A_shakespeare_nanogpt_seed123] step 275/500 loss=3.0139 ppl=20.37 lr=0.000553 grad=0.528 tok/s=126758
+[primary_research_A_shakespeare_nanogpt_seed123] step 300/500 loss=3.0030 ppl=20.15 lr=0.000475 grad=0.539 tok/s=161197
+[primary_research_A_shakespeare_nanogpt_seed123] eval step 300 val_loss=2.9894 val_ppl=19.87 acc=0.196 best=2.9894
+[primary_research_A_shakespeare_nanogpt_seed123] step 325/500 loss=2.9757 ppl=19.60 lr=0.000399 grad=0.507 tok/s=118755
+[primary_research_A_shakespeare_nanogpt_seed123] step 350/500 loss=2.9568 ppl=19.24 lr=0.000328 grad=0.526 tok/s=159479
+[primary_research_A_shakespeare_nanogpt_seed123] step 375/500 loss=2.9507 ppl=19.12 lr=0.000263 grad=0.542 tok/s=157662
+[primary_research_A_shakespeare_nanogpt_seed123] step 400/500 loss=2.9490 ppl=19.09 lr=0.000207 grad=0.619 tok/s=157038
+[primary_research_A_shakespeare_nanogpt_seed123] eval step 400 val_loss=2.9374 val_ppl=18.87 acc=0.197 best=2.9374
+[primary_research_A_shakespeare_nanogpt_seed123] step 425/500 loss=2.9283 ppl=18.70 lr=0.000162 grad=0.558 tok/s=113175
+[primary_research_A_shakespeare_nanogpt_seed123] step 450/500 loss=2.9201 ppl=18.54 lr=0.000128 grad=0.523 tok/s=160970
+[primary_research_A_shakespeare_nanogpt_seed123] step 475/500 loss=2.9167 ppl=18.48 lr=0.000107 grad=0.611 tok/s=160493
+[primary_research_A_shakespeare_nanogpt_seed123] step 500/500 loss=2.9136 ppl=18.42 lr=0.000100 grad=0.583 tok/s=160427
+[primary_research_A_shakespeare_nanogpt_seed123] eval step 500 val_loss=2.9151 val_ppl=18.45 acc=0.204 best=2.9151
+[primary_research_A_shakespeare_nanogpt_seed123] completed: steps=500 best_val_loss=2.915140724182129 val_ppl=18.451408779465762 time=7.4203s tok/s=138000.68
+[runner] primary_research_A_shakespeare_nanogpt_seed123 done in 8.063s test_loss=2.9159 test_ppl=18.47
+[runner] primary_research_A_shakespeare_nanogpt_seed456: model=nanogpt dataset=shakespeare seed=456 profile=quick vocab=69 params=9958 max_steps=500
+[primary_research_A_shakespeare_nanogpt_seed456] start nanogpt on shakespeare seed=456 steps=0->500 params=9958 device=cpu
+[primary_research_A_shakespeare_nanogpt_seed456] step 25/500 loss=4.1994 ppl=66.65 lr=0.000500 grad=0.537 tok/s=172352
+[primary_research_A_shakespeare_nanogpt_seed456] step 50/500 loss=4.0117 ppl=55.24 lr=0.001000 grad=0.684 tok/s=152075
+[primary_research_A_shakespeare_nanogpt_seed456] step 75/500 loss=3.7705 ppl=43.40 lr=0.000994 grad=0.651 tok/s=151828
+[primary_research_A_shakespeare_nanogpt_seed456] step 100/500 loss=3.5761 ppl=35.73 lr=0.000974 grad=0.535 tok/s=159457
+[primary_research_A_shakespeare_nanogpt_seed456] eval step 100 val_loss=3.5069 val_ppl=33.34 acc=0.085 best=3.5069
+[primary_research_A_shakespeare_nanogpt_seed456] step 125/500 loss=3.4463 ppl=31.38 lr=0.000941 grad=0.456 tok/s=88273
+[primary_research_A_shakespeare_nanogpt_seed456] step 150/500 loss=3.3390 ppl=28.19 lr=0.000897 grad=0.416 tok/s=161978
+[primary_research_A_shakespeare_nanogpt_seed456] step 175/500 loss=3.2687 ppl=26.28 lr=0.000842 grad=0.345 tok/s=157667
+[primary_research_A_shakespeare_nanogpt_seed456] step 200/500 loss=3.1921 ppl=24.34 lr=0.000778 grad=0.318 tok/s=152405
+[primary_research_A_shakespeare_nanogpt_seed456] eval step 200 val_loss=3.1779 val_ppl=24.00 acc=0.164 best=3.1779
+[primary_research_A_shakespeare_nanogpt_seed456] step 225/500 loss=3.1469 ppl=23.26 lr=0.000707 grad=0.415 tok/s=85066
+[primary_research_A_shakespeare_nanogpt_seed456] step 250/500 loss=3.0913 ppl=22.01 lr=0.000631 grad=0.419 tok/s=115931
+[primary_research_A_shakespeare_nanogpt_seed456] step 275/500 loss=3.0535 ppl=21.19 lr=0.000553 grad=0.437 tok/s=81952
+[primary_research_A_shakespeare_nanogpt_seed456] step 300/500 loss=3.0138 ppl=20.37 lr=0.000475 grad=0.401 tok/s=122629
+[primary_research_A_shakespeare_nanogpt_seed456] eval step 300 val_loss=3.0068 val_ppl=20.22 acc=0.197 best=3.0068
+[primary_research_A_shakespeare_nanogpt_seed456] step 325/500 loss=2.9819 ppl=19.72 lr=0.000399 grad=0.422 tok/s=104575
+[primary_research_A_shakespeare_nanogpt_seed456] step 350/500 loss=2.9662 ppl=19.42 lr=0.000328 grad=0.565 tok/s=151374
+[primary_research_A_shakespeare_nanogpt_seed456] step 375/500 loss=2.9478 ppl=19.06 lr=0.000263 grad=0.509 tok/s=154075
+[primary_research_A_shakespeare_nanogpt_seed456] step 400/500 loss=2.9298 ppl=18.72 lr=0.000207 grad=0.477 tok/s=157125
+[primary_research_A_shakespeare_nanogpt_seed456] eval step 400 val_loss=2.9289 val_ppl=18.71 acc=0.204 best=2.9289
+[primary_research_A_shakespeare_nanogpt_seed456] step 425/500 loss=2.9175 ppl=18.49 lr=0.000162 grad=0.444 tok/s=98547
+[primary_research_A_shakespeare_nanogpt_seed456] step 450/500 loss=2.9085 ppl=18.33 lr=0.000128 grad=0.480 tok/s=113488
+[primary_research_A_shakespeare_nanogpt_seed456] step 475/500 loss=2.9056 ppl=18.28 lr=0.000107 grad=0.525 tok/s=108800
+[primary_research_A_shakespeare_nanogpt_seed456] step 500/500 loss=2.8957 ppl=18.10 lr=0.000100 grad=0.489 tok/s=114336
+[primary_research_A_shakespeare_nanogpt_seed456] eval step 500 val_loss=2.8981 val_ppl=18.14 acc=0.210 best=2.8981
+[primary_research_A_shakespeare_nanogpt_seed456] completed: steps=500 best_val_loss=2.898055248260498 val_ppl=18.13883551420174 time=8.5297s tok/s=120051.09
+[runner] primary_research_A_shakespeare_nanogpt_seed456 done in 9.324s test_loss=2.8969 test_ppl=18.12
+[runner] primary_research_A_shakespeare_nanogpt_seed789: model=nanogpt dataset=shakespeare seed=789 profile=quick vocab=69 params=9958 max_steps=500
+[primary_research_A_shakespeare_nanogpt_seed789] start nanogpt on shakespeare seed=789 steps=0->500 params=9958 device=cpu
+[primary_research_A_shakespeare_nanogpt_seed789] step 25/500 loss=4.2151 ppl=67.70 lr=0.000500 grad=0.429 tok/s=118964
+[primary_research_A_shakespeare_nanogpt_seed789] step 50/500 loss=4.0409 ppl=56.88 lr=0.001000 grad=0.692 tok/s=114528
+[primary_research_A_shakespeare_nanogpt_seed789] step 75/500 loss=3.7768 ppl=43.68 lr=0.000994 grad=0.606 tok/s=114698
+[primary_research_A_shakespeare_nanogpt_seed789] step 100/500 loss=3.5803 ppl=35.89 lr=0.000974 grad=0.515 tok/s=110219
+[primary_research_A_shakespeare_nanogpt_seed789] eval step 100 val_loss=3.5015 val_ppl=33.16 acc=0.154 best=3.5015
+[primary_research_A_shakespeare_nanogpt_seed789] step 125/500 loss=3.4240 ppl=30.69 lr=0.000941 grad=0.474 tok/s=87040
+[primary_research_A_shakespeare_nanogpt_seed789] step 150/500 loss=3.3189 ppl=27.63 lr=0.000897 grad=0.396 tok/s=114456
+[primary_research_A_shakespeare_nanogpt_seed789] step 175/500 loss=3.2351 ppl=25.41 lr=0.000842 grad=0.334 tok/s=108110
+[primary_research_A_shakespeare_nanogpt_seed789] step 200/500 loss=3.1928 ppl=24.36 lr=0.000778 grad=0.319 tok/s=110015
+[primary_research_A_shakespeare_nanogpt_seed789] eval step 200 val_loss=3.1639 val_ppl=23.66 acc=0.165 best=3.1639
+[primary_research_A_shakespeare_nanogpt_seed789] step 225/500 loss=3.1369 ppl=23.03 lr=0.000707 grad=0.379 tok/s=108584
+[primary_research_A_shakespeare_nanogpt_seed789] step 250/500 loss=3.0720 ppl=21.58 lr=0.000631 grad=0.457 tok/s=145918
+[primary_research_A_shakespeare_nanogpt_seed789] step 275/500 loss=3.0260 ppl=20.61 lr=0.000553 grad=0.457 tok/s=132543
+[primary_research_A_shakespeare_nanogpt_seed789] step 300/500 loss=2.9850 ppl=19.79 lr=0.000475 grad=0.442 tok/s=148663
+[primary_research_A_shakespeare_nanogpt_seed789] eval step 300 val_loss=2.9784 val_ppl=19.66 acc=0.199 best=2.9784
+[primary_research_A_shakespeare_nanogpt_seed789] step 325/500 loss=2.9560 ppl=19.22 lr=0.000399 grad=0.461 tok/s=99313
+[primary_research_A_shakespeare_nanogpt_seed789] step 350/500 loss=2.9298 ppl=18.72 lr=0.000328 grad=0.431 tok/s=143370
+[primary_research_A_shakespeare_nanogpt_seed789] step 375/500 loss=2.9148 ppl=18.44 lr=0.000263 grad=0.420 tok/s=84441
+[primary_research_A_shakespeare_nanogpt_seed789] step 400/500 loss=2.8976 ppl=18.13 lr=0.000207 grad=0.449 tok/s=119248
+[primary_research_A_shakespeare_nanogpt_seed789] eval step 400 val_loss=2.8995 val_ppl=18.17 acc=0.231 best=2.8995
+[primary_research_A_shakespeare_nanogpt_seed789] step 425/500 loss=2.8873 ppl=17.95 lr=0.000162 grad=0.483 tok/s=84395
+[primary_research_A_shakespeare_nanogpt_seed789] step 450/500 loss=2.8868 ppl=17.94 lr=0.000128 grad=0.452 tok/s=101184
+[primary_research_A_shakespeare_nanogpt_seed789] step 475/500 loss=2.8619 ppl=17.49 lr=0.000107 grad=0.428 tok/s=101926
+[primary_research_A_shakespeare_nanogpt_seed789] step 500/500 loss=2.8592 ppl=17.45 lr=0.000100 grad=0.435 tok/s=102171
+[primary_research_A_shakespeare_nanogpt_seed789] eval step 500 val_loss=2.8695 val_ppl=17.63 acc=0.238 best=2.8695
+[primary_research_A_shakespeare_nanogpt_seed789] completed: steps=500 best_val_loss=2.869515962600708 val_ppl=17.628483289191216 time=9.5498s tok/s=107227.56
+[runner] primary_research_A_shakespeare_nanogpt_seed789 done in 10.256s test_loss=2.8695 test_ppl=17.63
+[runner] primary_research_A_shakespeare_nanogpt_seed2026: model=nanogpt dataset=shakespeare seed=2026 profile=quick vocab=69 params=9958 max_steps=500
+[primary_research_A_shakespeare_nanogpt_seed2026] start nanogpt on shakespeare seed=2026 steps=0->500 params=9958 device=cpu
+[primary_research_A_shakespeare_nanogpt_seed2026] step 25/500 loss=4.2234 ppl=68.26 lr=0.000500 grad=0.327 tok/s=147573
+[primary_research_A_shakespeare_nanogpt_seed2026] step 50/500 loss=4.0732 ppl=58.75 lr=0.001000 grad=0.664 tok/s=142133
+[primary_research_A_shakespeare_nanogpt_seed2026] step 75/500 loss=3.7970 ppl=44.57 lr=0.000994 grad=0.628 tok/s=136810
+[primary_research_A_shakespeare_nanogpt_seed2026] step 100/500 loss=3.5662 ppl=35.38 lr=0.000974 grad=0.564 tok/s=130227
+[primary_research_A_shakespeare_nanogpt_seed2026] eval step 100 val_loss=3.4780 val_ppl=32.40 acc=0.155 best=3.4780
+[primary_research_A_shakespeare_nanogpt_seed2026] step 125/500 loss=3.4104 ppl=30.28 lr=0.000941 grad=0.489 tok/s=80505
+[primary_research_A_shakespeare_nanogpt_seed2026] step 150/500 loss=3.3090 ppl=27.36 lr=0.000897 grad=0.445 tok/s=98453
+[primary_research_A_shakespeare_nanogpt_seed2026] step 175/500 loss=3.2291 ppl=25.26 lr=0.000842 grad=0.368 tok/s=95331
+[primary_research_A_shakespeare_nanogpt_seed2026] step 200/500 loss=3.1691 ppl=23.79 lr=0.000778 grad=0.365 tok/s=130314
+[primary_research_A_shakespeare_nanogpt_seed2026] eval step 200 val_loss=3.1386 val_ppl=23.07 acc=0.167 best=3.1386
+[primary_research_A_shakespeare_nanogpt_seed2026] step 225/500 loss=3.1049 ppl=22.31 lr=0.000707 grad=0.463 tok/s=103454
+[primary_research_A_shakespeare_nanogpt_seed2026] step 250/500 loss=3.0451 ppl=21.01 lr=0.000631 grad=0.464 tok/s=135766
+[primary_research_A_shakespeare_nanogpt_seed2026] step 275/500 loss=3.0061 ppl=20.21 lr=0.000553 grad=0.460 tok/s=124300
+[primary_research_A_shakespeare_nanogpt_seed2026] step 300/500 loss=2.9604 ppl=19.31 lr=0.000475 grad=0.542 tok/s=137556
+[primary_research_A_shakespeare_nanogpt_seed2026] eval step 300 val_loss=2.9565 val_ppl=19.23 acc=0.207 best=2.9565
+[primary_research_A_shakespeare_nanogpt_seed2026] step 325/500 loss=2.9361 ppl=18.84 lr=0.000399 grad=0.509 tok/s=96128
+[primary_research_A_shakespeare_nanogpt_seed2026] step 350/500 loss=2.9203 ppl=18.55 lr=0.000328 grad=0.567 tok/s=123448
+[primary_research_A_shakespeare_nanogpt_seed2026] step 375/500 loss=2.8913 ppl=18.02 lr=0.000263 grad=0.730 tok/s=125719
+[primary_research_A_shakespeare_nanogpt_seed2026] step 400/500 loss=2.8787 ppl=17.79 lr=0.000207 grad=0.572 tok/s=133938
+[primary_research_A_shakespeare_nanogpt_seed2026] eval step 400 val_loss=2.8852 val_ppl=17.91 acc=0.212 best=2.8852
+[primary_research_A_shakespeare_nanogpt_seed2026] step 425/500 loss=2.8743 ppl=17.71 lr=0.000162 grad=0.609 tok/s=78747
+[primary_research_A_shakespeare_nanogpt_seed2026] step 450/500 loss=2.8662 ppl=17.57 lr=0.000128 grad=0.564 tok/s=99232
+[primary_research_A_shakespeare_nanogpt_seed2026] step 475/500 loss=2.8553 ppl=17.38 lr=0.000107 grad=0.549 tok/s=100401
+[primary_research_A_shakespeare_nanogpt_seed2026] step 500/500 loss=2.8513 ppl=17.31 lr=0.000100 grad=0.607 tok/s=98059
+[primary_research_A_shakespeare_nanogpt_seed2026] eval step 500 val_loss=2.8576 val_ppl=17.42 acc=0.223 best=2.8576
+[primary_research_A_shakespeare_nanogpt_seed2026] completed: steps=500 best_val_loss=2.8576365375518797 val_ppl=17.4203060046291 time=9.3842s tok/s=109119.27
+[runner] primary_research_A_shakespeare_nanogpt_seed2026 done in 10.121s test_loss=2.8606 test_ppl=17.47
+[runner] primary_research_B_shakespeare_nanogpt_seed42: model=nanogpt dataset=shakespeare seed=42 profile=quick vocab=69 params=9958 max_steps=504
+[primary_research_B_shakespeare_nanogpt_seed42] start nanogpt on shakespeare seed=42 steps=0->504 params=9958 device=cpu
+[primary_research_B_shakespeare_nanogpt_seed42] step 25/504 loss=4.2223 ppl=68.19 lr=0.000500 grad=0.379 tok/s=163791
+[primary_research_B_shakespeare_nanogpt_seed42] step 50/504 loss=4.0483 ppl=57.30 lr=0.001000 grad=0.679 tok/s=153872
+[primary_research_B_shakespeare_nanogpt_seed42] step 75/504 loss=3.7807 ppl=43.85 lr=0.000994 grad=0.606 tok/s=156780
+[primary_research_B_shakespeare_nanogpt_seed42] step 100/504 loss=3.5674 ppl=35.43 lr=0.000974 grad=0.517 tok/s=153081
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 100 val_loss=3.4921 val_ppl=32.85 acc=0.153 best=3.4921
+[primary_research_B_shakespeare_nanogpt_seed42] step 125/504 loss=3.4227 ppl=30.65 lr=0.000942 grad=0.493 tok/s=119126
+[primary_research_B_shakespeare_nanogpt_seed42] step 150/504 loss=3.3125 ppl=27.45 lr=0.000898 grad=0.455 tok/s=159711
+[primary_research_B_shakespeare_nanogpt_seed42] step 175/504 loss=3.2428 ppl=25.60 lr=0.000844 grad=0.361 tok/s=159577
+[primary_research_B_shakespeare_nanogpt_seed42] step 200/504 loss=3.1810 ppl=24.07 lr=0.000781 grad=0.376 tok/s=157865
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 200 val_loss=3.1483 val_ppl=23.30 acc=0.164 best=3.1483
+[primary_research_B_shakespeare_nanogpt_seed42] step 225/504 loss=3.1131 ppl=22.49 lr=0.000711 grad=0.441 tok/s=88686
+[primary_research_B_shakespeare_nanogpt_seed42] step 250/504 loss=3.0525 ppl=21.17 lr=0.000637 grad=0.555 tok/s=113789
+[primary_research_B_shakespeare_nanogpt_seed42] step 275/504 loss=3.0084 ppl=20.25 lr=0.000559 grad=0.598 tok/s=102119
+[primary_research_B_shakespeare_nanogpt_seed42] step 300/504 loss=2.9699 ppl=19.49 lr=0.000482 grad=0.474 tok/s=114118
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 300 val_loss=2.9580 val_ppl=19.26 acc=0.210 best=2.9580
+[primary_research_B_shakespeare_nanogpt_seed42] step 325/504 loss=2.9362 ppl=18.84 lr=0.000406 grad=0.551 tok/s=84049
+[primary_research_B_shakespeare_nanogpt_seed42] step 350/504 loss=2.9198 ppl=18.54 lr=0.000335 grad=0.541 tok/s=113048
+[primary_research_B_shakespeare_nanogpt_seed42] step 375/504 loss=2.9022 ppl=18.21 lr=0.000270 grad=0.530 tok/s=113739
+[primary_research_B_shakespeare_nanogpt_seed42] step 400/504 loss=2.8908 ppl=18.01 lr=0.000214 grad=0.558 tok/s=124354
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 400 val_loss=2.8840 val_ppl=17.88 acc=0.237 best=2.8840
+[primary_research_B_shakespeare_nanogpt_seed42] step 425/504 loss=2.8738 ppl=17.70 lr=0.000167 grad=0.527 tok/s=118333
+[primary_research_B_shakespeare_nanogpt_seed42] step 450/504 loss=2.8655 ppl=17.56 lr=0.000132 grad=0.606 tok/s=155150
+[primary_research_B_shakespeare_nanogpt_seed42] step 475/504 loss=2.8735 ppl=17.70 lr=0.000110 grad=0.568 tok/s=158764
+[primary_research_B_shakespeare_nanogpt_seed42] step 500/504 loss=2.8520 ppl=17.32 lr=0.000100 grad=0.529 tok/s=158898
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 500 val_loss=2.8576 val_ppl=17.42 acc=0.240 best=2.8576
+[primary_research_B_shakespeare_nanogpt_seed42] eval step 504 val_loss=2.8571 val_ppl=17.41 acc=0.241 best=2.8571
+[primary_research_B_shakespeare_nanogpt_seed42] completed: steps=504 best_val_loss=2.8571400451660156 val_ppl=17.411659102076644 time=8.3754s tok/s=123241.49
+[runner] primary_research_B_shakespeare_nanogpt_seed42 done in 9.199s test_loss=2.8649 test_ppl=17.55
+[runner] primary_research_B_shakespeare_nanogpt_seed123: model=nanogpt dataset=shakespeare seed=123 profile=quick vocab=69 params=9958 max_steps=504
+[primary_research_B_shakespeare_nanogpt_seed123] start nanogpt on shakespeare seed=123 steps=0->504 params=9958 device=cpu
+[primary_research_B_shakespeare_nanogpt_seed123] step 25/504 loss=4.2064 ppl=67.11 lr=0.000500 grad=0.498 tok/s=155899
+[primary_research_B_shakespeare_nanogpt_seed123] step 50/504 loss=4.0225 ppl=55.84 lr=0.001000 grad=0.712 tok/s=155282
+[primary_research_B_shakespeare_nanogpt_seed123] step 75/504 loss=3.7720 ppl=43.47 lr=0.000994 grad=0.598 tok/s=161217
+[primary_research_B_shakespeare_nanogpt_seed123] step 100/504 loss=3.5602 ppl=35.17 lr=0.000974 grad=0.546 tok/s=150402
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 100 val_loss=3.4677 val_ppl=32.06 acc=0.164 best=3.4677
+[primary_research_B_shakespeare_nanogpt_seed123] step 125/504 loss=3.4083 ppl=30.21 lr=0.000942 grad=0.502 tok/s=116014
+[primary_research_B_shakespeare_nanogpt_seed123] step 150/504 loss=3.2915 ppl=26.88 lr=0.000898 grad=0.419 tok/s=157056
+[primary_research_B_shakespeare_nanogpt_seed123] step 175/504 loss=3.2272 ppl=25.21 lr=0.000844 grad=0.418 tok/s=149176
+[primary_research_B_shakespeare_nanogpt_seed123] step 200/504 loss=3.1428 ppl=23.17 lr=0.000781 grad=0.503 tok/s=145788
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 200 val_loss=3.1231 val_ppl=22.72 acc=0.169 best=3.1231
+[primary_research_B_shakespeare_nanogpt_seed123] step 225/504 loss=3.0917 ppl=22.02 lr=0.000711 grad=0.515 tok/s=93480
+[primary_research_B_shakespeare_nanogpt_seed123] step 250/504 loss=3.0470 ppl=21.05 lr=0.000637 grad=0.501 tok/s=153728
+[primary_research_B_shakespeare_nanogpt_seed123] step 275/504 loss=3.0131 ppl=20.35 lr=0.000559 grad=0.528 tok/s=139989
+[primary_research_B_shakespeare_nanogpt_seed123] step 300/504 loss=3.0021 ppl=20.13 lr=0.000482 grad=0.540 tok/s=155126
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 300 val_loss=2.9884 val_ppl=19.85 acc=0.196 best=2.9884
+[primary_research_B_shakespeare_nanogpt_seed123] step 325/504 loss=2.9746 ppl=19.58 lr=0.000406 grad=0.508 tok/s=96775
+[primary_research_B_shakespeare_nanogpt_seed123] step 350/504 loss=2.9555 ppl=19.21 lr=0.000335 grad=0.527 tok/s=113244
+[primary_research_B_shakespeare_nanogpt_seed123] step 375/504 loss=2.9491 ppl=19.09 lr=0.000270 grad=0.544 tok/s=114031
+[primary_research_B_shakespeare_nanogpt_seed123] step 400/504 loss=2.9471 ppl=19.05 lr=0.000214 grad=0.624 tok/s=114007
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 400 val_loss=2.9353 val_ppl=18.83 acc=0.198 best=2.9353
+[primary_research_B_shakespeare_nanogpt_seed123] step 425/504 loss=2.9261 ppl=18.65 lr=0.000167 grad=0.559 tok/s=112019
+[primary_research_B_shakespeare_nanogpt_seed123] step 450/504 loss=2.9178 ppl=18.50 lr=0.000132 grad=0.527 tok/s=142880
+[primary_research_B_shakespeare_nanogpt_seed123] step 475/504 loss=2.9142 ppl=18.43 lr=0.000110 grad=0.605 tok/s=147158
+[primary_research_B_shakespeare_nanogpt_seed123] step 500/504 loss=2.9110 ppl=18.38 lr=0.000100 grad=0.584 tok/s=158749
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 500 val_loss=2.9126 val_ppl=18.40 acc=0.204 best=2.9126
+[primary_research_B_shakespeare_nanogpt_seed123] eval step 504 val_loss=2.9121 val_ppl=18.40 acc=0.204 best=2.9121
+[primary_research_B_shakespeare_nanogpt_seed123] completed: steps=504 best_val_loss=2.912144889831543 val_ppl=18.396214133516786 time=8.0342s tok/s=128474.94
+[runner] primary_research_B_shakespeare_nanogpt_seed123 done in 8.697s test_loss=2.9121 test_ppl=18.40
+[runner] primary_research_B_shakespeare_nanogpt_seed456: model=nanogpt dataset=shakespeare seed=456 profile=quick vocab=69 params=9958 max_steps=504
+[primary_research_B_shakespeare_nanogpt_seed456] start nanogpt on shakespeare seed=456 steps=0->504 params=9958 device=cpu
+[primary_research_B_shakespeare_nanogpt_seed456] step 25/504 loss=4.1994 ppl=66.65 lr=0.000500 grad=0.537 tok/s=119411
+[primary_research_B_shakespeare_nanogpt_seed456] step 50/504 loss=4.0117 ppl=55.24 lr=0.001000 grad=0.684 tok/s=113137
+[primary_research_B_shakespeare_nanogpt_seed456] step 75/504 loss=3.7705 ppl=43.40 lr=0.000994 grad=0.655 tok/s=113490
+[primary_research_B_shakespeare_nanogpt_seed456] step 100/504 loss=3.5761 ppl=35.73 lr=0.000974 grad=0.534 tok/s=113688
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 100 val_loss=3.5067 val_ppl=33.34 acc=0.085 best=3.5067
+[primary_research_B_shakespeare_nanogpt_seed456] step 125/504 loss=3.4463 ppl=31.38 lr=0.000942 grad=0.455 tok/s=86537
+[primary_research_B_shakespeare_nanogpt_seed456] step 150/504 loss=3.3389 ppl=28.19 lr=0.000898 grad=0.416 tok/s=113574
+[primary_research_B_shakespeare_nanogpt_seed456] step 175/504 loss=3.2683 ppl=26.27 lr=0.000844 grad=0.347 tok/s=114082
+[primary_research_B_shakespeare_nanogpt_seed456] step 200/504 loss=3.1902 ppl=24.29 lr=0.000781 grad=0.327 tok/s=114292
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 200 val_loss=3.1725 val_ppl=23.87 acc=0.165 best=3.1725
+[primary_research_B_shakespeare_nanogpt_seed456] step 225/504 loss=3.1444 ppl=23.21 lr=0.000711 grad=0.448 tok/s=84714
+[primary_research_B_shakespeare_nanogpt_seed456] step 250/504 loss=3.0890 ppl=21.95 lr=0.000637 grad=0.419 tok/s=113429
+[primary_research_B_shakespeare_nanogpt_seed456] step 275/504 loss=3.0510 ppl=21.14 lr=0.000559 grad=0.482 tok/s=132272
+[primary_research_B_shakespeare_nanogpt_seed456] step 300/504 loss=3.0112 ppl=20.31 lr=0.000482 grad=0.436 tok/s=160221
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 300 val_loss=3.0042 val_ppl=20.17 acc=0.197 best=3.0042
+[primary_research_B_shakespeare_nanogpt_seed456] step 325/504 loss=2.9790 ppl=19.67 lr=0.000406 grad=0.440 tok/s=120374
+[primary_research_B_shakespeare_nanogpt_seed456] step 350/504 loss=2.9628 ppl=19.35 lr=0.000335 grad=0.562 tok/s=154081
+[primary_research_B_shakespeare_nanogpt_seed456] step 375/504 loss=2.9439 ppl=18.99 lr=0.000270 grad=0.517 tok/s=132069
+[primary_research_B_shakespeare_nanogpt_seed456] step 400/504 loss=2.9256 ppl=18.64 lr=0.000214 grad=0.495 tok/s=123956
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 400 val_loss=2.9248 val_ppl=18.63 acc=0.205 best=2.9248
+[primary_research_B_shakespeare_nanogpt_seed456] step 425/504 loss=2.9132 ppl=18.41 lr=0.000167 grad=0.459 tok/s=91599
+[primary_research_B_shakespeare_nanogpt_seed456] step 450/504 loss=2.9041 ppl=18.25 lr=0.000132 grad=0.486 tok/s=146666
+[primary_research_B_shakespeare_nanogpt_seed456] step 475/504 loss=2.9012 ppl=18.20 lr=0.000110 grad=0.535 tok/s=154206
+[primary_research_B_shakespeare_nanogpt_seed456] step 500/504 loss=2.8914 ppl=18.02 lr=0.000100 grad=0.493 tok/s=133023
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 500 val_loss=2.8939 val_ppl=18.06 acc=0.210 best=2.8939
+[primary_research_B_shakespeare_nanogpt_seed456] eval step 504 val_loss=2.8932 val_ppl=18.05 acc=0.210 best=2.8932
+[primary_research_B_shakespeare_nanogpt_seed456] completed: steps=504 best_val_loss=2.893227529525757 val_ppl=18.051477358137127 time=9.0389s tok/s=114193.81
+[runner] primary_research_B_shakespeare_nanogpt_seed456 done in 9.805s test_loss=2.8920 test_ppl=18.03
+[runner] primary_research_B_shakespeare_nanogpt_seed789: model=nanogpt dataset=shakespeare seed=789 profile=quick vocab=69 params=9958 max_steps=504
+[primary_research_B_shakespeare_nanogpt_seed789] start nanogpt on shakespeare seed=789 steps=0->504 params=9958 device=cpu
+[primary_research_B_shakespeare_nanogpt_seed789] step 25/504 loss=4.2151 ppl=67.70 lr=0.000500 grad=0.429 tok/s=120625
+[primary_research_B_shakespeare_nanogpt_seed789] step 50/504 loss=4.0409 ppl=56.88 lr=0.001000 grad=0.692 tok/s=97625
+[primary_research_B_shakespeare_nanogpt_seed789] step 75/504 loss=3.7768 ppl=43.68 lr=0.000994 grad=0.606 tok/s=134937
+[primary_research_B_shakespeare_nanogpt_seed789] step 100/504 loss=3.5803 ppl=35.89 lr=0.000974 grad=0.515 tok/s=147187
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 100 val_loss=3.5014 val_ppl=33.16 acc=0.154 best=3.5014
+[primary_research_B_shakespeare_nanogpt_seed789] step 125/504 loss=3.4240 ppl=30.69 lr=0.000942 grad=0.474 tok/s=117555
+[primary_research_B_shakespeare_nanogpt_seed789] step 150/504 loss=3.3188 ppl=27.63 lr=0.000898 grad=0.396 tok/s=144116
+[primary_research_B_shakespeare_nanogpt_seed789] step 175/504 loss=3.2348 ppl=25.40 lr=0.000844 grad=0.334 tok/s=151501
+[primary_research_B_shakespeare_nanogpt_seed789] step 200/504 loss=3.1924 ppl=24.35 lr=0.000781 grad=0.320 tok/s=149427
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 200 val_loss=3.1634 val_ppl=23.65 acc=0.165 best=3.1634
+[primary_research_B_shakespeare_nanogpt_seed789] step 225/504 loss=3.1362 ppl=23.02 lr=0.000711 grad=0.378 tok/s=114523
+[primary_research_B_shakespeare_nanogpt_seed789] step 250/504 loss=3.0711 ppl=21.56 lr=0.000637 grad=0.463 tok/s=147218
+[primary_research_B_shakespeare_nanogpt_seed789] step 275/504 loss=3.0248 ppl=20.59 lr=0.000559 grad=0.459 tok/s=130337
+[primary_research_B_shakespeare_nanogpt_seed789] step 300/504 loss=2.9835 ppl=19.76 lr=0.000482 grad=0.441 tok/s=120210
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 300 val_loss=2.9767 val_ppl=19.62 acc=0.200 best=2.9767
+[primary_research_B_shakespeare_nanogpt_seed789] step 325/504 loss=2.9542 ppl=19.19 lr=0.000406 grad=0.462 tok/s=71421
+[primary_research_B_shakespeare_nanogpt_seed789] step 350/504 loss=2.9276 ppl=18.68 lr=0.000335 grad=0.432 tok/s=98072
+[primary_research_B_shakespeare_nanogpt_seed789] step 375/504 loss=2.9124 ppl=18.40 lr=0.000270 grad=0.422 tok/s=107258
+[primary_research_B_shakespeare_nanogpt_seed789] step 400/504 loss=2.8948 ppl=18.08 lr=0.000214 grad=0.449 tok/s=148247
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 400 val_loss=2.8967 val_ppl=18.11 acc=0.232 best=2.8967
+[primary_research_B_shakespeare_nanogpt_seed789] step 425/504 loss=2.8844 ppl=17.89 lr=0.000167 grad=0.488 tok/s=105085
+[primary_research_B_shakespeare_nanogpt_seed789] step 450/504 loss=2.8837 ppl=17.88 lr=0.000132 grad=0.454 tok/s=99375
+[primary_research_B_shakespeare_nanogpt_seed789] step 475/504 loss=2.8586 ppl=17.44 lr=0.000110 grad=0.430 tok/s=107051
+[primary_research_B_shakespeare_nanogpt_seed789] step 500/504 loss=2.8559 ppl=17.39 lr=0.000100 grad=0.437 tok/s=107832
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 500 val_loss=2.8661 val_ppl=17.57 acc=0.239 best=2.8661
+[primary_research_B_shakespeare_nanogpt_seed789] eval step 504 val_loss=2.8653 val_ppl=17.55 acc=0.239 best=2.8653
+[primary_research_B_shakespeare_nanogpt_seed789] completed: steps=504 best_val_loss=2.8652926540374755 val_ppl=17.55418975744059 time=9.1956s tok/s=112248.53
+[runner] primary_research_B_shakespeare_nanogpt_seed789 done in 9.883s test_loss=2.8648 test_ppl=17.54
+[runner] primary_research_B_shakespeare_nanogpt_seed2026: model=nanogpt dataset=shakespeare seed=2026 profile=quick vocab=69 params=9958 max_steps=504
+[primary_research_B_shakespeare_nanogpt_seed2026] start nanogpt on shakespeare seed=2026 steps=0->504 params=9958 device=cpu
+[primary_research_B_shakespeare_nanogpt_seed2026] step 25/504 loss=4.2234 ppl=68.26 lr=0.000500 grad=0.327 tok/s=161196
+[primary_research_B_shakespeare_nanogpt_seed2026] step 50/504 loss=4.0732 ppl=58.75 lr=0.001000 grad=0.664 tok/s=136726
+[primary_research_B_shakespeare_nanogpt_seed2026] step 75/504 loss=3.7970 ppl=44.57 lr=0.000994 grad=0.628 tok/s=146916
+[primary_research_B_shakespeare_nanogpt_seed2026] step 100/504 loss=3.5662 ppl=35.38 lr=0.000974 grad=0.564 tok/s=141637
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 100 val_loss=3.4780 val_ppl=32.39 acc=0.155 best=3.4780
+[primary_research_B_shakespeare_nanogpt_seed2026] step 125/504 loss=3.4103 ppl=30.27 lr=0.000942 grad=0.489 tok/s=108527
+[primary_research_B_shakespeare_nanogpt_seed2026] step 150/504 loss=3.3089 ppl=27.36 lr=0.000898 grad=0.444 tok/s=142082
+[primary_research_B_shakespeare_nanogpt_seed2026] step 175/504 loss=3.2288 ppl=25.25 lr=0.000844 grad=0.368 tok/s=138055
+[primary_research_B_shakespeare_nanogpt_seed2026] step 200/504 loss=3.1687 ppl=23.78 lr=0.000781 grad=0.365 tok/s=147843
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 200 val_loss=3.1380 val_ppl=23.06 acc=0.167 best=3.1380
+[primary_research_B_shakespeare_nanogpt_seed2026] step 225/504 loss=3.1042 ppl=22.29 lr=0.000711 grad=0.464 tok/s=109675
+[primary_research_B_shakespeare_nanogpt_seed2026] step 250/504 loss=3.0441 ppl=20.99 lr=0.000637 grad=0.464 tok/s=147170
+[primary_research_B_shakespeare_nanogpt_seed2026] step 275/504 loss=3.0049 ppl=20.18 lr=0.000559 grad=0.460 tok/s=132614
+[primary_research_B_shakespeare_nanogpt_seed2026] step 300/504 loss=2.9590 ppl=19.28 lr=0.000482 grad=0.540 tok/s=154790
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 300 val_loss=2.9550 val_ppl=19.20 acc=0.207 best=2.9550
+[primary_research_B_shakespeare_nanogpt_seed2026] step 325/504 loss=2.9344 ppl=18.81 lr=0.000406 grad=0.510 tok/s=115266
+[primary_research_B_shakespeare_nanogpt_seed2026] step 350/504 loss=2.9182 ppl=18.51 lr=0.000335 grad=0.568 tok/s=141135
+[primary_research_B_shakespeare_nanogpt_seed2026] step 375/504 loss=2.8889 ppl=17.97 lr=0.000270 grad=0.735 tok/s=142177
+[primary_research_B_shakespeare_nanogpt_seed2026] step 400/504 loss=2.8762 ppl=17.75 lr=0.000214 grad=0.575 tok/s=126763
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 400 val_loss=2.8826 val_ppl=17.86 acc=0.212 best=2.8826
+[primary_research_B_shakespeare_nanogpt_seed2026] step 425/504 loss=2.8714 ppl=17.66 lr=0.000167 grad=0.614 tok/s=101766
+[primary_research_B_shakespeare_nanogpt_seed2026] step 450/504 loss=2.8631 ppl=17.52 lr=0.000132 grad=0.563 tok/s=135493
+[primary_research_B_shakespeare_nanogpt_seed2026] step 475/504 loss=2.8520 ppl=17.32 lr=0.000110 grad=0.551 tok/s=144879
+[primary_research_B_shakespeare_nanogpt_seed2026] step 500/504 loss=2.8480 ppl=17.25 lr=0.000100 grad=0.608 tok/s=140285
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 500 val_loss=2.8544 val_ppl=17.36 acc=0.226 best=2.8544
+[primary_research_B_shakespeare_nanogpt_seed2026] eval step 504 val_loss=2.8535 val_ppl=17.35 acc=0.226 best=2.8535
+[primary_research_B_shakespeare_nanogpt_seed2026] completed: steps=504 best_val_loss=2.853483724594116 val_ppl=17.348112738443366 time=7.9925s tok/s=129145.06
+[runner] primary_research_B_shakespeare_nanogpt_seed2026 done in 8.655s test_loss=2.8549 test_ppl=17.37
+[suite] stage=research done in 134.96s
+[suite] ablations stage profile=quick seed=42
+[runner] ablation_A0_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10038 max_steps=500
+[ablation_A0_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10038 device=cpu
+[ablation_A0_matched_shakespeare_seed42] step 25/500 loss=4.7352 ppl=113.88 lr=0.000500 grad=1.617 tok/s=135241
+[ablation_A0_matched_shakespeare_seed42] step 50/500 loss=4.0242 ppl=55.93 lr=0.001000 grad=0.989 tok/s=149136
+[ablation_A0_matched_shakespeare_seed42] step 75/500 loss=3.5205 ppl=33.80 lr=0.000994 grad=0.442 tok/s=173358
+[ablation_A0_matched_shakespeare_seed42] step 100/500 loss=3.3576 ppl=28.72 lr=0.000974 grad=0.228 tok/s=146758
+[ablation_A0_matched_shakespeare_seed42] eval step 100 val_loss=3.3384 val_ppl=28.17 acc=0.152 best=3.3384
+[ablation_A0_matched_shakespeare_seed42] step 125/500 loss=3.3095 ppl=27.37 lr=0.000941 grad=0.184 tok/s=122473
+[ablation_A0_matched_shakespeare_seed42] step 150/500 loss=3.2312 ppl=25.31 lr=0.000897 grad=0.231 tok/s=163504
+[ablation_A0_matched_shakespeare_seed42] step 175/500 loss=3.1383 ppl=23.06 lr=0.000842 grad=0.331 tok/s=176035
+[ablation_A0_matched_shakespeare_seed42] step 200/500 loss=3.0501 ppl=21.12 lr=0.000778 grad=0.378 tok/s=159690
+[ablation_A0_matched_shakespeare_seed42] eval step 200 val_loss=3.0081 val_ppl=20.25 acc=0.232 best=3.0081
+[ablation_A0_matched_shakespeare_seed42] step 225/500 loss=2.9643 ppl=19.38 lr=0.000707 grad=0.421 tok/s=109538
+[ablation_A0_matched_shakespeare_seed42] step 250/500 loss=2.9089 ppl=18.34 lr=0.000631 grad=0.436 tok/s=178169
+[ablation_A0_matched_shakespeare_seed42] step 275/500 loss=2.8660 ppl=17.57 lr=0.000553 grad=0.459 tok/s=151495
+[ablation_A0_matched_shakespeare_seed42] step 300/500 loss=2.8264 ppl=16.88 lr=0.000475 grad=0.482 tok/s=182140
+[ablation_A0_matched_shakespeare_seed42] eval step 300 val_loss=2.8193 val_ppl=16.76 acc=0.242 best=2.8193
+[ablation_A0_matched_shakespeare_seed42] step 325/500 loss=2.7904 ppl=16.29 lr=0.000399 grad=0.490 tok/s=130775
+[ablation_A0_matched_shakespeare_seed42] step 350/500 loss=2.7766 ppl=16.06 lr=0.000328 grad=0.461 tok/s=193640
+[ablation_A0_matched_shakespeare_seed42] step 375/500 loss=2.7634 ppl=15.85 lr=0.000263 grad=0.442 tok/s=201293
+[ablation_A0_matched_shakespeare_seed42] step 400/500 loss=2.7528 ppl=15.69 lr=0.000207 grad=0.413 tok/s=203984
+[ablation_A0_matched_shakespeare_seed42] eval step 400 val_loss=2.7442 val_ppl=15.55 acc=0.247 best=2.7442
+[ablation_A0_matched_shakespeare_seed42] step 425/500 loss=2.7299 ppl=15.33 lr=0.000162 grad=0.446 tok/s=143647
+[ablation_A0_matched_shakespeare_seed42] step 450/500 loss=2.7277 ppl=15.30 lr=0.000128 grad=0.434 tok/s=198787
+[ablation_A0_matched_shakespeare_seed42] step 475/500 loss=2.7324 ppl=15.37 lr=0.000107 grad=0.413 tok/s=173948
+[ablation_A0_matched_shakespeare_seed42] step 500/500 loss=2.7091 ppl=15.02 lr=0.000100 grad=0.403 tok/s=156766
+[ablation_A0_matched_shakespeare_seed42] eval step 500 val_loss=2.7195 val_ppl=15.17 acc=0.250 best=2.7195
+[ablation_A0_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.719542427062988 val_ppl=15.173377729251877 time=6.6425s tok/s=154158.83
+[runner] ablation_A0_matched_shakespeare_seed42 done in 7.387s test_loss=2.7206 test_ppl=15.19
+[runner] ablation_A0_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10135 max_steps=500
+[ablation_A0_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10135 device=cpu
+[ablation_A0_natural_shakespeare_seed42] step 25/500 loss=4.6780 ppl=107.56 lr=0.000500 grad=1.353 tok/s=186933
+[ablation_A0_natural_shakespeare_seed42] step 50/500 loss=4.0837 ppl=59.37 lr=0.001000 grad=0.843 tok/s=202244
+[ablation_A0_natural_shakespeare_seed42] step 75/500 loss=3.6172 ppl=37.23 lr=0.000994 grad=0.478 tok/s=150396
+[ablation_A0_natural_shakespeare_seed42] step 100/500 loss=3.4171 ppl=30.48 lr=0.000974 grad=0.290 tok/s=143043
+[ablation_A0_natural_shakespeare_seed42] eval step 100 val_loss=3.3749 val_ppl=29.22 acc=0.152 best=3.3749
+[ablation_A0_natural_shakespeare_seed42] step 125/500 loss=3.3421 ppl=28.28 lr=0.000941 grad=0.206 tok/s=112828
+[ablation_A0_natural_shakespeare_seed42] step 150/500 loss=3.2811 ppl=26.61 lr=0.000897 grad=0.192 tok/s=158336
+[ablation_A0_natural_shakespeare_seed42] step 175/500 loss=3.1964 ppl=24.45 lr=0.000842 grad=0.278 tok/s=162518
+[ablation_A0_natural_shakespeare_seed42] step 200/500 loss=3.0998 ppl=22.19 lr=0.000778 grad=0.348 tok/s=189917
+[ablation_A0_natural_shakespeare_seed42] eval step 200 val_loss=3.0485 val_ppl=21.08 acc=0.188 best=3.0485
+[ablation_A0_natural_shakespeare_seed42] step 225/500 loss=3.0032 ppl=20.15 lr=0.000707 grad=0.465 tok/s=135173
+[ablation_A0_natural_shakespeare_seed42] step 250/500 loss=2.9292 ppl=18.71 lr=0.000631 grad=0.500 tok/s=158350
+[ablation_A0_natural_shakespeare_seed42] step 275/500 loss=2.8769 ppl=17.76 lr=0.000553 grad=0.462 tok/s=141016
+[ablation_A0_natural_shakespeare_seed42] step 300/500 loss=2.8354 ppl=17.04 lr=0.000475 grad=0.522 tok/s=142965
+[ablation_A0_natural_shakespeare_seed42] eval step 300 val_loss=2.8250 val_ppl=16.86 acc=0.231 best=2.8250
+[ablation_A0_natural_shakespeare_seed42] step 325/500 loss=2.8032 ppl=16.50 lr=0.000399 grad=0.432 tok/s=89858
+[ablation_A0_natural_shakespeare_seed42] step 350/500 loss=2.7949 ppl=16.36 lr=0.000328 grad=0.475 tok/s=95185
+[ablation_A0_natural_shakespeare_seed42] step 375/500 loss=2.7762 ppl=16.06 lr=0.000263 grad=0.453 tok/s=150670
+[ablation_A0_natural_shakespeare_seed42] step 400/500 loss=2.7660 ppl=15.90 lr=0.000207 grad=0.449 tok/s=184269
+[ablation_A0_natural_shakespeare_seed42] eval step 400 val_loss=2.7553 val_ppl=15.73 acc=0.242 best=2.7553
+[ablation_A0_natural_shakespeare_seed42] step 425/500 loss=2.7455 ppl=15.57 lr=0.000162 grad=0.464 tok/s=115347
+[ablation_A0_natural_shakespeare_seed42] step 450/500 loss=2.7388 ppl=15.47 lr=0.000128 grad=0.506 tok/s=153146
+[ablation_A0_natural_shakespeare_seed42] step 475/500 loss=2.7449 ppl=15.56 lr=0.000107 grad=0.452 tok/s=139242
+[ablation_A0_natural_shakespeare_seed42] step 500/500 loss=2.7227 ppl=15.22 lr=0.000100 grad=0.459 tok/s=141574
+[ablation_A0_natural_shakespeare_seed42] eval step 500 val_loss=2.7295 val_ppl=15.33 acc=0.249 best=2.7295
+[ablation_A0_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.729543466567993 val_ppl=15.325888641991721 time=7.4277s tok/s=137863.03
+[runner] ablation_A0_natural_shakespeare_seed42 done in 8.12s test_loss=2.7377 test_ppl=15.45
+[runner] ablation_A1_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10010 max_steps=500
+[ablation_A1_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10010 device=cpu
+[ablation_A1_matched_shakespeare_seed42] step 25/500 loss=4.1753 ppl=65.06 lr=0.000500 grad=1.300 tok/s=145192
+[ablation_A1_matched_shakespeare_seed42] step 50/500 loss=3.7473 ppl=42.41 lr=0.001000 grad=0.598 tok/s=141569
+[ablation_A1_matched_shakespeare_seed42] step 75/500 loss=3.4415 ppl=31.23 lr=0.000994 grad=0.296 tok/s=207354
+[ablation_A1_matched_shakespeare_seed42] step 100/500 loss=3.3379 ppl=28.16 lr=0.000974 grad=0.177 tok/s=204085
+[ablation_A1_matched_shakespeare_seed42] eval step 100 val_loss=3.3289 val_ppl=27.91 acc=0.153 best=3.3289
+[ablation_A1_matched_shakespeare_seed42] step 125/500 loss=3.3076 ppl=27.32 lr=0.000941 grad=0.179 tok/s=109653
+[ablation_A1_matched_shakespeare_seed42] step 150/500 loss=3.2558 ppl=25.94 lr=0.000897 grad=0.228 tok/s=142526
+[ablation_A1_matched_shakespeare_seed42] step 175/500 loss=3.1981 ppl=24.49 lr=0.000842 grad=0.315 tok/s=146355
+[ablation_A1_matched_shakespeare_seed42] step 200/500 loss=3.1321 ppl=22.92 lr=0.000778 grad=0.398 tok/s=144054
+[ablation_A1_matched_shakespeare_seed42] eval step 200 val_loss=3.1009 val_ppl=22.22 acc=0.192 best=3.1009
+[ablation_A1_matched_shakespeare_seed42] step 225/500 loss=3.0554 ppl=21.23 lr=0.000707 grad=0.644 tok/s=102104
+[ablation_A1_matched_shakespeare_seed42] step 250/500 loss=2.9945 ppl=19.98 lr=0.000631 grad=0.557 tok/s=142271
+[ablation_A1_matched_shakespeare_seed42] step 275/500 loss=2.9542 ppl=19.19 lr=0.000553 grad=0.493 tok/s=179827
+[ablation_A1_matched_shakespeare_seed42] step 300/500 loss=2.9120 ppl=18.39 lr=0.000475 grad=0.533 tok/s=189192
+[ablation_A1_matched_shakespeare_seed42] eval step 300 val_loss=2.9062 val_ppl=18.29 acc=0.224 best=2.9062
+[ablation_A1_matched_shakespeare_seed42] step 325/500 loss=2.8757 ppl=17.74 lr=0.000399 grad=0.446 tok/s=107024
+[ablation_A1_matched_shakespeare_seed42] step 350/500 loss=2.8582 ppl=17.43 lr=0.000328 grad=0.482 tok/s=145406
+[ablation_A1_matched_shakespeare_seed42] step 375/500 loss=2.8509 ppl=17.30 lr=0.000263 grad=0.533 tok/s=150206
+[ablation_A1_matched_shakespeare_seed42] step 400/500 loss=2.8333 ppl=17.00 lr=0.000207 grad=0.472 tok/s=147668
+[ablation_A1_matched_shakespeare_seed42] eval step 400 val_loss=2.8276 val_ppl=16.90 acc=0.235 best=2.8276
+[ablation_A1_matched_shakespeare_seed42] step 425/500 loss=2.8100 ppl=16.61 lr=0.000162 grad=0.479 tok/s=105654
+[ablation_A1_matched_shakespeare_seed42] step 450/500 loss=2.8086 ppl=16.59 lr=0.000128 grad=0.574 tok/s=138670
+[ablation_A1_matched_shakespeare_seed42] step 475/500 loss=2.8100 ppl=16.61 lr=0.000107 grad=0.459 tok/s=146142
+[ablation_A1_matched_shakespeare_seed42] step 500/500 loss=2.7904 ppl=16.29 lr=0.000100 grad=0.428 tok/s=150039
+[ablation_A1_matched_shakespeare_seed42] eval step 500 val_loss=2.7973 val_ppl=16.40 acc=0.237 best=2.7973
+[ablation_A1_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.7973184299468996 val_ppl=16.40060837119838 time=7.4084s tok/s=138222.22
+[runner] ablation_A1_matched_shakespeare_seed42 done in 8.072s test_loss=2.8017 test_ppl=16.47
+[runner] ablation_A1_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=8623 max_steps=500
+[ablation_A1_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=8623 device=cpu
+[ablation_A1_natural_shakespeare_seed42] step 25/500 loss=4.5339 ppl=93.12 lr=0.000500 grad=1.578 tok/s=151332
+[ablation_A1_natural_shakespeare_seed42] step 50/500 loss=3.9553 ppl=52.21 lr=0.001000 grad=0.867 tok/s=136429
+[ablation_A1_natural_shakespeare_seed42] step 75/500 loss=3.5457 ppl=34.67 lr=0.000994 grad=0.476 tok/s=192616
+[ablation_A1_natural_shakespeare_seed42] step 100/500 loss=3.3781 ppl=29.31 lr=0.000974 grad=0.259 tok/s=203449
+[ablation_A1_natural_shakespeare_seed42] eval step 100 val_loss=3.3496 val_ppl=28.49 acc=0.151 best=3.3496
+[ablation_A1_natural_shakespeare_seed42] step 125/500 loss=3.3171 ppl=27.58 lr=0.000941 grad=0.192 tok/s=111687
+[ablation_A1_natural_shakespeare_seed42] step 150/500 loss=3.2481 ppl=25.74 lr=0.000897 grad=0.231 tok/s=139668
+[ablation_A1_natural_shakespeare_seed42] step 175/500 loss=3.1681 ppl=23.76 lr=0.000842 grad=0.334 tok/s=132478
+[ablation_A1_natural_shakespeare_seed42] step 200/500 loss=3.0852 ppl=21.87 lr=0.000778 grad=0.435 tok/s=133711
+[ablation_A1_natural_shakespeare_seed42] eval step 200 val_loss=3.0541 val_ppl=21.20 acc=0.212 best=3.0541
+[ablation_A1_natural_shakespeare_seed42] step 225/500 loss=3.0128 ppl=20.34 lr=0.000707 grad=0.490 tok/s=100693
+[ablation_A1_natural_shakespeare_seed42] step 250/500 loss=2.9558 ppl=19.22 lr=0.000631 grad=0.468 tok/s=147383
+[ablation_A1_natural_shakespeare_seed42] step 275/500 loss=2.9173 ppl=18.49 lr=0.000553 grad=0.524 tok/s=189151
+[ablation_A1_natural_shakespeare_seed42] step 300/500 loss=2.8791 ppl=17.80 lr=0.000475 grad=0.470 tok/s=224424
+[ablation_A1_natural_shakespeare_seed42] eval step 300 val_loss=2.8697 val_ppl=17.63 acc=0.226 best=2.8697
+[ablation_A1_natural_shakespeare_seed42] step 325/500 loss=2.8438 ppl=17.18 lr=0.000399 grad=0.498 tok/s=162837
+[ablation_A1_natural_shakespeare_seed42] step 350/500 loss=2.8319 ppl=16.98 lr=0.000328 grad=0.561 tok/s=225981
+[ablation_A1_natural_shakespeare_seed42] step 375/500 loss=2.8151 ppl=16.69 lr=0.000263 grad=0.500 tok/s=221106
+[ablation_A1_natural_shakespeare_seed42] step 400/500 loss=2.8128 ppl=16.66 lr=0.000207 grad=0.520 tok/s=176991
+[ablation_A1_natural_shakespeare_seed42] eval step 400 val_loss=2.8045 val_ppl=16.52 acc=0.239 best=2.8045
+[ablation_A1_natural_shakespeare_seed42] step 425/500 loss=2.7919 ppl=16.31 lr=0.000162 grad=0.483 tok/s=125866
+[ablation_A1_natural_shakespeare_seed42] step 450/500 loss=2.7858 ppl=16.21 lr=0.000128 grad=0.567 tok/s=206628
+[ablation_A1_natural_shakespeare_seed42] step 475/500 loss=2.7930 ppl=16.33 lr=0.000107 grad=0.480 tok/s=210543
+[ablation_A1_natural_shakespeare_seed42] step 500/500 loss=2.7717 ppl=15.99 lr=0.000100 grad=0.458 tok/s=197885
+[ablation_A1_natural_shakespeare_seed42] eval step 500 val_loss=2.7810 val_ppl=16.14 acc=0.243 best=2.7810
+[ablation_A1_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.78101016998291 val_ppl=16.135312126187372 time=6.5565s tok/s=156180.74
+[runner] ablation_A1_natural_shakespeare_seed42 done in 7.192s test_loss=2.7740 test_ppl=16.02
+[runner] ablation_A2_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=9980 max_steps=500
+[ablation_A2_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=9980 device=cpu
+[ablation_A2_matched_shakespeare_seed42] step 25/500 loss=4.4741 ppl=87.72 lr=0.000500 grad=1.234 tok/s=223932
+[ablation_A2_matched_shakespeare_seed42] step 50/500 loss=3.9834 ppl=53.70 lr=0.001000 grad=0.800 tok/s=216317
+[ablation_A2_matched_shakespeare_seed42] step 75/500 loss=3.5630 ppl=35.27 lr=0.000994 grad=0.461 tok/s=218165
+[ablation_A2_matched_shakespeare_seed42] step 100/500 loss=3.3839 ppl=29.48 lr=0.000974 grad=0.230 tok/s=212470
+[ablation_A2_matched_shakespeare_seed42] eval step 100 val_loss=3.3570 val_ppl=28.70 acc=0.152 best=3.3570
+[ablation_A2_matched_shakespeare_seed42] step 125/500 loss=3.3371 ppl=28.14 lr=0.000941 grad=0.169 tok/s=146643
+[ablation_A2_matched_shakespeare_seed42] step 150/500 loss=3.2960 ppl=27.01 lr=0.000897 grad=0.161 tok/s=210429
+[ablation_A2_matched_shakespeare_seed42] step 175/500 loss=3.2537 ppl=25.88 lr=0.000842 grad=0.207 tok/s=198718
+[ablation_A2_matched_shakespeare_seed42] step 200/500 loss=3.1806 ppl=24.06 lr=0.000778 grad=0.302 tok/s=214889
+[ablation_A2_matched_shakespeare_seed42] eval step 200 val_loss=3.1345 val_ppl=22.98 acc=0.187 best=3.1345
+[ablation_A2_matched_shakespeare_seed42] step 225/500 loss=3.0854 ppl=21.88 lr=0.000707 grad=0.377 tok/s=147775
+[ablation_A2_matched_shakespeare_seed42] step 250/500 loss=3.0072 ppl=20.23 lr=0.000631 grad=0.424 tok/s=196652
+[ablation_A2_matched_shakespeare_seed42] step 275/500 loss=2.9433 ppl=18.98 lr=0.000553 grad=0.415 tok/s=179740
+[ablation_A2_matched_shakespeare_seed42] step 300/500 loss=2.8964 ppl=18.11 lr=0.000475 grad=0.438 tok/s=220775
+[ablation_A2_matched_shakespeare_seed42] eval step 300 val_loss=2.8827 val_ppl=17.86 acc=0.223 best=2.8827
+[ablation_A2_matched_shakespeare_seed42] step 325/500 loss=2.8572 ppl=17.41 lr=0.000399 grad=0.407 tok/s=152283
+[ablation_A2_matched_shakespeare_seed42] step 350/500 loss=2.8417 ppl=17.14 lr=0.000328 grad=0.389 tok/s=189591
+[ablation_A2_matched_shakespeare_seed42] step 375/500 loss=2.8245 ppl=16.85 lr=0.000263 grad=0.419 tok/s=208707
+[ablation_A2_matched_shakespeare_seed42] step 400/500 loss=2.8102 ppl=16.61 lr=0.000207 grad=0.392 tok/s=215731
+[ablation_A2_matched_shakespeare_seed42] eval step 400 val_loss=2.7971 val_ppl=16.40 acc=0.235 best=2.7971
+[ablation_A2_matched_shakespeare_seed42] step 425/500 loss=2.7877 ppl=16.24 lr=0.000162 grad=0.418 tok/s=153760
+[ablation_A2_matched_shakespeare_seed42] step 450/500 loss=2.7779 ppl=16.09 lr=0.000128 grad=0.406 tok/s=209669
+[ablation_A2_matched_shakespeare_seed42] step 475/500 loss=2.7841 ppl=16.18 lr=0.000107 grad=0.381 tok/s=195824
+[ablation_A2_matched_shakespeare_seed42] step 500/500 loss=2.7614 ppl=15.82 lr=0.000100 grad=0.384 tok/s=181215
+[ablation_A2_matched_shakespeare_seed42] eval step 500 val_loss=2.7664 val_ppl=15.90 acc=0.238 best=2.7664
+[ablation_A2_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.7663604259490966 val_ppl=15.900656949465686 time=5.5107s tok/s=185821.58
+[runner] ablation_A2_matched_shakespeare_seed42 done in 6.174s test_loss=2.7763 test_ppl=16.06
+[runner] ablation_A2_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=8755 max_steps=500
+[ablation_A2_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=8755 device=cpu
+[ablation_A2_natural_shakespeare_seed42] step 25/500 loss=4.4548 ppl=86.04 lr=0.000500 grad=1.386 tok/s=188549
+[ablation_A2_natural_shakespeare_seed42] step 50/500 loss=3.9428 ppl=51.56 lr=0.001000 grad=0.812 tok/s=205133
+[ablation_A2_natural_shakespeare_seed42] step 75/500 loss=3.5497 ppl=34.80 lr=0.000994 grad=0.476 tok/s=185165
+[ablation_A2_natural_shakespeare_seed42] step 100/500 loss=3.3841 ppl=29.49 lr=0.000974 grad=0.254 tok/s=214343
+[ablation_A2_natural_shakespeare_seed42] eval step 100 val_loss=3.3550 val_ppl=28.65 acc=0.152 best=3.3550
+[ablation_A2_natural_shakespeare_seed42] step 125/500 loss=3.3324 ppl=28.01 lr=0.000941 grad=0.181 tok/s=115761
+[ablation_A2_natural_shakespeare_seed42] step 150/500 loss=3.2891 ppl=26.82 lr=0.000897 grad=0.181 tok/s=150140
+[ablation_A2_natural_shakespeare_seed42] step 175/500 loss=3.2458 ppl=25.68 lr=0.000842 grad=0.272 tok/s=154169
+[ablation_A2_natural_shakespeare_seed42] step 200/500 loss=3.1917 ppl=24.33 lr=0.000778 grad=0.287 tok/s=152813
+[ablation_A2_natural_shakespeare_seed42] eval step 200 val_loss=3.1641 val_ppl=23.67 acc=0.206 best=3.1641
+[ablation_A2_natural_shakespeare_seed42] step 225/500 loss=3.1226 ppl=22.71 lr=0.000707 grad=0.442 tok/s=110668
+[ablation_A2_natural_shakespeare_seed42] step 250/500 loss=3.0581 ppl=21.29 lr=0.000631 grad=0.465 tok/s=145720
+[ablation_A2_natural_shakespeare_seed42] step 275/500 loss=3.0073 ppl=20.23 lr=0.000553 grad=0.460 tok/s=175803
+[ablation_A2_natural_shakespeare_seed42] step 300/500 loss=2.9534 ppl=19.17 lr=0.000475 grad=0.425 tok/s=225568
+[ablation_A2_natural_shakespeare_seed42] eval step 300 val_loss=2.9417 val_ppl=18.95 acc=0.221 best=2.9417
+[ablation_A2_natural_shakespeare_seed42] step 325/500 loss=2.9106 ppl=18.37 lr=0.000399 grad=0.448 tok/s=158136
+[ablation_A2_natural_shakespeare_seed42] step 350/500 loss=2.8883 ppl=17.96 lr=0.000328 grad=0.485 tok/s=213799
+[ablation_A2_natural_shakespeare_seed42] step 375/500 loss=2.8690 ppl=17.62 lr=0.000263 grad=0.462 tok/s=216455
+[ablation_A2_natural_shakespeare_seed42] step 400/500 loss=2.8587 ppl=17.44 lr=0.000207 grad=0.427 tok/s=229814
+[ablation_A2_natural_shakespeare_seed42] eval step 400 val_loss=2.8506 val_ppl=17.30 acc=0.227 best=2.8506
+[ablation_A2_natural_shakespeare_seed42] step 425/500 loss=2.8344 ppl=17.02 lr=0.000162 grad=0.474 tok/s=161649
+[ablation_A2_natural_shakespeare_seed42] step 450/500 loss=2.8272 ppl=16.90 lr=0.000128 grad=0.481 tok/s=223175
+[ablation_A2_natural_shakespeare_seed42] step 475/500 loss=2.8360 ppl=17.05 lr=0.000107 grad=0.451 tok/s=223538
+[ablation_A2_natural_shakespeare_seed42] step 500/500 loss=2.8113 ppl=16.63 lr=0.000100 grad=0.449 tok/s=179544
+[ablation_A2_natural_shakespeare_seed42] eval step 500 val_loss=2.8187 val_ppl=16.76 acc=0.231 best=2.8187
+[ablation_A2_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.8187014389038088 val_ppl=16.755079045493492 time=6.0759s tok/s=168533.69
+[runner] ablation_A2_natural_shakespeare_seed42 done in 6.736s test_loss=2.8260 test_ppl=16.88
+[runner] ablation_A3_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10012 max_steps=500
+[ablation_A3_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10012 device=cpu
+[ablation_A3_matched_shakespeare_seed42] step 25/500 loss=4.4576 ppl=86.28 lr=0.000500 grad=1.998 tok/s=223049
+[ablation_A3_matched_shakespeare_seed42] step 50/500 loss=3.7932 ppl=44.40 lr=0.001000 grad=0.761 tok/s=196493
+[ablation_A3_matched_shakespeare_seed42] step 75/500 loss=3.4634 ppl=31.92 lr=0.000994 grad=0.326 tok/s=201143
+[ablation_A3_matched_shakespeare_seed42] step 100/500 loss=3.3532 ppl=28.59 lr=0.000974 grad=0.194 tok/s=192950
+[ablation_A3_matched_shakespeare_seed42] eval step 100 val_loss=3.3368 val_ppl=28.13 acc=0.152 best=3.3368
+[ablation_A3_matched_shakespeare_seed42] step 125/500 loss=3.3146 ppl=27.51 lr=0.000941 grad=0.177 tok/s=134363
+[ablation_A3_matched_shakespeare_seed42] step 150/500 loss=3.2612 ppl=26.08 lr=0.000897 grad=0.207 tok/s=200224
+[ablation_A3_matched_shakespeare_seed42] step 175/500 loss=3.1895 ppl=24.28 lr=0.000842 grad=0.351 tok/s=186490
+[ablation_A3_matched_shakespeare_seed42] step 200/500 loss=3.1018 ppl=22.24 lr=0.000778 grad=0.406 tok/s=196649
+[ablation_A3_matched_shakespeare_seed42] eval step 200 val_loss=3.0564 val_ppl=21.25 acc=0.209 best=3.0564
+[ablation_A3_matched_shakespeare_seed42] step 225/500 loss=3.0115 ppl=20.32 lr=0.000707 grad=0.435 tok/s=143655
+[ablation_A3_matched_shakespeare_seed42] step 250/500 loss=2.9461 ppl=19.03 lr=0.000631 grad=0.465 tok/s=203583
+[ablation_A3_matched_shakespeare_seed42] step 275/500 loss=2.9023 ppl=18.22 lr=0.000553 grad=0.441 tok/s=145768
+[ablation_A3_matched_shakespeare_seed42] step 300/500 loss=2.8580 ppl=17.43 lr=0.000475 grad=0.455 tok/s=189523
+[ablation_A3_matched_shakespeare_seed42] eval step 300 val_loss=2.8502 val_ppl=17.29 acc=0.230 best=2.8502
+[ablation_A3_matched_shakespeare_seed42] step 325/500 loss=2.8224 ppl=16.82 lr=0.000399 grad=0.484 tok/s=129498
+[ablation_A3_matched_shakespeare_seed42] step 350/500 loss=2.8103 ppl=16.61 lr=0.000328 grad=0.476 tok/s=188739
+[ablation_A3_matched_shakespeare_seed42] step 375/500 loss=2.7962 ppl=16.38 lr=0.000263 grad=0.444 tok/s=170409
+[ablation_A3_matched_shakespeare_seed42] step 400/500 loss=2.7870 ppl=16.23 lr=0.000207 grad=0.452 tok/s=169366
+[ablation_A3_matched_shakespeare_seed42] eval step 400 val_loss=2.7786 val_ppl=16.10 acc=0.239 best=2.7786
+[ablation_A3_matched_shakespeare_seed42] step 425/500 loss=2.7648 ppl=15.88 lr=0.000162 grad=0.432 tok/s=119500
+[ablation_A3_matched_shakespeare_seed42] step 450/500 loss=2.7612 ppl=15.82 lr=0.000128 grad=0.494 tok/s=180235
+[ablation_A3_matched_shakespeare_seed42] step 475/500 loss=2.7659 ppl=15.89 lr=0.000107 grad=0.452 tok/s=167629
+[ablation_A3_matched_shakespeare_seed42] step 500/500 loss=2.7456 ppl=15.57 lr=0.000100 grad=0.459 tok/s=166450
+[ablation_A3_matched_shakespeare_seed42] eval step 500 val_loss=2.7531 val_ppl=15.69 acc=0.244 best=2.7531
+[ablation_A3_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.753097801208496 val_ppl=15.69116478196612 time=6.1608s tok/s=166211.42
+[runner] ablation_A3_matched_shakespeare_seed42 done in 6.885s test_loss=2.7519 test_ppl=15.67
+[runner] ablation_A3_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=9527 max_steps=500
+[ablation_A3_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=9527 device=cpu
+[ablation_A3_natural_shakespeare_seed42] step 25/500 loss=4.5830 ppl=97.81 lr=0.000500 grad=1.761 tok/s=220361
+[ablation_A3_natural_shakespeare_seed42] step 50/500 loss=4.0048 ppl=54.86 lr=0.001000 grad=0.768 tok/s=213897
+[ablation_A3_natural_shakespeare_seed42] step 75/500 loss=3.6161 ppl=37.19 lr=0.000994 grad=0.466 tok/s=218030
+[ablation_A3_natural_shakespeare_seed42] step 100/500 loss=3.4100 ppl=30.27 lr=0.000974 grad=0.300 tok/s=210739
+[ablation_A3_natural_shakespeare_seed42] eval step 100 val_loss=3.3593 val_ppl=28.77 acc=0.152 best=3.3593
+[ablation_A3_natural_shakespeare_seed42] step 125/500 loss=3.3158 ppl=27.54 lr=0.000941 grad=0.213 tok/s=131194
+[ablation_A3_natural_shakespeare_seed42] step 150/500 loss=3.2149 ppl=24.90 lr=0.000897 grad=0.268 tok/s=213878
+[ablation_A3_natural_shakespeare_seed42] step 175/500 loss=3.1108 ppl=22.44 lr=0.000842 grad=0.350 tok/s=213079
+[ablation_A3_natural_shakespeare_seed42] step 200/500 loss=3.0269 ppl=20.63 lr=0.000778 grad=0.476 tok/s=177908
+[ablation_A3_natural_shakespeare_seed42] eval step 200 val_loss=2.9858 val_ppl=19.80 acc=0.222 best=2.9858
+[ablation_A3_natural_shakespeare_seed42] step 225/500 loss=2.9452 ppl=19.01 lr=0.000707 grad=0.432 tok/s=112458
+[ablation_A3_natural_shakespeare_seed42] step 250/500 loss=2.8801 ppl=17.82 lr=0.000631 grad=0.461 tok/s=145265
+[ablation_A3_natural_shakespeare_seed42] step 275/500 loss=2.8354 ppl=17.04 lr=0.000553 grad=0.529 tok/s=131231
+[ablation_A3_natural_shakespeare_seed42] step 300/500 loss=2.7970 ppl=16.40 lr=0.000475 grad=0.469 tok/s=146619
+[ablation_A3_natural_shakespeare_seed42] eval step 300 val_loss=2.7863 val_ppl=16.22 acc=0.241 best=2.7863
+[ablation_A3_natural_shakespeare_seed42] step 325/500 loss=2.7664 ppl=15.90 lr=0.000399 grad=0.487 tok/s=142474
+[ablation_A3_natural_shakespeare_seed42] step 350/500 loss=2.7537 ppl=15.70 lr=0.000328 grad=0.488 tok/s=220137
+[ablation_A3_natural_shakespeare_seed42] step 375/500 loss=2.7347 ppl=15.41 lr=0.000263 grad=0.458 tok/s=219369
+[ablation_A3_natural_shakespeare_seed42] step 400/500 loss=2.7272 ppl=15.29 lr=0.000207 grad=0.432 tok/s=218457
+[ablation_A3_natural_shakespeare_seed42] eval step 400 val_loss=2.7196 val_ppl=15.17 acc=0.249 best=2.7196
+[ablation_A3_natural_shakespeare_seed42] step 425/500 loss=2.7093 ppl=15.02 lr=0.000162 grad=0.466 tok/s=143060
+[ablation_A3_natural_shakespeare_seed42] step 450/500 loss=2.7029 ppl=14.92 lr=0.000128 grad=0.481 tok/s=204112
+[ablation_A3_natural_shakespeare_seed42] step 475/500 loss=2.7103 ppl=15.03 lr=0.000107 grad=0.425 tok/s=178793
+[ablation_A3_natural_shakespeare_seed42] step 500/500 loss=2.6880 ppl=14.70 lr=0.000100 grad=0.435 tok/s=214383
+[ablation_A3_natural_shakespeare_seed42] eval step 500 val_loss=2.6968 val_ppl=14.83 acc=0.253 best=2.6968
+[ablation_A3_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.6968215179443358 val_ppl=14.83251184811191 time=5.9921s tok/s=170891.62
+[runner] ablation_A3_natural_shakespeare_seed42 done in 6.596s test_loss=2.6931 test_ppl=14.78
+[runner] ablation_A4_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=9989 max_steps=500
+[ablation_A4_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=9989 device=cpu
+[ablation_A4_matched_shakespeare_seed42] step 25/500 loss=4.3642 ppl=78.58 lr=0.000500 grad=1.699 tok/s=153824
+[ablation_A4_matched_shakespeare_seed42] step 50/500 loss=3.7949 ppl=44.47 lr=0.001000 grad=0.740 tok/s=140175
+[ablation_A4_matched_shakespeare_seed42] step 75/500 loss=3.4683 ppl=32.08 lr=0.000994 grad=0.330 tok/s=133167
+[ablation_A4_matched_shakespeare_seed42] step 100/500 loss=3.3594 ppl=28.77 lr=0.000974 grad=0.196 tok/s=140166
+[ablation_A4_matched_shakespeare_seed42] eval step 100 val_loss=3.3435 val_ppl=28.32 acc=0.152 best=3.3435
+[ablation_A4_matched_shakespeare_seed42] step 125/500 loss=3.3228 ppl=27.74 lr=0.000941 grad=0.165 tok/s=138711
+[ablation_A4_matched_shakespeare_seed42] step 150/500 loss=3.2717 ppl=26.36 lr=0.000897 grad=0.184 tok/s=136663
+[ablation_A4_matched_shakespeare_seed42] step 175/500 loss=3.2024 ppl=24.59 lr=0.000842 grad=0.305 tok/s=134099
+[ablation_A4_matched_shakespeare_seed42] step 200/500 loss=3.1103 ppl=22.43 lr=0.000778 grad=0.403 tok/s=129607
+[ablation_A4_matched_shakespeare_seed42] eval step 200 val_loss=3.0603 val_ppl=21.33 acc=0.208 best=3.0603
+[ablation_A4_matched_shakespeare_seed42] step 225/500 loss=3.0124 ppl=20.34 lr=0.000707 grad=0.526 tok/s=98501
+[ablation_A4_matched_shakespeare_seed42] step 250/500 loss=2.9297 ppl=18.72 lr=0.000631 grad=0.493 tok/s=132911
+[ablation_A4_matched_shakespeare_seed42] step 275/500 loss=2.8727 ppl=17.69 lr=0.000553 grad=0.525 tok/s=140237
+[ablation_A4_matched_shakespeare_seed42] step 300/500 loss=2.8299 ppl=16.94 lr=0.000475 grad=0.536 tok/s=198606
+[ablation_A4_matched_shakespeare_seed42] eval step 300 val_loss=2.8178 val_ppl=16.74 acc=0.240 best=2.8178
+[ablation_A4_matched_shakespeare_seed42] step 325/500 loss=2.7920 ppl=16.31 lr=0.000399 grad=0.504 tok/s=149970
+[ablation_A4_matched_shakespeare_seed42] step 350/500 loss=2.7697 ppl=15.95 lr=0.000328 grad=0.475 tok/s=132689
+[ablation_A4_matched_shakespeare_seed42] step 375/500 loss=2.7600 ppl=15.80 lr=0.000263 grad=0.515 tok/s=134764
+[ablation_A4_matched_shakespeare_seed42] step 400/500 loss=2.7510 ppl=15.66 lr=0.000207 grad=0.481 tok/s=193456
+[ablation_A4_matched_shakespeare_seed42] eval step 400 val_loss=2.7422 val_ppl=15.52 acc=0.251 best=2.7422
+[ablation_A4_matched_shakespeare_seed42] step 425/500 loss=2.7277 ppl=15.30 lr=0.000162 grad=0.470 tok/s=102160
+[ablation_A4_matched_shakespeare_seed42] step 450/500 loss=2.7234 ppl=15.23 lr=0.000128 grad=0.460 tok/s=121287
+[ablation_A4_matched_shakespeare_seed42] step 475/500 loss=2.7289 ppl=15.32 lr=0.000107 grad=0.448 tok/s=143505
+[ablation_A4_matched_shakespeare_seed42] step 500/500 loss=2.7066 ppl=14.98 lr=0.000100 grad=0.450 tok/s=170285
+[ablation_A4_matched_shakespeare_seed42] eval step 500 val_loss=2.7169 val_ppl=15.13 acc=0.255 best=2.7169
+[ablation_A4_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.716881399154663 val_ppl=15.133054621902005 time=7.6391s tok/s=134047.43
+[runner] ablation_A4_matched_shakespeare_seed42 done in 8.267s test_loss=2.7050 test_ppl=14.95
+[runner] ablation_A4_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=10062 max_steps=500
+[ablation_A4_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=10062 device=cpu
+[ablation_A4_natural_shakespeare_seed42] step 25/500 loss=4.3147 ppl=74.79 lr=0.000500 grad=1.219 tok/s=163437
+[ablation_A4_natural_shakespeare_seed42] step 50/500 loss=3.8574 ppl=47.34 lr=0.001000 grad=0.696 tok/s=205684
+[ablation_A4_natural_shakespeare_seed42] step 75/500 loss=3.5057 ppl=33.30 lr=0.000994 grad=0.393 tok/s=184508
+[ablation_A4_natural_shakespeare_seed42] step 100/500 loss=3.3638 ppl=28.90 lr=0.000974 grad=0.201 tok/s=154332
+[ablation_A4_natural_shakespeare_seed42] eval step 100 val_loss=3.3469 val_ppl=28.42 acc=0.152 best=3.3469
+[ablation_A4_natural_shakespeare_seed42] step 125/500 loss=3.3279 ppl=27.88 lr=0.000941 grad=0.152 tok/s=103754
+[ablation_A4_natural_shakespeare_seed42] step 150/500 loss=3.2985 ppl=27.07 lr=0.000897 grad=0.150 tok/s=216971
+[ablation_A4_natural_shakespeare_seed42] step 175/500 loss=3.2733 ppl=26.40 lr=0.000842 grad=0.189 tok/s=212847
+[ablation_A4_natural_shakespeare_seed42] step 200/500 loss=3.2189 ppl=25.00 lr=0.000778 grad=0.288 tok/s=218809
+[ablation_A4_natural_shakespeare_seed42] eval step 200 val_loss=3.1835 val_ppl=24.13 acc=0.171 best=3.1835
+[ablation_A4_natural_shakespeare_seed42] step 225/500 loss=3.1353 ppl=23.00 lr=0.000707 grad=0.447 tok/s=146770
+[ablation_A4_natural_shakespeare_seed42] step 250/500 loss=3.0549 ppl=21.22 lr=0.000631 grad=0.499 tok/s=199142
+[ablation_A4_natural_shakespeare_seed42] step 275/500 loss=2.9823 ppl=19.73 lr=0.000553 grad=0.514 tok/s=157570
+[ablation_A4_natural_shakespeare_seed42] step 300/500 loss=2.9225 ppl=18.59 lr=0.000475 grad=0.527 tok/s=196477
+[ablation_A4_natural_shakespeare_seed42] eval step 300 val_loss=2.9068 val_ppl=18.30 acc=0.236 best=2.9068
+[ablation_A4_natural_shakespeare_seed42] step 325/500 loss=2.8755 ppl=17.73 lr=0.000399 grad=0.483 tok/s=103422
+[ablation_A4_natural_shakespeare_seed42] step 350/500 loss=2.8475 ppl=17.24 lr=0.000328 grad=0.493 tok/s=133588
+[ablation_A4_natural_shakespeare_seed42] step 375/500 loss=2.8273 ppl=16.90 lr=0.000263 grad=0.479 tok/s=136244
+[ablation_A4_natural_shakespeare_seed42] step 400/500 loss=2.8122 ppl=16.65 lr=0.000207 grad=0.457 tok/s=143850
+[ablation_A4_natural_shakespeare_seed42] eval step 400 val_loss=2.8042 val_ppl=16.51 acc=0.243 best=2.8042
+[ablation_A4_natural_shakespeare_seed42] step 425/500 loss=2.7924 ppl=16.32 lr=0.000162 grad=0.468 tok/s=101010
+[ablation_A4_natural_shakespeare_seed42] step 450/500 loss=2.7785 ppl=16.10 lr=0.000128 grad=0.534 tok/s=163446
+[ablation_A4_natural_shakespeare_seed42] step 475/500 loss=2.7884 ppl=16.26 lr=0.000107 grad=0.460 tok/s=216437
+[ablation_A4_natural_shakespeare_seed42] step 500/500 loss=2.7618 ppl=15.83 lr=0.000100 grad=0.441 tok/s=158994
+[ablation_A4_natural_shakespeare_seed42] eval step 500 val_loss=2.7715 val_ppl=15.98 acc=0.246 best=2.7715
+[ablation_A4_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.771513671875 val_ppl=15.98280843671743 time=6.7375s tok/s=151985.87
+[runner] ablation_A4_natural_shakespeare_seed42 done in 7.391s test_loss=2.7651 test_ppl=15.88
+[runner] ablation_A5_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=9957 max_steps=500
+[ablation_A5_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=9957 device=cpu
+[ablation_A5_matched_shakespeare_seed42] step 25/500 loss=4.4790 ppl=88.15 lr=0.000500 grad=1.384 tok/s=270087
+[ablation_A5_matched_shakespeare_seed42] step 50/500 loss=3.9040 ppl=49.60 lr=0.001000 grad=0.788 tok/s=244543
+[ablation_A5_matched_shakespeare_seed42] step 75/500 loss=3.5465 ppl=34.69 lr=0.000994 grad=0.425 tok/s=149021
+[ablation_A5_matched_shakespeare_seed42] step 100/500 loss=3.3897 ppl=29.66 lr=0.000974 grad=0.259 tok/s=215671
+[ablation_A5_matched_shakespeare_seed42] eval step 100 val_loss=3.3564 val_ppl=28.69 acc=0.152 best=3.3564
+[ablation_A5_matched_shakespeare_seed42] step 125/500 loss=3.3294 ppl=27.92 lr=0.000941 grad=0.177 tok/s=138376
+[ablation_A5_matched_shakespeare_seed42] step 150/500 loss=3.2807 ppl=26.59 lr=0.000897 grad=0.169 tok/s=170067
+[ablation_A5_matched_shakespeare_seed42] step 175/500 loss=3.2158 ppl=24.92 lr=0.000842 grad=0.234 tok/s=202905
+[ablation_A5_matched_shakespeare_seed42] step 200/500 loss=3.1390 ppl=23.08 lr=0.000778 grad=0.308 tok/s=186395
+[ablation_A5_matched_shakespeare_seed42] eval step 200 val_loss=3.0976 val_ppl=22.15 acc=0.203 best=3.0976
+[ablation_A5_matched_shakespeare_seed42] step 225/500 loss=3.0445 ppl=21.00 lr=0.000707 grad=0.350 tok/s=142719
+[ablation_A5_matched_shakespeare_seed42] step 250/500 loss=2.9699 ppl=19.49 lr=0.000631 grad=0.458 tok/s=179109
+[ablation_A5_matched_shakespeare_seed42] step 275/500 loss=2.9101 ppl=18.36 lr=0.000553 grad=0.463 tok/s=127061
+[ablation_A5_matched_shakespeare_seed42] step 300/500 loss=2.8646 ppl=17.54 lr=0.000475 grad=0.439 tok/s=158351
+[ablation_A5_matched_shakespeare_seed42] eval step 300 val_loss=2.8499 val_ppl=17.29 acc=0.229 best=2.8499
+[ablation_A5_matched_shakespeare_seed42] step 325/500 loss=2.8219 ppl=16.81 lr=0.000399 grad=0.436 tok/s=74015
+[ablation_A5_matched_shakespeare_seed42] step 350/500 loss=2.8018 ppl=16.47 lr=0.000328 grad=0.449 tok/s=138921
+[ablation_A5_matched_shakespeare_seed42] step 375/500 loss=2.7821 ppl=16.15 lr=0.000263 grad=0.462 tok/s=119878
+[ablation_A5_matched_shakespeare_seed42] step 400/500 loss=2.7707 ppl=15.97 lr=0.000207 grad=0.437 tok/s=144555
+[ablation_A5_matched_shakespeare_seed42] eval step 400 val_loss=2.7639 val_ppl=15.86 acc=0.243 best=2.7639
+[ablation_A5_matched_shakespeare_seed42] step 425/500 loss=2.7508 ppl=15.66 lr=0.000162 grad=0.459 tok/s=81208
+[ablation_A5_matched_shakespeare_seed42] step 450/500 loss=2.7434 ppl=15.54 lr=0.000128 grad=0.452 tok/s=114945
+[ablation_A5_matched_shakespeare_seed42] step 475/500 loss=2.7489 ppl=15.63 lr=0.000107 grad=0.435 tok/s=110915
+[ablation_A5_matched_shakespeare_seed42] step 500/500 loss=2.7263 ppl=15.28 lr=0.000100 grad=0.425 tok/s=113596
+[ablation_A5_matched_shakespeare_seed42] eval step 500 val_loss=2.7362 val_ppl=15.43 acc=0.246 best=2.7362
+[ablation_A5_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.736241731643677 val_ppl=15.428890087015738 time=7.5819s tok/s=135059.02
+[runner] ablation_A5_matched_shakespeare_seed42 done in 8.274s test_loss=2.7297 test_ppl=15.33
+[runner] ablation_A5_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=7066 max_steps=500
+[ablation_A5_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=7066 device=cpu
+[ablation_A5_natural_shakespeare_seed42] step 25/500 loss=4.7168 ppl=111.81 lr=0.000500 grad=1.481 tok/s=267514
+[ablation_A5_natural_shakespeare_seed42] step 50/500 loss=4.1012 ppl=60.41 lr=0.001000 grad=1.056 tok/s=174201
+[ablation_A5_natural_shakespeare_seed42] step 75/500 loss=3.5979 ppl=36.52 lr=0.000994 grad=0.593 tok/s=219526
+[ablation_A5_natural_shakespeare_seed42] step 100/500 loss=3.4054 ppl=30.13 lr=0.000974 grad=0.309 tok/s=253515
+[ablation_A5_natural_shakespeare_seed42] eval step 100 val_loss=3.3701 val_ppl=29.08 acc=0.146 best=3.3701
+[ablation_A5_natural_shakespeare_seed42] step 125/500 loss=3.3480 ppl=28.44 lr=0.000941 grad=0.174 tok/s=143097
+[ablation_A5_natural_shakespeare_seed42] step 150/500 loss=3.3115 ppl=27.43 lr=0.000897 grad=0.145 tok/s=227671
+[ablation_A5_natural_shakespeare_seed42] step 175/500 loss=3.2908 ppl=26.86 lr=0.000842 grad=0.161 tok/s=259539
+[ablation_A5_natural_shakespeare_seed42] step 200/500 loss=3.2644 ppl=26.16 lr=0.000778 grad=0.198 tok/s=245639
+[ablation_A5_natural_shakespeare_seed42] eval step 200 val_loss=3.2422 val_ppl=25.59 acc=0.171 best=3.2422
+[ablation_A5_natural_shakespeare_seed42] step 225/500 loss=3.2033 ppl=24.61 lr=0.000707 grad=0.260 tok/s=134378
+[ablation_A5_natural_shakespeare_seed42] step 250/500 loss=3.1404 ppl=23.11 lr=0.000631 grad=0.339 tok/s=183314
+[ablation_A5_natural_shakespeare_seed42] step 275/500 loss=3.0784 ppl=21.72 lr=0.000553 grad=0.404 tok/s=217866
+[ablation_A5_natural_shakespeare_seed42] step 300/500 loss=3.0146 ppl=20.38 lr=0.000475 grad=0.406 tok/s=266977
+[ablation_A5_natural_shakespeare_seed42] eval step 300 val_loss=2.9951 val_ppl=19.99 acc=0.216 best=2.9951
+[ablation_A5_natural_shakespeare_seed42] step 325/500 loss=2.9643 ppl=19.38 lr=0.000399 grad=0.423 tok/s=138101
+[ablation_A5_natural_shakespeare_seed42] step 350/500 loss=2.9359 ppl=18.84 lr=0.000328 grad=0.417 tok/s=199615
+[ablation_A5_natural_shakespeare_seed42] step 375/500 loss=2.9054 ppl=18.27 lr=0.000263 grad=0.404 tok/s=198652
+[ablation_A5_natural_shakespeare_seed42] step 400/500 loss=2.8841 ppl=17.89 lr=0.000207 grad=0.392 tok/s=199217
+[ablation_A5_natural_shakespeare_seed42] eval step 400 val_loss=2.8774 val_ppl=17.77 acc=0.230 best=2.8774
+[ablation_A5_natural_shakespeare_seed42] step 425/500 loss=2.8625 ppl=17.51 lr=0.000162 grad=0.399 tok/s=143065
+[ablation_A5_natural_shakespeare_seed42] step 450/500 loss=2.8496 ppl=17.28 lr=0.000128 grad=0.401 tok/s=200965
+[ablation_A5_natural_shakespeare_seed42] step 475/500 loss=2.8571 ppl=17.41 lr=0.000107 grad=0.418 tok/s=198210
+[ablation_A5_natural_shakespeare_seed42] step 500/500 loss=2.8305 ppl=16.95 lr=0.000100 grad=0.400 tok/s=199990
+[ablation_A5_natural_shakespeare_seed42] eval step 500 val_loss=2.8382 val_ppl=17.08 acc=0.235 best=2.8382
+[ablation_A5_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.8381940841674806 val_ppl=17.08488379848002 time=5.4154s tok/s=189089.02
+[runner] ablation_A5_natural_shakespeare_seed42 done in 6.04s test_loss=2.8507 test_ppl=17.30
+[runner] ablation_A6_matched_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=9997 max_steps=500
+[ablation_A6_matched_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=9997 device=cpu
+[ablation_A6_matched_shakespeare_seed42] step 25/500 loss=4.7164 ppl=111.76 lr=0.000500 grad=1.384 tok/s=199608
+[ablation_A6_matched_shakespeare_seed42] step 50/500 loss=4.1515 ppl=63.53 lr=0.001000 grad=0.856 tok/s=186028
+[ablation_A6_matched_shakespeare_seed42] step 75/500 loss=3.6600 ppl=38.86 lr=0.000994 grad=0.532 tok/s=123867
+[ablation_A6_matched_shakespeare_seed42] step 100/500 loss=3.4337 ppl=30.99 lr=0.000974 grad=0.324 tok/s=126650
+[ablation_A6_matched_shakespeare_seed42] eval step 100 val_loss=3.3814 val_ppl=29.41 acc=0.152 best=3.3814
+[ablation_A6_matched_shakespeare_seed42] step 125/500 loss=3.3386 ppl=28.18 lr=0.000941 grad=0.222 tok/s=96008
+[ablation_A6_matched_shakespeare_seed42] step 150/500 loss=3.2447 ppl=25.65 lr=0.000897 grad=0.240 tok/s=134962
+[ablation_A6_matched_shakespeare_seed42] step 175/500 loss=3.1736 ppl=23.89 lr=0.000842 grad=0.331 tok/s=132818
+[ablation_A6_matched_shakespeare_seed42] step 200/500 loss=3.0980 ppl=22.15 lr=0.000778 grad=0.370 tok/s=136635
+[ablation_A6_matched_shakespeare_seed42] eval step 200 val_loss=3.0580 val_ppl=21.28 acc=0.211 best=3.0580
+[ablation_A6_matched_shakespeare_seed42] step 225/500 loss=3.0090 ppl=20.27 lr=0.000707 grad=0.393 tok/s=92319
+[ablation_A6_matched_shakespeare_seed42] step 250/500 loss=2.9449 ppl=19.01 lr=0.000631 grad=0.416 tok/s=159907
+[ablation_A6_matched_shakespeare_seed42] step 275/500 loss=2.9001 ppl=18.18 lr=0.000553 grad=0.519 tok/s=158422
+[ablation_A6_matched_shakespeare_seed42] step 300/500 loss=2.8657 ppl=17.56 lr=0.000475 grad=0.393 tok/s=191163
+[ablation_A6_matched_shakespeare_seed42] eval step 300 val_loss=2.8590 val_ppl=17.44 acc=0.235 best=2.8590
+[ablation_A6_matched_shakespeare_seed42] step 325/500 loss=2.8328 ppl=16.99 lr=0.000399 grad=0.465 tok/s=96161
+[ablation_A6_matched_shakespeare_seed42] step 350/500 loss=2.8172 ppl=16.73 lr=0.000328 grad=0.429 tok/s=116047
+[ablation_A6_matched_shakespeare_seed42] step 375/500 loss=2.8019 ppl=16.48 lr=0.000263 grad=0.423 tok/s=118746
+[ablation_A6_matched_shakespeare_seed42] step 400/500 loss=2.7960 ppl=16.38 lr=0.000207 grad=0.414 tok/s=199470
+[ablation_A6_matched_shakespeare_seed42] eval step 400 val_loss=2.7900 val_ppl=16.28 acc=0.242 best=2.7900
+[ablation_A6_matched_shakespeare_seed42] step 425/500 loss=2.7719 ppl=15.99 lr=0.000162 grad=0.422 tok/s=142377
+[ablation_A6_matched_shakespeare_seed42] step 450/500 loss=2.7670 ppl=15.91 lr=0.000128 grad=0.431 tok/s=173332
+[ablation_A6_matched_shakespeare_seed42] step 475/500 loss=2.7768 ppl=16.07 lr=0.000107 grad=0.423 tok/s=191315
+[ablation_A6_matched_shakespeare_seed42] step 500/500 loss=2.7536 ppl=15.70 lr=0.000100 grad=0.399 tok/s=195518
+[ablation_A6_matched_shakespeare_seed42] eval step 500 val_loss=2.7659 val_ppl=15.89 acc=0.243 best=2.7659
+[ablation_A6_matched_shakespeare_seed42] completed: steps=500 best_val_loss=2.7658683586120607 val_ppl=15.892834680242869 time=7.4833s tok/s=136837.85
+[runner] ablation_A6_matched_shakespeare_seed42 done in 8.172s test_loss=2.7667 test_ppl=15.91
+[runner] ablation_A6_natural_shakespeare_seed42: model=ultron dataset=shakespeare seed=42 profile=quick vocab=69 params=8469 max_steps=500
+[ablation_A6_natural_shakespeare_seed42] start ultron on shakespeare seed=42 steps=0->500 params=8469 device=cpu
+[ablation_A6_natural_shakespeare_seed42] step 25/500 loss=4.6546 ppl=105.07 lr=0.000500 grad=1.608 tok/s=139126
+[ablation_A6_natural_shakespeare_seed42] step 50/500 loss=4.0045 ppl=54.85 lr=0.001000 grad=1.032 tok/s=136842
+[ablation_A6_natural_shakespeare_seed42] step 75/500 loss=3.5207 ppl=33.81 lr=0.000994 grad=0.465 tok/s=219167
+[ablation_A6_natural_shakespeare_seed42] step 100/500 loss=3.3716 ppl=29.13 lr=0.000974 grad=0.242 tok/s=209766
+[ablation_A6_natural_shakespeare_seed42] eval step 100 val_loss=3.3493 val_ppl=28.48 acc=0.152 best=3.3493
+[ablation_A6_natural_shakespeare_seed42] step 125/500 loss=3.3258 ppl=27.82 lr=0.000941 grad=0.179 tok/s=108904
+[ablation_A6_natural_shakespeare_seed42] step 150/500 loss=3.2719 ppl=26.36 lr=0.000897 grad=0.201 tok/s=138154
+[ablation_A6_natural_shakespeare_seed42] step 175/500 loss=3.2010 ppl=24.56 lr=0.000842 grad=0.311 tok/s=193921
+[ablation_A6_natural_shakespeare_seed42] step 200/500 loss=3.1145 ppl=22.52 lr=0.000778 grad=0.372 tok/s=133034
+[ablation_A6_natural_shakespeare_seed42] eval step 200 val_loss=3.0766 val_ppl=21.68 acc=0.207 best=3.0766
+[ablation_A6_natural_shakespeare_seed42] step 225/500 loss=3.0335 ppl=20.77 lr=0.000707 grad=0.441 tok/s=96419
+[ablation_A6_natural_shakespeare_seed42] step 250/500 loss=2.9719 ppl=19.53 lr=0.000631 grad=0.392 tok/s=131368
+[ablation_A6_natural_shakespeare_seed42] step 275/500 loss=2.9282 ppl=18.69 lr=0.000553 grad=0.466 tok/s=156426
+[ablation_A6_natural_shakespeare_seed42] step 300/500 loss=2.8800 ppl=17.81 lr=0.000475 grad=0.484 tok/s=206101
+[ablation_A6_natural_shakespeare_seed42] eval step 300 val_loss=2.8724 val_ppl=17.68 acc=0.229 best=2.8724
+[ablation_A6_natural_shakespeare_seed42] step 325/500 loss=2.8514 ppl=17.31 lr=0.000399 grad=0.441 tok/s=111026
+[ablation_A6_natural_shakespeare_seed42] step 350/500 loss=2.8339 ppl=17.01 lr=0.000328 grad=0.413 tok/s=150844
+[ablation_A6_natural_shakespeare_seed42] step 375/500 loss=2.8126 ppl=16.65 lr=0.000263 grad=0.394 tok/s=155676
+[ablation_A6_natural_shakespeare_seed42] step 400/500 loss=2.8022 ppl=16.48 lr=0.000207 grad=0.426 tok/s=166826
+[ablation_A6_natural_shakespeare_seed42] eval step 400 val_loss=2.7950 val_ppl=16.36 acc=0.235 best=2.7950
+[ablation_A6_natural_shakespeare_seed42] step 425/500 loss=2.7808 ppl=16.13 lr=0.000162 grad=0.434 tok/s=111823
+[ablation_A6_natural_shakespeare_seed42] step 450/500 loss=2.7754 ppl=16.05 lr=0.000128 grad=0.421 tok/s=178611
+[ablation_A6_natural_shakespeare_seed42] step 475/500 loss=2.7811 ppl=16.14 lr=0.000107 grad=0.411 tok/s=200119
+[ablation_A6_natural_shakespeare_seed42] step 500/500 loss=2.7628 ppl=15.84 lr=0.000100 grad=0.370 tok/s=194312
+[ablation_A6_natural_shakespeare_seed42] eval step 500 val_loss=2.7677 val_ppl=15.92 acc=0.239 best=2.7677
+[ablation_A6_natural_shakespeare_seed42] completed: steps=500 best_val_loss=2.7677332305908204 val_ppl=15.922500435121115 time=7.0751s tok/s=144733.37
+[runner] ablation_A6_natural_shakespeare_seed42 done in 7.758s test_loss=2.7510 test_ppl=15.66
+[suite] stage=ablations done in 103.36s
+[suite] efficiency stage
+[efficiency] ultron: params=10038 step_ms=9.1489 train_tok/s=223852.84 infer_ms@64=0.5281
+[efficiency] nanogpt: params=9958 step_ms=13.0467 train_tok/s=156975.06 infer_ms@64=0.6763
+[efficiency] lstm: params=9979 step_ms=6.4414 train_tok/s=317942.78 infer_ms@64=0.3083
+[efficiency] gru: params=9993 step_ms=10.2936 train_tok/s=198958.5 infer_ms@64=0.987
+[efficiency] rnn: params=9993 step_ms=5.3739 train_tok/s=381098.76 infer_ms@64=0.3814
+[suite] stage=efficiency done in 2.35s
+[suite] statistical analysis stage
+[suite] stage=stats done in 0.05s
+[suite] charts stage
+[suite] stage=charts done in 5.08s
+[suite] report stage
+[suite] stage=report done in 0.07s
+[suite] completed stages=['matrix', 'research', 'ablations', 'efficiency', 'stats', 'charts', 'report']
+EXIT:0

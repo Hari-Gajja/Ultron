@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultron-cdfn"
+version = "0.1.0"
+description = "ULTRON-CDFN Nano v0.1: a from-scratch ~10k-parameter experimental language model with manual causal attention and a Cognitive Dual-Path Feedback Network"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ULTRON-CDFN Research"}]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "PyYAML>=6.0",
+    "requests>=2.31",
+    "datasets>=2.18",
+    "psutil>=5.9",
+    "tensorboard>=2.15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ultron = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "run_all", "setup_project"]
+
+[tool.setuptools.packages.find]
+include = ["ultron*", "data*", "training*", "benchmarks*", "evaluation*", "inference*", "visualization*", "experiments*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

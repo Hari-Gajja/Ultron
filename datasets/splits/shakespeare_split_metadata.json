@@ -1,0 +1,27 @@
+{
+  "dataset": "shakespeare",
+  "normalization": "CRLF/CR normalized to LF; original case, spaces, newlines and punctuation preserved",
+  "split_strategy": "deterministic contiguous character slices (no window crosses split boundaries)",
+  "ratios": {
+    "train": 0.9,
+    "validation": 0.05,
+    "test": 0.05
+  },
+  "characters": {
+    "train": 1003854,
+    "validation": 55769,
+    "test": 55771
+  },
+  "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "seed": 42,
+  "files": {
+    "train": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_train.txt",
+    "validation": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_validation.txt",
+    "test": "/home/dell/Desktop/ultron/datasets/splits/shakespeare_test.txt"
+  },
+  "boundaries": {
+    "train_end": 1003854,
+    "validation_end": 1059623,
+    "test_end": 1115394
+  }
+}
